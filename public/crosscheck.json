@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-28T07:33:57.632Z",
- "analysisUpdated": "2026-11-28T06:18:23.161Z",
+ "updated": "2026-11-29T16:01:44.723Z",
+ "analysisUpdated": "2026-11-29T16:00:33.835Z",
  "window": "60d",
  "stats": {
-  "entriesConsidered": 792,
+  "entriesConsidered": 800,
   "cardsWithHits": 118,
-  "matches": 1100
+  "matches": 1107
  },
  "signalLabels": {
   "loss": "Verlies / uitgeschakeld",
@@ -23,9 +23,80 @@
     "shahed": {
      "name": "Shahed-136 / Geran-2",
      "nameEn": "Shahed-136 / Geran-2",
-     "total": 120,
+     "total": 121,
      "signalCount": 5,
      "entries": [
+      {
+       "id": "e-20261129-09",
+       "title": "Brave1: a private air-defence team has downed a jet-powered Geran with an unnamed Ukrainian laser, a report that may be the Blysk kill retold rather than a second one",
+       "titleNl": "Brave1: een particulier luchtverdedigingsteam heeft een jet-Geran neergehaald met een niet bij naam genoemde Oekraïense laser; het bericht kan de Blysk-onderschepping opnieuw vertellen in plaats van een tweede te melden",
+       "category": "weapon",
+       "topics": [
+        "air-defense",
+        "drones"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-11-28T08:18:19.000Z",
+       "updatedAt": null,
+       "nlSummary": "Militarnyi meldt dat het Brave1-defensietechnologiecluster heeft laten weten dat een Oekraïense gevechtslaser een Russische straalaangedreven strike-drone van het Shahed-type (Geran) heeft neergehaald. De laser is gebouwd door een ontvanger van een Brave1-subsidie, en een particulier luchtverdedigingsteam voerde de on…",
+       "enSummary": "Militarnyi says the Brave1 defence-technology cluster told it that a Ukrainian combat laser shot down a Russian jet-powered Shahed-type (Geran) strike drone. The laser was built by a recipient of a Brave1 grant, and a private air-defence team carried out the interception. Neither the laser system nor the team is named…",
+       "sourceUrl": "https://militarnyi.com/en/news/private-air-defense-shoots-down-jet-powered-geran-drone-using-ukrainian-laser/",
+       "sourceCount": 1,
+       "signals": [
+        "loss",
+        "deploy"
+       ]
+      },
+      {
+       "id": "e-20261129-s02",
+       "title": "«Майже половина дронів — реактивні» / «Буде те саме, що зі звичайними «Шахедами»» (ArmyInform: 'Almost half the drones were jet-powered' / 'It will be the same as with ordinary Shaheds') — 74 of 162 drones in the 28 November attack were jet Shaheds, while a Symargl pilot predicts effective countermeasures within about three months",
+       "titleNl": "«Майже половина дронів — реактивні» / «Буде те саме, що зі звичайними «Шахедами»» (ArmyInform: 'Bijna de helft van de drones was straalaangedreven' / 'Het gaat net zo als met de gewone Shaheds') — 74 van de 162 drones bij de aanval van 28 november waren jet-Shaheds; een Symargl-piloot verwacht binnen ongeveer drie maanden effectieve tegenmaatregelen",
+       "category": "weapon",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "single",
+       "origin": "ua",
+       "significance": 2,
+       "publishedAt": "2026-11-28T06:19:09.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Oekraïense luchtmacht, geciteerd door ArmyInform, lanceerde Rusland in de nacht van 28 november 162 drones op Oekraïne, waarvan 74 straalaangedreven Shaheds. De aanval begon op 27 november om 18:00 uur. Rusland zette Shahed-aanvalsdrones in, waaronder jetvarianten, plus Gerbera-drones en 'Parodija'-lokdrone…",
+       "enSummary": "According to Ukraine's Air Force, as reported by ArmyInform, Russia launched 162 drones at Ukraine on the night of 28 November, 74 of them jet-powered Shaheds. The attack began at 18:00 on 27 November. It used Shahed-type strike drones, including jet variants, as well as Gerbera drones and 'Parodiya' decoys, launched…",
+       "sourceUrl": "https://armyinform.com.ua/2026/11/28/majzhe-polovyna-droniv-reaktyvni-rosiya-atakuvala-ukrayinu-ponad-160-bezpilotnykamy",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "perf",
+        "scale",
+        "counter"
+       ]
+      },
+      {
+       "id": "e-20261129-02",
+       "title": "Russian strikes on Ukraine 27-28 November: 162 drones, 74 of them jet-powered, with hits at 13 locations and daytime strikes on Kyiv's critical infrastructure",
+       "titleNl": "Russische aanvallen op Oekraïne 27-28 november: 162 drones, waarvan 74 met straalaandrijving, inslagen op 13 locaties en aanvallen bij daglicht op kritieke infrastructuur in Kyiv",
+       "category": "ttp",
+       "topics": [
+        "drones",
+        "air-defense",
+        "ew"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-11-27T20:31:00.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Oekraïense luchtmacht lanceerde Rusland in de nacht van 27 op 28 november 162 drones op Oekraïne, waarvan 74 met straalaandrijving. De mix bestond uit Shahed- en Gerbera-aanvalsdrones plus Parodiya-lokdrones, gelanceerd vanuit Orjol, Millerovo en Koersk in Rusland en vanuit bezet Donetsk en Hvardiiske op de…",
+       "enSummary": "According to Ukraine's Air Force, Russia launched 162 drones at Ukraine on the night of 27-28 November, 74 of them jet-powered. The mix was Shahed and Gerbera attack drones plus Parodiya decoys, launched from Oryol, Millerovo and Kursk in Russia and from occupied Donetsk and Hvardiiske in Crimea. By 08:00, aircraft, s…",
+       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/11/28/8065077",
+       "sourceCount": 7,
+       "signals": [
+        "loss"
+       ]
+      },
       {
        "id": "e-20261127-04",
        "title": "First Ukrainian air-defence unit begins combat use of the Celebra Tech Tryzub-3000 laser, which the crew says is aimed at Shaheds and reconnaissance drones",
@@ -92,77 +163,6 @@
         "deploy",
         "perf",
         "counter"
-       ]
-      },
-      {
-       "id": "e-20261126-08",
-       "title": "Russia strikes Ukraine on 24–27 November with ballistic missiles and 110–155 drones a night: Kyiv shopping centre and Kharkiv Aviation Institute hit, rail and businesses struck in nine oblasts, Zelensky warns of new massive strike",
-       "titleNl": "Rusland valt Oekraïne op 24–27 november aan met ballistische raketten en 110–155 drones per nacht: winkelcentrum Kyiv en Luchtvaartinstituut Charkiv geraakt, spoor en bedrijven in negen oblasten getroffen, Zelensky waarschuwt voor nieuwe massale aanval",
-       "category": "ttp",
-       "topics": [
-        "missiles",
-        "drones",
-        "glide-bombs",
-        "airforce"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-11-25T06:01:10.000Z",
-       "updatedAt": "2026-11-28T06:18:23.161Z",
-       "nlSummary": "Rusland zette op 24–27 november zijn gecombineerde raket- en dronecampagne tegen Oekraïne voort, met ruim honderd drones per nacht, waarvan meer dan de helft met straalmotor. Volgens de Oekraïense luchtmacht lanceerde Rusland in de nacht van 24 op 25 november 112 Shahed-drones (66 met straalmotor) plus Gerbera- en 'Pa…",
-       "enSummary": "Russia kept up its combined missile and drone campaign against Ukraine on 24–27 November, with more than a hundred drones a night, over half of them jet-powered. According to the Ukrainian Air Force, Russia launched 112 Shahed-type drones (66 jet-powered) plus Gerbera and 'Parodiya' decoys on the night of 24–25 Novemb…",
-       "sourceUrl": "https://kyivindependent.com/russia-slams-kyiv-in-ballistic-missile-attack-hits-shopping-center/",
-       "sourceCount": 23,
-       "signals": [
-        "loss"
-       ]
-      },
-      {
-       "id": "e-20261126-10",
-       "title": "Ukraine's 208th Brigade says it shot down a jet-powered Shahed with a gun-armed ground robot, as a third of jet Shaheds evaded interception in October",
-       "titleNl": "Oekraïense 208e brigade zegt een straalaangedreven Shahed te hebben neergeschoten met een bewapende grondrobot, terwijl een derde van de straal-Shaheds in oktober aan onderschepping ontsnapte",
-       "category": "weapon",
-       "topics": [
-        "air-defense",
-        "drones"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 1,
-       "publishedAt": "2026-11-24T17:15:44.000Z",
-       "updatedAt": null,
-       "nlSummary": "De Oekraïense 208e (Chersonse) luchtdoelraketbrigade zegt dat haar luchtafweerders op 23 november 2026 een Russische straalaangedreven Shahed (Geran) hebben neergeschoten met een op afstand bediend robotisch grondsysteem, en plaatste beelden, gefilmd door het optische vizier van het voertuig, waarop de treffer te zien…",
-       "enSummary": "Ukraine's 208th (Kherson) anti-aircraft missile brigade says its air-defence gunners shot down a Russian jet-powered Shahed (Geran) on 23 November 2026 using a remotely operated ground robotic system, and posted footage filmed through the vehicle's optical sight showing the hit. ArmyInform, the Ukrainian Defence Minis…",
-       "sourceUrl": "https://armyinform.com.ua/2026/11/24/robot-iz-kulemetom-proty-reaktyvnogo-shaheda-zenitnyky-208-yi-brygady-pokazaly-nezvychne-zbyttya",
-       "sourceCount": 3,
-       "signals": [
-        "loss",
-        "deploy",
-        "counter"
-       ]
-      },
-      {
-       "id": "e-20261125-14",
-       "title": "UK defence secretary Streeting, on first such visit to Kharkiv, announces additional RapidRanger launchers for Ukraine against Shahed drones",
-       "titleNl": "Britse defensieminister Streeting kondigt bij eerste bezoek aan Charkiv extra RapidRanger-lanceerinrichtingen voor Oekraïne aan tegen Shahed-drones",
-       "category": "weapon",
-       "topics": [
-        "air-defense",
-        "drones"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 1,
-       "publishedAt": "2026-11-24T14:05:00.000Z",
-       "updatedAt": null,
-       "nlSummary": "Op 24 november 2026 bezocht Wes Streeting als eerste Britse defensieminister Charkiv, op zo'n 20 kilometer van het front. Volgens Oekrajinska Pravda, op basis van The Guardian en het Britse ministerie van Defensie, kondigde hij aan dat het Verenigd Koninkrijk Oekraïne extra lanceerinrichtingen levert voor het luchtdoe…",
-       "enSummary": "On 24 November 2026 Wes Streeting became the first UK defence secretary to visit Kharkiv, about 20 km from the front line. According to Ukrainska Pravda, citing The Guardian and the UK Ministry of Defence, he announced that the UK will supply Ukraine with additional launchers for the RapidRanger surface-to-air missile…",
-       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/11/24/8064438",
-       "sourceCount": 1,
-       "signals": [
-        "deploy",
-        "scale"
        ]
       }
      ]
@@ -327,7 +327,7 @@
     "geran4": {
      "name": "Geran-4",
      "nameEn": "Geran-4",
-     "total": 23,
+     "total": 22,
      "signalCount": 6,
      "entries": [
       {
@@ -477,7 +477,7 @@
     "geran5": {
      "name": "Geran-5",
      "nameEn": "Geran-5",
-     "total": 32,
+     "total": 31,
      "signalCount": 5,
      "entries": [
       {
@@ -835,8 +835,8 @@
     "orlan": {
      "name": "Orlan-10",
      "nameEn": "Orlan-10",
-     "total": 5,
-     "signalCount": 5,
+     "total": 6,
+     "signalCount": 6,
      "entries": [
       {
        "id": "e-20261126-s01",
@@ -860,6 +860,30 @@
        "sourceCount": 1,
        "signals": [
         "counter"
+       ]
+      },
+      {
+       "id": "e-20261123-01",
+       "title": "Ukrainian naval drones sink Russian corvette Merkury in Libyan port of Benghazi; Zelensky concedes the strike was not coordinated with European partners",
+       "titleNl": "Oekraïense marinedrones laten Russisch korvet Merkury zinken in Libische haven Benghazi; Zelensky erkent dat de aanval niet met Europese partners was afgestemd",
+       "category": "ttp",
+       "topics": [
+        "naval-drones",
+        "navy",
+        "logistics"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 3,
+       "publishedAt": "2026-11-22T12:45:08.000Z",
+       "updatedAt": "2026-11-29T16:00:33.835Z",
+       "nlSummary": "Op 22 november 2026 werd het Russische marinekorvet Merkury (rompnummer 734), een schip van de Steregoesjtsji-klasse (Project 20380) dat in 2023 in dienst kwam en bewapend is met Kh-35-antischeepsraketten, getroffen terwijl het aangemeerd lag bij de marinebasis van Benghazi in Oost-Libië; het vloog in brand en sloeg o…",
+       "enSummary": "On 22 November 2026 the Russian Navy corvette Merkury (pennant 734), a Project 20380 Steregushchiy-class ship commissioned in 2023 and armed with Kh-35 anti-ship missiles, was struck while moored at the naval base in Benghazi, eastern Libya; it caught fire and capsized, and Vantor and Planet satellite imagery shows on…",
+       "sourceUrl": "https://defence-blog.com/russian-corvette-reportedly-destroyed-in-blast-at-libyan-port",
+       "sourceCount": 28,
+       "signals": [
+        "loss",
+        "deploy"
        ]
       },
       {
@@ -964,9 +988,57 @@
     "parodiya": {
      "name": "Parodiya",
      "nameEn": "Parodiya",
-     "total": 27,
+     "total": 28,
      "signalCount": 6,
      "entries": [
+      {
+       "id": "e-20261129-s02",
+       "title": "«Майже половина дронів — реактивні» / «Буде те саме, що зі звичайними «Шахедами»» (ArmyInform: 'Almost half the drones were jet-powered' / 'It will be the same as with ordinary Shaheds') — 74 of 162 drones in the 28 November attack were jet Shaheds, while a Symargl pilot predicts effective countermeasures within about three months",
+       "titleNl": "«Майже половина дронів — реактивні» / «Буде те саме, що зі звичайними «Шахедами»» (ArmyInform: 'Bijna de helft van de drones was straalaangedreven' / 'Het gaat net zo als met de gewone Shaheds') — 74 van de 162 drones bij de aanval van 28 november waren jet-Shaheds; een Symargl-piloot verwacht binnen ongeveer drie maanden effectieve tegenmaatregelen",
+       "category": "weapon",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "single",
+       "origin": "ua",
+       "significance": 2,
+       "publishedAt": "2026-11-28T06:19:09.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Oekraïense luchtmacht, geciteerd door ArmyInform, lanceerde Rusland in de nacht van 28 november 162 drones op Oekraïne, waarvan 74 straalaangedreven Shaheds. De aanval begon op 27 november om 18:00 uur. Rusland zette Shahed-aanvalsdrones in, waaronder jetvarianten, plus Gerbera-drones en 'Parodija'-lokdrone…",
+       "enSummary": "According to Ukraine's Air Force, as reported by ArmyInform, Russia launched 162 drones at Ukraine on the night of 28 November, 74 of them jet-powered Shaheds. The attack began at 18:00 on 27 November. It used Shahed-type strike drones, including jet variants, as well as Gerbera drones and 'Parodiya' decoys, launched…",
+       "sourceUrl": "https://armyinform.com.ua/2026/11/28/majzhe-polovyna-droniv-reaktyvni-rosiya-atakuvala-ukrayinu-ponad-160-bezpilotnykamy",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "perf",
+        "scale",
+        "counter"
+       ]
+      },
+      {
+       "id": "e-20261129-02",
+       "title": "Russian strikes on Ukraine 27-28 November: 162 drones, 74 of them jet-powered, with hits at 13 locations and daytime strikes on Kyiv's critical infrastructure",
+       "titleNl": "Russische aanvallen op Oekraïne 27-28 november: 162 drones, waarvan 74 met straalaandrijving, inslagen op 13 locaties en aanvallen bij daglicht op kritieke infrastructuur in Kyiv",
+       "category": "ttp",
+       "topics": [
+        "drones",
+        "air-defense",
+        "ew"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-11-27T20:31:00.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Oekraïense luchtmacht lanceerde Rusland in de nacht van 27 op 28 november 162 drones op Oekraïne, waarvan 74 met straalaandrijving. De mix bestond uit Shahed- en Gerbera-aanvalsdrones plus Parodiya-lokdrones, gelanceerd vanuit Orjol, Millerovo en Koersk in Rusland en vanuit bezet Donetsk en Hvardiiske op de…",
+       "enSummary": "According to Ukraine's Air Force, Russia launched 162 drones at Ukraine on the night of 27-28 November, 74 of them jet-powered. The mix was Shahed and Gerbera attack drones plus Parodiya decoys, launched from Oryol, Millerovo and Kursk in Russia and from occupied Donetsk and Hvardiiske in Crimea. By 08:00, aircraft, s…",
+       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/11/28/8065077",
+       "sourceCount": 7,
+       "signals": [
+        "loss"
+       ]
+      },
       {
        "id": "e-20261126-08",
        "title": "Russia strikes Ukraine on 24–27 November with ballistic missiles and 110–155 drones a night: Kyiv shopping centre and Kharkiv Aviation Institute hit, rail and businesses struck in nine oblasts, Zelensky warns of new massive strike",
@@ -1061,62 +1133,63 @@
         "loss",
         "deploy"
        ]
-      },
-      {
-       "id": "e-20261121-01",
-       "title": "Russia strikes Ukraine with over 100 missiles and some 400 drones, hitting three Kyiv bridges and energy sites; ballistic strike on central Kryvyi Rih kills child and paramedic",
-       "titleNl": "Rusland bestookt Oekraïne met ruim 100 raketten en zo'n 400 drones, raakt drie bruggen in Kyiv en energielocaties; ballistische aanval op centrum Kryvyi Rih doodt kind en ambulancemedewerker",
-       "category": "ttp",
-       "topics": [
-        "missiles",
-        "drones",
-        "air-defense"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 3,
-       "publishedAt": "2026-11-20T07:02:22.000Z",
-       "updatedAt": null,
-       "nlSummary": "In de nacht van 19 op 20 november voerde Rusland een van zijn zwaarste gecombineerde aanvallen op Oekraïne uit. Volgens luchtmachtwoordvoerder Joerij Ihnat ging het om ongeveer 100 raketten (80 kruisvluchtwapens, waaronder Kalibrs vanaf schepen en daarna Kh-101's, plus tot 20 ballistische raketten) en ongeveer 400 dro…",
-       "enSummary": "Overnight on 19-20 November Russia launched one of its heaviest combined strikes on Ukraine. According to Air Force spokesperson Yurii Ihnat, it involved about 100 missiles (80 cruise missiles, among them ship-launched Kalibrs followed by Kh-101s, plus up to 20 ballistic missiles) and about 400 drones, roughly 120 of…",
-       "sourceUrl": "https://meduza.io/en/news/2026/11/20/russian-missile-and-drone-attack-on-kyiv-kills-three-and-damages-three-dnipro-bridges-mayor-says",
-       "sourceCount": 9,
-       "signals": [
-        "loss",
-        "deploy"
-       ]
-      },
-      {
-       "id": "e-20261120-01",
-       "title": "Russian drone attack on Kyiv on 19 November kills one and damages the Dutch and Austrian embassies and St. Volodymyr's Cathedral, two days after Ukraine's strike on the Crimean Bridge",
-       "titleNl": "Russische droneaanval op Kyiv op 19 november doodt één persoon en beschadigt de Nederlandse en Oostenrijkse ambassade en de Sint-Volodymyrkathedraal, twee dagen na de Oekraïense aanval op de Krimbrug",
-       "category": "ttp",
-       "topics": [
-        "drones",
-        "missiles",
-        "air-defense"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-11-19T06:15:00.000Z",
-       "updatedAt": null,
-       "nlSummary": "Rusland viel Oekraïne vanaf 18 november 18.00 uur aan met Oniks-antischeepsraketten vanaf de bezette Krim en, volgens de Oekraïense luchtmacht, 98 Shahed-drones (waarvan 61 met straalmotor) en Gerbera-aanvalsdrones, aangevuld met Parodiya-lokdrones. Die werden gelanceerd vanuit Orjol, Koersk, Sjatalovo, Millerovo, het…",
-       "enSummary": "Russia attacked Ukraine from 18:00 on 18 November with Oniks anti-ship missiles launched from occupied Crimea and, according to Ukraine's Air Force, 98 Shahed (61 of them jet-powered) and Gerbera attack drones plus Parodiya decoys, launched from Oryol, Kursk, Shatalovo, Millerovo, occupied Donetsk and Hvardiiske in Cr…",
-       "sourceUrl": "https://kyivindependent.com/breaking-dutch-embassy-damaged-in-russian-drone-strike-on-kyiv/",
-       "sourceCount": 5,
-       "signals": [
-        "loss"
-       ]
       }
      ]
     },
     "gerbera": {
      "name": "Gerbera",
      "nameEn": "Gerbera",
-     "total": 39,
+     "total": 41,
      "signalCount": 6,
      "entries": [
+      {
+       "id": "e-20261129-s02",
+       "title": "«Майже половина дронів — реактивні» / «Буде те саме, що зі звичайними «Шахедами»» (ArmyInform: 'Almost half the drones were jet-powered' / 'It will be the same as with ordinary Shaheds') — 74 of 162 drones in the 28 November attack were jet Shaheds, while a Symargl pilot predicts effective countermeasures within about three months",
+       "titleNl": "«Майже половина дронів — реактивні» / «Буде те саме, що зі звичайними «Шахедами»» (ArmyInform: 'Bijna de helft van de drones was straalaangedreven' / 'Het gaat net zo als met de gewone Shaheds') — 74 van de 162 drones bij de aanval van 28 november waren jet-Shaheds; een Symargl-piloot verwacht binnen ongeveer drie maanden effectieve tegenmaatregelen",
+       "category": "weapon",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "single",
+       "origin": "ua",
+       "significance": 2,
+       "publishedAt": "2026-11-28T06:19:09.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Oekraïense luchtmacht, geciteerd door ArmyInform, lanceerde Rusland in de nacht van 28 november 162 drones op Oekraïne, waarvan 74 straalaangedreven Shaheds. De aanval begon op 27 november om 18:00 uur. Rusland zette Shahed-aanvalsdrones in, waaronder jetvarianten, plus Gerbera-drones en 'Parodija'-lokdrone…",
+       "enSummary": "According to Ukraine's Air Force, as reported by ArmyInform, Russia launched 162 drones at Ukraine on the night of 28 November, 74 of them jet-powered Shaheds. The attack began at 18:00 on 27 November. It used Shahed-type strike drones, including jet variants, as well as Gerbera drones and 'Parodiya' decoys, launched…",
+       "sourceUrl": "https://armyinform.com.ua/2026/11/28/majzhe-polovyna-droniv-reaktyvni-rosiya-atakuvala-ukrayinu-ponad-160-bezpilotnykamy",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "perf",
+        "scale",
+        "counter"
+       ]
+      },
+      {
+       "id": "e-20261129-02",
+       "title": "Russian strikes on Ukraine 27-28 November: 162 drones, 74 of them jet-powered, with hits at 13 locations and daytime strikes on Kyiv's critical infrastructure",
+       "titleNl": "Russische aanvallen op Oekraïne 27-28 november: 162 drones, waarvan 74 met straalaandrijving, inslagen op 13 locaties en aanvallen bij daglicht op kritieke infrastructuur in Kyiv",
+       "category": "ttp",
+       "topics": [
+        "drones",
+        "air-defense",
+        "ew"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-11-27T20:31:00.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Oekraïense luchtmacht lanceerde Rusland in de nacht van 27 op 28 november 162 drones op Oekraïne, waarvan 74 met straalaandrijving. De mix bestond uit Shahed- en Gerbera-aanvalsdrones plus Parodiya-lokdrones, gelanceerd vanuit Orjol, Millerovo en Koersk in Rusland en vanuit bezet Donetsk en Hvardiiske op de…",
+       "enSummary": "According to Ukraine's Air Force, Russia launched 162 drones at Ukraine on the night of 27-28 November, 74 of them jet-powered. The mix was Shahed and Gerbera attack drones plus Parodiya decoys, launched from Oryol, Millerovo and Kursk in Russia and from occupied Donetsk and Hvardiiske in Crimea. By 08:00, aircraft, s…",
+       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/11/28/8065077",
+       "sourceCount": 7,
+       "signals": [
+        "loss"
+       ]
+      },
       {
        "id": "e-20261126-08",
        "title": "Russia strikes Ukraine on 24–27 November with ballistic missiles and 110–155 drones a night: Kyiv shopping centre and Kharkiv Aviation Institute hit, rail and businesses struck in nine oblasts, Zelensky warns of new massive strike",
@@ -1209,64 +1282,39 @@
        "signals": [
         "loss"
        ]
-      },
-      {
-       "id": "e-20261121-08",
-       "title": "Russia follows the 20 November strike with a second overnight attack: three ballistic missiles and 148 drones, fires in Kyiv and a repeat hit on Kryvyi Rih industry",
-       "titleNl": "Rusland laat op de aanval van 20 november een tweede nachtelijke aanval volgen: drie ballistische raketten en 148 drones, branden in Kyiv en opnieuw een treffer op industrie in Kryvyi Rih",
-       "category": "ttp",
-       "topics": [
-        "drones",
-        "missiles",
-        "air-defense",
-        "ew"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 1,
-       "publishedAt": "2026-11-21T02:55:00.000Z",
-       "updatedAt": null,
-       "nlSummary": "Een dag na de massale Russische aanval van 20 november voerde Rusland in de nacht naar 21 november opnieuw een gecombineerde aanval op Oekraïne uit. Volgens de Oekraïense luchtmacht begon de aanval op 20 november om 18:00 uur en werden drie ballistische raketten ingezet, van de typen Iskander-M, KN-23 en S-400, gelanc…",
-       "enSummary": "One day after the massive Russian strike of 20 November, Russia launched a further combined attack on Ukraine overnight into 21 November. According to the Ukrainian Air Force, the attack began at 18:00 on 20 November and involved three ballistic missiles, of the Iskander-M, KN-23 and S-400 types, launched from Russia'…",
-       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/11/21/8063901",
-       "sourceCount": 3,
-       "signals": [
-        "loss",
-        "deploy"
-       ]
-      },
-      {
-       "id": "e-20261121-01",
-       "title": "Russia strikes Ukraine with over 100 missiles and some 400 drones, hitting three Kyiv bridges and energy sites; ballistic strike on central Kryvyi Rih kills child and paramedic",
-       "titleNl": "Rusland bestookt Oekraïne met ruim 100 raketten en zo'n 400 drones, raakt drie bruggen in Kyiv en energielocaties; ballistische aanval op centrum Kryvyi Rih doodt kind en ambulancemedewerker",
-       "category": "ttp",
-       "topics": [
-        "missiles",
-        "drones",
-        "air-defense"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 3,
-       "publishedAt": "2026-11-20T07:02:22.000Z",
-       "updatedAt": null,
-       "nlSummary": "In de nacht van 19 op 20 november voerde Rusland een van zijn zwaarste gecombineerde aanvallen op Oekraïne uit. Volgens luchtmachtwoordvoerder Joerij Ihnat ging het om ongeveer 100 raketten (80 kruisvluchtwapens, waaronder Kalibrs vanaf schepen en daarna Kh-101's, plus tot 20 ballistische raketten) en ongeveer 400 dro…",
-       "enSummary": "Overnight on 19-20 November Russia launched one of its heaviest combined strikes on Ukraine. According to Air Force spokesperson Yurii Ihnat, it involved about 100 missiles (80 cruise missiles, among them ship-launched Kalibrs followed by Kh-101s, plus up to 20 ballistic missiles) and about 400 drones, roughly 120 of…",
-       "sourceUrl": "https://meduza.io/en/news/2026/11/20/russian-missile-and-drone-attack-on-kyiv-kills-three-and-damages-three-dnipro-bridges-mayor-says",
-       "sourceCount": 9,
-       "signals": [
-        "loss",
-        "deploy"
-       ]
       }
      ]
     },
     "molniya2": {
      "name": "Molniya-2",
      "nameEn": "Molniya-2",
-     "total": 25,
+     "total": 26,
      "signalCount": 6,
      "entries": [
+      {
+       "id": "e-20261129-s04",
+       "title": "«Ми себе в камеру побачили» (ArmyInform: 'We saw ourselves in their camera') — Ukraine's 39th Anti-Aircraft Missile Regiment says its interceptor drones went from about 5 to 1,000 Russian drones downed per month in just over a year, including by ramming",
+       "titleNl": "«Ми себе в камеру побачили» (ArmyInform: 'We zagen onszelf in hun camera') — Oekraïens 39e Luchtdoelraketregiment: interceptordrones schoten in iets meer dan een jaar niet meer zo'n 5 maar 1.000 Russische drones per maand neer, onder meer door ramming",
+       "category": "ttp",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "single",
+       "origin": "ua",
+       "significance": 2,
+       "publishedAt": "2026-11-27T18:14:32.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Oekraïense Groepering 'Zuid', die gevechtsbeelden vrijgaf, ging de interceptordrone-eenheid 'Posipaky' van het 39e Luchtdoelraketregiment in iets meer dan een jaar van ongeveer vijf vernietigde Russische drones per maand naar ongeveer 1.000. Dat is een stijging met een factor 200. Het gaat om Russische aanv…",
+       "enSummary": "According to Ukraine's 'South' Group of Forces, which released combat footage, the 'Posipaky' interceptor-drone unit of the 39th Anti-Aircraft Missile Regiment went from about five Russian drones destroyed per month to about 1,000 in just over a year. That is a 200-fold increase. The targets are Russian strike and rec…",
+       "sourceUrl": "https://armyinform.com.ua/2026/11/27/my-sebe-v-kameru-pobachyly-yak-ukrayinski-perehoplyuvachi-zustrichayutsya-z-rosijskymy-dronamy-lob-u-lob",
+       "sourceCount": 1,
+       "signals": [
+        "loss",
+        "deploy",
+        "scale"
+       ]
+      },
       {
        "id": "e-20261128-s09",
        "title": "«Молния-13» / «НАБАТ V.3» (Dva Mayora: 'Molniya-13' / 'NABAT V.3') — milblogger on a mine-laying drone with digital video and a volunteer-supplied FPV video interceptor",
@@ -1377,36 +1425,14 @@
        "signals": [
         "deploy"
        ]
-      },
-      {
-       "id": "e-20261114-s01",
-       "title": "«Молния ПВО на защите НПЗ» (Dva Mayora: 'Molniya air defence protecting the refinery') — BARS volunteer crews claim 7 of 7 drones downed with autonomous Molniya interceptors at Omsk refinery",
-       "titleNl": "«Молния ПВО на защите НПЗ» (Dva Mayora: 'Molniya-luchtverdediging beschermt de raffinaderij') — BARS-vrijwilligers claimen 7 van 7 drones neergehaald met autonome Molniya-interceptors bij raffinaderij Omsk",
-       "category": "weapon",
-       "topics": [
-        "drones",
-        "air-defense"
-       ],
-       "stream": "single",
-       "origin": "ru",
-       "significance": 2,
-       "publishedAt": "2026-11-13T15:59:02.000Z",
-       "updatedAt": null,
-       "nlSummary": "Het Russische milblogger-kanaal Dva Mayora plaatste beelden die het omschrijft als BARS-ploegen (Russische vrijwillige reserve-eenheden) die een droneaanval op de olieraffinaderij van Omsk in West-Siberië afslaan. Volgens het bericht zetten de ploegen zeven Molniya-interceptordrones in de luchtverdedigingsrol in en ve…",
-       "enSummary": "The Russian milblogger channel Dva Mayora posted footage it describes as BARS crews (Russian volunteer reserve formations) repelling a drone attack on the Omsk oil refinery in western Siberia. According to the post, the crews launched seven Molniya interceptor drones in the air-defence role and destroyed seven hostile…",
-       "sourceUrl": "https://t.me/dva_majors/101980",
-       "sourceCount": 1,
-       "signals": [
-        "loss"
-       ]
       }
      ]
     },
     "garpiya": {
      "name": "Garpiya",
      "nameEn": "Garpiya",
-     "total": 4,
-     "signalCount": 4,
+     "total": 3,
+     "signalCount": 3,
      "entries": [
       {
        "id": "e-20261026-s07",
@@ -1473,28 +1499,6 @@
        "sourceUrl": "https://topwar.ru/292141-vsled-za-geranjami-siker-vs-rf-nachali-primenjat-reaktivnye-bpla-garpija-a1.html",
        "sourceCount": 1,
        "signals": [
-        "perf"
-       ]
-      },
-      {
-       "id": "e-20260930-s02",
-       "title": "Россия впервые представит экспортную версию БПЛА «Гарпия-А1» в КНР и Вьетнаме",
-       "titleNl": "Rusland toont exportversie van langeafstandsaanvalsdrone Garpija-A1 voor het eerst in China en Vietnam",
-       "category": "weapon",
-       "topics": [
-        "drones"
-       ],
-       "stream": "single",
-       "origin": "ru",
-       "significance": 2,
-       "publishedAt": "2026-09-29T10:16:54.000Z",
-       "updatedAt": "2026-09-30T07:00:00.000Z",
-       "nlSummary": "Topwar (Vojennoje Obozrenieje, 29 sep 2026) meldt dat het lucht- en ruimteverdedigingsconcern Almaz-Antej de exportversie van zijn onbemande langeafstandsaanvalssysteem 'Garpija-A1 (E)' (Harpij-A1) voor het eerst wil tonen op de Vietnam Defence Show in Vietnam en op Airshow China. De drone is een eigen ontwikkeling va…",
-       "enSummary": "Topwar (Voennoye Obozreniye, 29 Sep 2026) reports that the Almaz-Antey air and space defence concern plans to show the export version of its long-range 'Garpiya-A1 (E)' (Harpy-A1) unmanned strike system for the first time at the Vietnam Defence Show in Vietnam and at Airshow China. The drone is Almaz-Antey's own devel…",
-       "sourceUrl": "https://topwar.ru/290694-rossija-vpervye-predstavit-jeksportnuju-versiju-bpla-garpija-a1-v-knr-i-vetname.html",
-       "sourceCount": 1,
-       "signals": [
-        "deploy",
         "perf"
        ]
       }
@@ -1685,9 +1689,33 @@
     "orion": {
      "name": "Orion",
      "nameEn": "Orion",
-     "total": 2,
-     "signalCount": 2,
+     "total": 3,
+     "signalCount": 3,
      "entries": [
+      {
+       "id": "e-20261129-07",
+       "title": "France launches a counter-drone pact with its defence industry, extending its drone pact to aerial, maritime and ground threats until summer 2027",
+       "titleNl": "Frankrijk start een counter-dronepact met zijn defensie-industrie, een uitbreiding van het dronepact naar dreigingen in de lucht, op zee en op land tot de zomer van 2027",
+       "category": "org",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-11-27T11:12:42.000Z",
+       "updatedAt": null,
+       "nlSummary": "Frankrijk is met zijn defensie-industrie een counter-dronepact begonnen. Het voegt een counter-dronepoot toe aan het dronepact dat het Franse defensiematerieelbureau DGA en de industrievereniging Gicat in juni 2024 startten. Net als de bestaande pacten brengt het bedrijven en militaire eindgebruikers samen, schrapt he…",
+       "enSummary": "France has launched a counter-drone pact with its defence industry. It adds a counter-drone strand to the drone pact started in June 2024 by the Directorate General for Armament (DGA) and the industry association Gicat. Like the existing pacts, it brings firms and military end users together, cuts procurement red tape…",
+       "sourceUrl": "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts",
+       "sourceCount": 1,
+       "signals": [
+        "deploy",
+        "scale",
+        "counter"
+       ]
+      },
       {
        "id": "e-20261114-s08",
        "title": "«Російська розвідка втрачає «очі»: «Прибульці» 115-ї бригади показали збиття дронів ZALA» (ArmyInform: 'Russian reconnaissance is losing its \"eyes\": the 115th Brigade's \"Prybultsi\" show ZALA drones being shot down') — 115th Brigade air-defence unit publishes ZALA shoot-downs",
@@ -1850,9 +1878,31 @@
     "fpv": {
      "name": "FPV-drones",
      "nameEn": "FPV-drones",
-     "total": 101,
-     "signalCount": 6,
+     "total": 100,
+     "signalCount": 5,
      "entries": [
+      {
+       "id": "e-20261129-s07",
+       "title": "«Финал тактики малых групп на спецоперации» (Topwar: 'The end of small-group tactics in the special operation') — Ukraine's adoption of Russian infiltration tactics has slowed the Russian advance, and the way out is robotisation or air superiority",
+       "titleNl": "«Финал тактики малых групп на спецоперации» (Topwar: 'Het einde van de kleine-groepentactiek in de speciale operatie') — Oekraïne heeft de Russische infiltratietactiek overgenomen, wat de Russische opmars vertraagt; uitweg ligt in robotisering of luchtoverwicht",
+       "category": "ttp",
+       "topics": [
+        "doctrine",
+        "drones",
+        "airforce",
+        "ew"
+       ],
+       "stream": "single",
+       "origin": "ru",
+       "significance": 2,
+       "publishedAt": "2026-11-29T00:25:16.000Z",
+       "updatedAt": null,
+       "nlSummary": "In een analyse voor Topwar beschrijft auteur Jevgeni Fedorov hoe de Russische aanvalstactiek zich heeft ontwikkeld. Volgens hem zette het Russische leger als eerste systematisch kleine stormgroepen in, in het najaar van 2022 en de winter van 2023 bij Soledar en Bachmoet ('Artjomovsk'). Wagner-stormeenheden begonnen me…",
+       "enSummary": "In an analysis for Topwar, author Yevgeny Fedorov traces how Russian assault tactics evolved. He says the Russian army was the first to use small assault groups systematically, in autumn 2022 and winter 2023 at Soledar and Bakhmut ('Artyomovsk'). Wagner assault detachments started with groups of 5–10 men split into fi…",
+       "sourceUrl": "https://topwar.ru/294156-final-taktiki-malyh-grupp-na-specoperacii.html",
+       "sourceCount": 1,
+       "signals": []
+      },
       {
        "id": "e-20261127-04",
        "title": "First Ukrainian air-defence unit begins combat use of the Celebra Tech Tryzub-3000 laser, which the crew says is aimed at Shaheds and reconnaissance drones",
@@ -1970,28 +2020,6 @@
         "deploy",
         "perf",
         "counter"
-       ]
-      },
-      {
-       "id": "e-20261125-10",
-       "title": "Russian drone strikes on Ukraine, 23-25 November: Korosten railway station hit as Russia widens its campaign against the railways; FPV drones hit civilian vehicles, a bus and energy workers near the front",
-       "titleNl": "Russische droneaanvallen op Oekraïne, 23-25 november: station Korosten getroffen terwijl Rusland zijn campagne tegen het spoor verbreedt; FPV-drones raken burgerauto's, een bus en energiewerkers nabij het front",
-       "category": "ttp",
-       "topics": [
-        "drones",
-        "logistics"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-11-23T19:29:02.000Z",
-       "updatedAt": null,
-       "nlSummary": "Op 24 november viel een Russische drone het station van Korosten in de oblast Zjytomyr aan terwijl daar een elektrische trein stond. Volgens Oekrzaliznytsja (de Oekraïense spoorwegen) en het hoofd van de oblast Zjytomyr, Vitalii Boenetsjko, kwam één persoon om door brokstukken en raakten er twee gewond. Na een waarsch…",
-       "enSummary": "On 24 November a Russian drone attacked the railway station in Korosten, Zhytomyr Oblast, while an electric train was standing there. According to Ukrzaliznytsia (Ukrainian Railways) and Zhytomyr Oblast head Vitalii Bunechko, debris killed one person and injured two. After a warning from the railway's monitoring centr…",
-       "sourceUrl": "https://euromaidanpress.com/2026/11/23/first-russia-closed-ukraines-skies-now-it-is-hunting-the-railway-that-moves-the-country",
-       "sourceCount": 10,
-       "signals": [
-        "loss"
        ]
       }
      ]
@@ -2435,9 +2463,81 @@
     "hardkill": {
      "name": "Hard-kill counter-UAS",
      "nameEn": "Hard-kill counter-UAS",
-     "total": 76,
+     "total": 79,
      "signalCount": 5,
      "entries": [
+      {
+       "id": "e-20261129-09",
+       "title": "Brave1: a private air-defence team has downed a jet-powered Geran with an unnamed Ukrainian laser, a report that may be the Blysk kill retold rather than a second one",
+       "titleNl": "Brave1: een particulier luchtverdedigingsteam heeft een jet-Geran neergehaald met een niet bij naam genoemde Oekraïense laser; het bericht kan de Blysk-onderschepping opnieuw vertellen in plaats van een tweede te melden",
+       "category": "weapon",
+       "topics": [
+        "air-defense",
+        "drones"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-11-28T08:18:19.000Z",
+       "updatedAt": null,
+       "nlSummary": "Militarnyi meldt dat het Brave1-defensietechnologiecluster heeft laten weten dat een Oekraïense gevechtslaser een Russische straalaangedreven strike-drone van het Shahed-type (Geran) heeft neergehaald. De laser is gebouwd door een ontvanger van een Brave1-subsidie, en een particulier luchtverdedigingsteam voerde de on…",
+       "enSummary": "Militarnyi says the Brave1 defence-technology cluster told it that a Ukrainian combat laser shot down a Russian jet-powered Shahed-type (Geran) strike drone. The laser was built by a recipient of a Brave1 grant, and a private air-defence team carried out the interception. Neither the laser system nor the team is named…",
+       "sourceUrl": "https://militarnyi.com/en/news/private-air-defense-shoots-down-jet-powered-geran-drone-using-ukrainian-laser/",
+       "sourceCount": 1,
+       "signals": [
+        "loss",
+        "deploy"
+       ]
+      },
+      {
+       "id": "e-20261129-s02",
+       "title": "«Майже половина дронів — реактивні» / «Буде те саме, що зі звичайними «Шахедами»» (ArmyInform: 'Almost half the drones were jet-powered' / 'It will be the same as with ordinary Shaheds') — 74 of 162 drones in the 28 November attack were jet Shaheds, while a Symargl pilot predicts effective countermeasures within about three months",
+       "titleNl": "«Майже половина дронів — реактивні» / «Буде те саме, що зі звичайними «Шахедами»» (ArmyInform: 'Bijna de helft van de drones was straalaangedreven' / 'Het gaat net zo als met de gewone Shaheds') — 74 van de 162 drones bij de aanval van 28 november waren jet-Shaheds; een Symargl-piloot verwacht binnen ongeveer drie maanden effectieve tegenmaatregelen",
+       "category": "weapon",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "single",
+       "origin": "ua",
+       "significance": 2,
+       "publishedAt": "2026-11-28T06:19:09.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Oekraïense luchtmacht, geciteerd door ArmyInform, lanceerde Rusland in de nacht van 28 november 162 drones op Oekraïne, waarvan 74 straalaangedreven Shaheds. De aanval begon op 27 november om 18:00 uur. Rusland zette Shahed-aanvalsdrones in, waaronder jetvarianten, plus Gerbera-drones en 'Parodija'-lokdrone…",
+       "enSummary": "According to Ukraine's Air Force, as reported by ArmyInform, Russia launched 162 drones at Ukraine on the night of 28 November, 74 of them jet-powered Shaheds. The attack began at 18:00 on 27 November. It used Shahed-type strike drones, including jet variants, as well as Gerbera drones and 'Parodiya' decoys, launched…",
+       "sourceUrl": "https://armyinform.com.ua/2026/11/28/majzhe-polovyna-droniv-reaktyvni-rosiya-atakuvala-ukrayinu-ponad-160-bezpilotnykamy",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "perf",
+        "scale",
+        "counter"
+       ]
+      },
+      {
+       "id": "e-20261129-s04",
+       "title": "«Ми себе в камеру побачили» (ArmyInform: 'We saw ourselves in their camera') — Ukraine's 39th Anti-Aircraft Missile Regiment says its interceptor drones went from about 5 to 1,000 Russian drones downed per month in just over a year, including by ramming",
+       "titleNl": "«Ми себе в камеру побачили» (ArmyInform: 'We zagen onszelf in hun camera') — Oekraïens 39e Luchtdoelraketregiment: interceptordrones schoten in iets meer dan een jaar niet meer zo'n 5 maar 1.000 Russische drones per maand neer, onder meer door ramming",
+       "category": "ttp",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "single",
+       "origin": "ua",
+       "significance": 2,
+       "publishedAt": "2026-11-27T18:14:32.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Oekraïense Groepering 'Zuid', die gevechtsbeelden vrijgaf, ging de interceptordrone-eenheid 'Posipaky' van het 39e Luchtdoelraketregiment in iets meer dan een jaar van ongeveer vijf vernietigde Russische drones per maand naar ongeveer 1.000. Dat is een stijging met een factor 200. Het gaat om Russische aanv…",
+       "enSummary": "According to Ukraine's 'South' Group of Forces, which released combat footage, the 'Posipaky' interceptor-drone unit of the 39th Anti-Aircraft Missile Regiment went from about five Russian drones destroyed per month to about 1,000 in just over a year. That is a 200-fold increase. The targets are Russian strike and rec…",
+       "sourceUrl": "https://armyinform.com.ua/2026/11/27/my-sebe-v-kameru-pobachyly-yak-ukrayinski-perehoplyuvachi-zustrichayutsya-z-rosijskymy-dronamy-lob-u-lob",
+       "sourceCount": 1,
+       "signals": [
+        "loss",
+        "deploy",
+        "scale"
+       ]
+      },
       {
        "id": "e-20261128-01",
        "title": "Ukrainian drones hit St. Petersburg area and Tula Oblast; rubber plant linked to Iskander fuel set ablaze",
@@ -2503,81 +2603,6 @@
        "sourceUrl": "https://topwar.ru/294131-na-nashih-glazah-rozhdaetsja-novyj-klass-korablej.html",
        "sourceCount": 1,
        "signals": [
-        "counter"
-       ]
-      },
-      {
-       "id": "e-20261126-02",
-       "title": "Germany plans first Bundeswehr drone regiment from 2027, with Ukrainian systems including the Flamingo cruise missile in its deep-strike arsenal",
-       "titleNl": "Duitsland plant vanaf 2027 eerste droneregiment van de Bundeswehr, met Oekraïense systemen waaronder de Flamingo-kruisvluchtraket voor diepe aanvallen",
-       "category": "org",
-       "topics": [
-        "drones",
-        "missiles",
-        "doctrine"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-11-25T08:22:22.000Z",
-       "updatedAt": null,
-       "nlSummary": "Volgens interne Duitse overheidsdocumenten die POLITICO in handen kreeg, en waarover Militarnyi bericht, wil de Duitse landmacht in 2027 beginnen met de opbouw van het eerste droneregiment van de Bundeswehr. Het regiment begint met ongeveer 350 militairen en groeit tot ongeveer 600 in 2029. De geplande opbouw telt zes…",
-       "enSummary": "Internal German government documents obtained by POLITICO, and reported by Militarnyi, show the German Army plans to begin forming the Bundeswehr's first dedicated drone regiment in 2027. It would start with about 350 personnel and grow to about 600 by 2029. The planned structure has six companies: one for reconnaissa…",
-       "sourceUrl": "https://militarnyi.com/en/news/germany-to-establish-its-first-drone-regiment-equipped-with-ukrainian-made-drones-and-missiles/",
-       "sourceCount": 2,
-       "signals": [
-        "deploy",
-        "perf",
-        "counter"
-       ]
-      },
-      {
-       "id": "e-20261125-07",
-       "title": "Ukrainian SPYS interceptor drone destroys a Russian Geran-5 K5-K, the jet variant Ukrainian intelligence classes as a small cruise missile",
-       "titleNl": "Oekraïense SPYS-interceptordrone vernietigt Russische Geran-5 K5-K, de straalvariant die de Oekraïense inlichtingendienst als kleine kruisvluchtraket indeelt",
-       "category": "weapon",
-       "topics": [
-        "drones",
-        "air-defense"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-11-23T13:52:13.000Z",
-       "updatedAt": null,
-       "nlSummary": "Quantum WIY Industries, een Duits-Oekraïense joint venture van de Duitse dronebouwer Quantum Systems, zegt dat zijn SPYS-interceptordrone een Russische Geran-5 K5-K heeft vernietigd 'tijdens gevechtstests in Oekraïne' en heeft een video van de onderschepping vrijgegeven, melden Militarnyi en Defence Blog. Het bedrijf…",
-       "enSummary": "Quantum WIY Industries, a German-Ukrainian joint venture of the German drone maker Quantum Systems, says its SPYS interceptor drone destroyed a Russian Geran-5 K5-K 'during combat testing in Ukraine' and released a video of the intercept, Militarnyi and Defence Blog report. The company told Militarnyi the target was b…",
-       "sourceUrl": "https://militarnyi.com/en/news/ukrainian-spys-intercepted-geran-5-450-km-h/",
-       "sourceCount": 3,
-       "signals": [
-        "loss",
-        "perf",
-        "scale",
-        "counter"
-       ]
-      },
-      {
-       "id": "e-20261123-05",
-       "title": "Belgian F-16s on NATO Baltic deployment seen carrying FZ275 laser-guided counter-drone rockets",
-       "titleNl": "Belgische F-16's in NAVO-inzet in de Baltische staten gezien met lasergeleide FZ275-raketten tegen drones",
-       "category": "weapon",
-       "topics": [
-        "air-defense",
-        "airforce",
-        "drones"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 1,
-       "publishedAt": "2026-11-22T18:06:32.000Z",
-       "updatedAt": null,
-       "nlSummary": "Belgische F-16's die deelnemen aan de NAVO-luchtpolitiemissie in de Baltische staten zijn gefotografeerd met pods vol lasergeleide 70mm-raketten van het type FZ275, bedoeld voor het bestrijden van drones. Dat meldt Militarnyi op basis van The Aviationist. De foto's, van luchtvaartfotograaf Gustavs Gailītis, tonen de t…",
-       "enSummary": "Belgian F-16s on NATO's air policing mission in the Baltic have been photographed carrying pods of FZ275 70mm laser-guided rockets meant for engaging drones. Militarnyi reports this, citing The Aviationist. The photos, by aviation photographer Gustavs Gailītis, show the jets flying over Riga on 18 November 2026 during…",
-       "sourceUrl": "https://militarnyi.com/en/news/belgian-f-16s-spotted-in-latvia-armed-with-fz275-counter-drone-guided-rockets/",
-       "sourceCount": 1,
-       "signals": [
-        "deploy",
-        "perf",
         "counter"
        ]
       }
@@ -3802,8 +3827,8 @@
     "sa15": {
      "name": "Tor-M2 (SA-15)",
      "nameEn": "Tor-M2 (SA-15)",
-     "total": 4,
-     "signalCount": 4,
+     "total": 3,
+     "signalCount": 3,
      "entries": [
       {
        "id": "e-20261030-s14",
@@ -3870,29 +3895,6 @@
        "signals": [
         "loss",
         "perf"
-       ]
-      },
-      {
-       "id": "e-20260930-s03",
-       "title": "МОГам на Запорожье дадут в помощь установку с ИИ и тормозами от велосипеда",
-       "titleNl": "Mobiele vuurgroepen bij Zaporizja krijgen zelfgebouwde anti-dronemitrailleurpost met AI en fietsremmen",
-       "category": "weapon",
-       "topics": [
-        "drones",
-        "air-defense"
-       ],
-       "stream": "single",
-       "origin": "ru",
-       "significance": 1,
-       "publishedAt": "2026-09-29T12:37:02.000Z",
-       "updatedAt": "2026-09-30T07:00:00.000Z",
-       "nlSummary": "WarGonzo (Telegram, 29 sep 2026) meldt dat Timoer, roepnaam 'Santa', commandant van de herstelcompagnie van het 70e regiment van de 42e Gardedivisie (richting Zaporizja), WarGonzo-correspondent Dmitri Seleznjov een experimentele anti-drone-installatie liet zien die zijn eenheid heeft gebouwd. Het gaat om een geautomat…",
-       "enSummary": "WarGonzo (Telegram, 29 Sep 2026) reports that Timur, call sign 'Santa', commander of the repair company of the 70th regiment of the 42nd Guards Division (Zaporizhzhia axis), showed WarGonzo correspondent Dmitry Seleznev an experimental counter-UAV installation built by his unit. It is described as an automated, AI-equ…",
-       "sourceUrl": "https://t.me/wargonzo/37280",
-       "sourceCount": 1,
-       "signals": [
-        "variant",
-        "counter"
        ]
       }
      ]
@@ -6169,9 +6171,33 @@
     "sa27": {
      "name": "Buk-M3 (SA-27)",
      "nameEn": "Buk-M3 (SA-27)",
-     "total": 5,
-     "signalCount": 5,
+     "total": 6,
+     "signalCount": 6,
      "entries": [
+      {
+       "id": "e-20261129-s05",
+       "title": "«Бук-М3», пункти управління та склади: Сили оборони уразили п’ять військових об’єктів ворога» (ArmyInform: 'Buk-M3, command posts and depots: Defence Forces hit five enemy military facilities') — Ukraine's General Staff claims strikes on a Buk-M3 near Kuroshany, two command posts and two depots in occupied Zaporizhzhia, Donetsk and Luhansk regions",
+       "titleNl": "«Бук-М3», пункти управління та склади: Сили оборони уразили п’ять військових об’єктів ворога» (ArmyInform: 'Buk-M3, commandoposten en depots: Verdedigingstroepen raken vijf vijandelijke militaire objecten') — de Oekraïense Generale Staf claimt treffers op een Buk-M3 bij Kurosjany, twee commandoposten en twee depots in bezet Zaporizja, Donetsk en Loehansk",
+       "category": "ttp",
+       "topics": [
+        "air-defense",
+        "command",
+        "logistics",
+        "drones"
+       ],
+       "stream": "single",
+       "origin": "ua",
+       "significance": 2,
+       "publishedAt": "2026-11-27T17:11:35.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Generale Staf van de Oekraïense strijdkrachten troffen de Oekraïense Verdedigingstroepen op 26 november en in de nacht van 27 november vijf Russische militaire doelen in bezet gebied. Het belangrijkste doel was een Buk-M3-luchtafweerraketsysteem bij Kurosjany in de oblast Zaporizja, de nieuwste versie uit d…",
+       "enSummary": "According to the General Staff of the Armed Forces of Ukraine, Ukrainian Defence Forces struck five Russian military targets in occupied territory on 26 November and during the night of 27 November. The headline target was a Buk-M3 surface-to-air missile system near Kuroshany in Zaporizhzhia region, the newest modific…",
+       "sourceUrl": "https://armyinform.com.ua/2026/11/27/buk-m3-punkty-upravlinnya-ta-sklady-syly-oborony-urazyly-pyat-vijskovyh-obyektiv-voroga",
+       "sourceCount": 2,
+       "signals": [
+        "loss"
+       ]
+      },
       {
        "id": "e-20261105-01",
        "title": "Ukrainian strike drone hits a Russian Buk-M3 air defence system on the move, video from the 3rd Army Corps shows",
@@ -7830,9 +7856,31 @@
     "kn23": {
      "name": "KN-23 (Hwasong-11A)",
      "nameEn": "KN-23 (Hwasong-11A)",
-     "total": 13,
+     "total": 14,
      "signalCount": 5,
      "entries": [
+      {
+       "id": "e-20261129-s08",
+       "title": "«ППО, пікапи та антибалістична система FREYJA: президент повідомив про підготовку нових рішень» (ArmyInform: 'Air defence, pickups and the FREYJA anti-ballistic system: the president announces new decisions are being prepared') — Zelensky says Ukraine is setting priorities and agreements with European manufacturers for its FREYJA anti-ballistic programme",
+       "titleNl": "«ППО, пікапи та антибалістична система FREYJA: президент повідомив про підготовку нових рішень» (ArmyInform: 'Luchtverdediging, pick-ups en het antiballistische systeem FREYJA: president kondigt voorbereiding van nieuwe besluiten aan') — Zelensky zegt dat Oekraïne prioriteiten en afspraken met Europese producenten vastlegt voor zijn antiballistische programma FREYJA",
+       "category": "weapon",
+       "topics": [
+        "air-defense",
+        "missiles"
+       ],
+       "stream": "single",
+       "origin": "ua",
+       "significance": 2,
+       "publishedAt": "2026-11-28T13:49:08.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens ArmyInform, het persbureau van het Oekraïense ministerie van Defensie, zei president Volodymyr Zelensky op 28 november dat hij een rapportage had gekregen van Pavlo Palisa. Die ging over de situatie aan het front, de behoeften van de troepen en contacten met bepaalde partners over leveringen van luchtverdedigi…",
+       "enSummary": "According to ArmyInform, the Ukrainian Defence Ministry's news agency, President Volodymyr Zelensky said on 28 November that he had received a report from Pavlo Palisa covering the situation at the front, the needs of the troops, and contacts with selected partners on deliveries of air defence systems, turrets and oth…",
+       "sourceUrl": "https://armyinform.com.ua/2026/11/28/ppo-pikapy-ta-antybalistychna-systema-freyja-prezydent-povidomyv-pro-pidgotovku-novyh-rishen",
+       "sourceCount": 1,
+       "signals": [
+        "counter"
+       ]
+      },
       {
        "id": "e-20261128-s02",
        "title": "«Без оснований» (Rybar: 'Without grounds') — milblogger dismisses Ukrainian intelligence claim that North Korea has paused arms deliveries to Russia",
@@ -7951,29 +7999,6 @@
         "loss",
         "deploy"
        ]
-      },
-      {
-       "id": "e-20261109-01",
-       "title": "Russia's 7–8 November strikes on Ukraine's power grid: 600,000+ customers cut off in Dnipropetrovsk, emergency outages and a 16th Zaporizhzhia NPP blackout this year; Zelensky counts 115 missiles and 3,000+ drones for the week",
-       "titleNl": "Russische aanvallen op het Oekraïense stroomnet van 7-8 november: 600.000+ afnemers zonder stroom in Dnipropetrovsk, noodafschakelingen en een 16e blackout van kerncentrale Zaporizja dit jaar; Zelensky telt 115 raketten en 3.000+ drones in een week",
-       "category": "ttp",
-       "topics": [
-        "drones",
-        "missiles",
-        "glide-bombs"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-11-08T05:44:26.000Z",
-       "updatedAt": "2026-11-09T06:17:54.038Z",
-       "nlSummary": "Rusland viel in het weekend van 7-8 november opnieuw het Oekraïense elektriciteits- en warmtenet aan. Volgens de Oekraïense luchtmacht, geciteerd door Euromaidan Press, ging het in de nacht van 8 november om drie geleide raketten van het type Ch-59/69 en 164 drones van het type Shahed, waarvan 112 met straalaandrijvin…",
-       "enSummary": "Russia struck Ukraine's electricity and heating network again over the weekend of 7-8 November. According to the Ukrainian Air Force, as cited by Euromaidan Press, the night of 8 November involved three Kh-59/69 guided missiles and 164 Shahed-type drones, 112 of them jet-powered, with hits recorded at 23 locations. Th…",
-       "sourceUrl": "https://tass.com/defense/2214397",
-       "sourceCount": 7,
-       "signals": [
-        "loss"
-       ]
       }
      ]
     },
@@ -8031,7 +8056,7 @@
        "nlSummary": "De nucleair aangedreven multifunctionele onderzeeër Perm, een serieboot van Projekt 885M (Jasen-M), is in dienst gesteld bij de Russische marine, meldt TASS op 27 november vanuit Severodvinsk (oblast Archangelsk). Marinecommandant admiraal Aleksandr Mojsejev meldde dat de boot de staatsproeven had afgerond en gereed w…",
        "enSummary": "The nuclear-powered multipurpose submarine Perm, a serial boat of Project 885M (Yasen-M), has been commissioned into the Russian Navy, TASS reports from Severodvinsk (Arkhangelsk region) on 27 November. Navy commander-in-chief Admiral Alexander Moiseyev reported that the boat had completed state trials and was ready f…",
        "sourceUrl": "https://tass.com/politics/2226229",
-       "sourceCount": 3,
+       "sourceCount": 4,
        "signals": [
         "deploy"
        ]
@@ -8461,9 +8486,31 @@
     "iskander": {
      "name": "Iskander-M (9K720)",
      "nameEn": "Iskander-M (9K720)",
-     "total": 35,
+     "total": 36,
      "signalCount": 6,
      "entries": [
+      {
+       "id": "e-20261129-s08",
+       "title": "«ППО, пікапи та антибалістична система FREYJA: президент повідомив про підготовку нових рішень» (ArmyInform: 'Air defence, pickups and the FREYJA anti-ballistic system: the president announces new decisions are being prepared') — Zelensky says Ukraine is setting priorities and agreements with European manufacturers for its FREYJA anti-ballistic programme",
+       "titleNl": "«ППО, пікапи та антибалістична система FREYJA: президент повідомив про підготовку нових рішень» (ArmyInform: 'Luchtverdediging, pick-ups en het antiballistische systeem FREYJA: president kondigt voorbereiding van nieuwe besluiten aan') — Zelensky zegt dat Oekraïne prioriteiten en afspraken met Europese producenten vastlegt voor zijn antiballistische programma FREYJA",
+       "category": "weapon",
+       "topics": [
+        "air-defense",
+        "missiles"
+       ],
+       "stream": "single",
+       "origin": "ua",
+       "significance": 2,
+       "publishedAt": "2026-11-28T13:49:08.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens ArmyInform, het persbureau van het Oekraïense ministerie van Defensie, zei president Volodymyr Zelensky op 28 november dat hij een rapportage had gekregen van Pavlo Palisa. Die ging over de situatie aan het front, de behoeften van de troepen en contacten met bepaalde partners over leveringen van luchtverdedigi…",
+       "enSummary": "According to ArmyInform, the Ukrainian Defence Ministry's news agency, President Volodymyr Zelensky said on 28 November that he had received a report from Pavlo Palisa covering the situation at the front, the needs of the troops, and contacts with selected partners on deliveries of air defence systems, turrets and oth…",
+       "sourceUrl": "https://armyinform.com.ua/2026/11/28/ppo-pikapy-ta-antybalistychna-systema-freyja-prezydent-povidomyv-pro-pidgotovku-novyh-rishen",
+       "sourceCount": 1,
+       "signals": [
+        "counter"
+       ]
+      },
       {
        "id": "e-20261128-01",
        "title": "Ukrainian drones hit St. Petersburg area and Tula Oblast; rubber plant linked to Iskander fuel set ablaze",
@@ -8582,31 +8629,6 @@
         "loss",
         "variant",
         "counter"
-       ]
-      },
-      {
-       "id": "e-20261121-08",
-       "title": "Russia follows the 20 November strike with a second overnight attack: three ballistic missiles and 148 drones, fires in Kyiv and a repeat hit on Kryvyi Rih industry",
-       "titleNl": "Rusland laat op de aanval van 20 november een tweede nachtelijke aanval volgen: drie ballistische raketten en 148 drones, branden in Kyiv en opnieuw een treffer op industrie in Kryvyi Rih",
-       "category": "ttp",
-       "topics": [
-        "drones",
-        "missiles",
-        "air-defense",
-        "ew"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 1,
-       "publishedAt": "2026-11-21T02:55:00.000Z",
-       "updatedAt": null,
-       "nlSummary": "Een dag na de massale Russische aanval van 20 november voerde Rusland in de nacht naar 21 november opnieuw een gecombineerde aanval op Oekraïne uit. Volgens de Oekraïense luchtmacht begon de aanval op 20 november om 18:00 uur en werden drie ballistische raketten ingezet, van de typen Iskander-M, KN-23 en S-400, gelanc…",
-       "enSummary": "One day after the massive Russian strike of 20 November, Russia launched a further combined attack on Ukraine overnight into 21 November. According to the Ukrainian Air Force, the attack began at 18:00 on 20 November and involved three ballistic missiles, of the Iskander-M, KN-23 and S-400 types, launched from Russia'…",
-       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/11/21/8063901",
-       "sourceCount": 3,
-       "signals": [
-        "loss",
-        "deploy"
        ]
       }
      ]
@@ -9205,7 +9227,7 @@
     "dant": {
      "name": "Dan-T / S8000 Banderol",
      "nameEn": "Dan-T / S8000 Banderol",
-     "total": 35,
+     "total": 33,
      "signalCount": 6,
      "entries": [
       {
@@ -9715,9 +9737,54 @@
     "jamming": {
      "name": "Jamming",
      "nameEn": "Jamming",
-     "total": 51,
-     "signalCount": 6,
+     "total": 53,
+     "signalCount": 5,
      "entries": [
+      {
+       "id": "e-20261129-s07",
+       "title": "«Финал тактики малых групп на спецоперации» (Topwar: 'The end of small-group tactics in the special operation') — Ukraine's adoption of Russian infiltration tactics has slowed the Russian advance, and the way out is robotisation or air superiority",
+       "titleNl": "«Финал тактики малых групп на спецоперации» (Topwar: 'Het einde van de kleine-groepentactiek in de speciale operatie') — Oekraïne heeft de Russische infiltratietactiek overgenomen, wat de Russische opmars vertraagt; uitweg ligt in robotisering of luchtoverwicht",
+       "category": "ttp",
+       "topics": [
+        "doctrine",
+        "drones",
+        "airforce",
+        "ew"
+       ],
+       "stream": "single",
+       "origin": "ru",
+       "significance": 2,
+       "publishedAt": "2026-11-29T00:25:16.000Z",
+       "updatedAt": null,
+       "nlSummary": "In een analyse voor Topwar beschrijft auteur Jevgeni Fedorov hoe de Russische aanvalstactiek zich heeft ontwikkeld. Volgens hem zette het Russische leger als eerste systematisch kleine stormgroepen in, in het najaar van 2022 en de winter van 2023 bij Soledar en Bachmoet ('Artjomovsk'). Wagner-stormeenheden begonnen me…",
+       "enSummary": "In an analysis for Topwar, author Yevgeny Fedorov traces how Russian assault tactics evolved. He says the Russian army was the first to use small assault groups systematically, in autumn 2022 and winter 2023 at Soledar and Bakhmut ('Artyomovsk'). Wagner assault detachments started with groups of 5–10 men split into fi…",
+       "sourceUrl": "https://topwar.ru/294156-final-taktiki-malyh-grupp-na-specoperacii.html",
+       "sourceCount": 1,
+       "signals": []
+      },
+      {
+       "id": "e-20261129-02",
+       "title": "Russian strikes on Ukraine 27-28 November: 162 drones, 74 of them jet-powered, with hits at 13 locations and daytime strikes on Kyiv's critical infrastructure",
+       "titleNl": "Russische aanvallen op Oekraïne 27-28 november: 162 drones, waarvan 74 met straalaandrijving, inslagen op 13 locaties en aanvallen bij daglicht op kritieke infrastructuur in Kyiv",
+       "category": "ttp",
+       "topics": [
+        "drones",
+        "air-defense",
+        "ew"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-11-27T20:31:00.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Oekraïense luchtmacht lanceerde Rusland in de nacht van 27 op 28 november 162 drones op Oekraïne, waarvan 74 met straalaandrijving. De mix bestond uit Shahed- en Gerbera-aanvalsdrones plus Parodiya-lokdrones, gelanceerd vanuit Orjol, Millerovo en Koersk in Rusland en vanuit bezet Donetsk en Hvardiiske op de…",
+       "enSummary": "According to Ukraine's Air Force, Russia launched 162 drones at Ukraine on the night of 27-28 November, 74 of them jet-powered. The mix was Shahed and Gerbera attack drones plus Parodiya decoys, launched from Oryol, Millerovo and Kursk in Russia and from occupied Donetsk and Hvardiiske in Crimea. By 08:00, aircraft, s…",
+       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/11/28/8065077",
+       "sourceCount": 7,
+       "signals": [
+        "loss"
+       ]
+      },
       {
        "id": "e-20261125-10",
        "title": "Russian drone strikes on Ukraine, 23-25 November: Korosten railway station hit as Russia widens its campaign against the railways; FPV drones hit civilian vehicles, a bus and energy workers near the front",
@@ -9809,52 +9876,6 @@
        "sourceCount": 7,
        "signals": [
         "loss"
-       ]
-      },
-      {
-       "id": "e-20261121-01",
-       "title": "Russia strikes Ukraine with over 100 missiles and some 400 drones, hitting three Kyiv bridges and energy sites; ballistic strike on central Kryvyi Rih kills child and paramedic",
-       "titleNl": "Rusland bestookt Oekraïne met ruim 100 raketten en zo'n 400 drones, raakt drie bruggen in Kyiv en energielocaties; ballistische aanval op centrum Kryvyi Rih doodt kind en ambulancemedewerker",
-       "category": "ttp",
-       "topics": [
-        "missiles",
-        "drones",
-        "air-defense"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 3,
-       "publishedAt": "2026-11-20T07:02:22.000Z",
-       "updatedAt": null,
-       "nlSummary": "In de nacht van 19 op 20 november voerde Rusland een van zijn zwaarste gecombineerde aanvallen op Oekraïne uit. Volgens luchtmachtwoordvoerder Joerij Ihnat ging het om ongeveer 100 raketten (80 kruisvluchtwapens, waaronder Kalibrs vanaf schepen en daarna Kh-101's, plus tot 20 ballistische raketten) en ongeveer 400 dro…",
-       "enSummary": "Overnight on 19-20 November Russia launched one of its heaviest combined strikes on Ukraine. According to Air Force spokesperson Yurii Ihnat, it involved about 100 missiles (80 cruise missiles, among them ship-launched Kalibrs followed by Kh-101s, plus up to 20 ballistic missiles) and about 400 drones, roughly 120 of…",
-       "sourceUrl": "https://meduza.io/en/news/2026/11/20/russian-missile-and-drone-attack-on-kyiv-kills-three-and-damages-three-dnipro-bridges-mayor-says",
-       "sourceCount": 9,
-       "signals": [
-        "loss",
-        "deploy"
-       ]
-      },
-      {
-       "id": "e-20261120-s05",
-       "title": "Дроны ВС России ведут охоту на украинские пожарные части (Topwar: 'Russian Armed Forces drones are hunting Ukrainian fire stations') — Russian outlet presents strikes on fire stations in Kramatorsk and Kyiv as militarily justified",
-       "titleNl": "Дроны ВС России ведут охоту на украинские пожарные части (Topwar: 'Drones van de Russische strijdkrachten jagen op Oekraïense brandweerkazernes') — Russisch medium presenteert aanvallen op brandweerposten in Kramatorsk en Kyiv als militair gerechtvaardigd",
-       "category": "ttp",
-       "topics": [
-        "drones"
-       ],
-       "stream": "single",
-       "origin": "ru",
-       "significance": 1,
-       "publishedAt": "2026-11-19T18:45:25.000Z",
-       "updatedAt": null,
-       "nlSummary": "Topwar (Vojennoje Obozrenieje) stelt dat Russische aanvallen in november 2026 steeds vaker gericht zijn op de infrastructuur van Oekraïense hulpdiensten, waaronder brandweer- en reddingsposten. Het noemt twee incidenten. Op 15 november werd volgens de Oekraïense Staatsdienst voor Noodsituaties (DSNS) een brandweer- en…",
-       "enSummary": "Topwar (Voennoye Obozreniye) claims that in November 2026 Russian strikes are increasingly targeting the infrastructure of Ukraine's emergency services, including fire and rescue stations. It cites two incidents. On 15 November, according to Ukraine's State Emergency Service (DSNS), a fire and rescue station in Kramat…",
-       "sourceUrl": "https://topwar.ru/293846-drony-vs-rossii-vedut-ohotu-na-ukrainskie-pozharnye-chasti.html",
-       "sourceCount": 1,
-       "signals": [
-        "loss",
-        "deploy"
        ]
       }
      ]
@@ -10010,7 +10031,7 @@
     "decoys": {
      "name": "Decoys & chaff",
      "nameEn": "Decoys & chaff",
-     "total": 13,
+     "total": 12,
      "signalCount": 6,
      "entries": [
       {
