@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T06:16:40.096Z",
+ "updated": "2026-12-03T18:24:05.639Z",
  "analysisUpdated": "2026-12-03T06:15:31.718Z",
  "window": "60d",
  "stats": {
-  "entriesConsidered": 825,
-  "cardsWithHits": 113,
-  "matches": 1123
+  "entriesConsidered": 818,
+  "cardsWithHits": 115,
+  "matches": 1119
  },
  "signalLabels": {
   "loss": "Verlies / uitgeschakeld",
@@ -1848,7 +1848,7 @@
     "fpv": {
      "name": "FPV-drones",
      "nameEn": "FPV-drones",
-     "total": 100,
+     "total": 99,
      "signalCount": 4,
      "entries": [
       {
@@ -2697,7 +2697,7 @@
     "starlink": {
      "name": "Starlink / Starshield",
      "nameEn": "Starlink / Starshield",
-     "total": 43,
+     "total": 42,
      "signalCount": 5,
      "entries": [
       {
@@ -3226,6 +3226,66 @@
         "variant",
         "deploy",
         "perf"
+       ]
+      }
+     ]
+    },
+    "aeroscope120": {
+     "name": "Aeroscope-120",
+     "nameEn": "Aeroscope-120",
+     "total": 1,
+     "signalCount": 1,
+     "entries": [
+      {
+       "id": "e-20261203-15",
+       "title": "TASS: Russia starts mass production of Aeroscope-120 forward-swept-wing multirole drone",
+       "titleNl": "TASS: Rusland start serieproductie van multirole-drone Aeroscope-120 met naar voren geveegde vleugel",
+       "category": "weapon",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-02T06:41:35.000Z",
+       "updatedAt": null,
+       "nlSummary": "Het bedrijf Aeroscope, gevestigd binnen het Centrum voor Onbemande Systemen en Technologieën (CUST), is begonnen met de serieproductie van de Aeroscope-120, een multirole-drone met vaste vleugel, meldde CUST aan TASS. Volgens het bedrijf kan het platform dienen als interceptor, verkenner, relaisstation of kamikazedron…",
+       "enSummary": "The company Aeroscope, a resident of the Center for Unmanned Systems and Technologies (CUST), has begun mass production of the Aeroscope-120 multirole fixed-wing UAV, CUST told TASS. According to the company, the platform can serve as an interceptor, reconnaissance aircraft, relay station or kamikaze drone. Its key ae…",
+       "sourceUrl": "https://tass.com/defense/2228007",
+       "sourceCount": 1,
+       "signals": [
+        "perf"
+       ]
+      }
+     ]
+    },
+    "prodron-s8": {
+     "name": "ProDron S8 backpack jammer",
+     "nameEn": "ProDron S8 backpack jammer",
+     "total": 1,
+     "signalCount": 1,
+     "entries": [
+      {
+       "id": "e-20261203-s10",
+       "title": "«S8 и другие ранцы РЭБ против вражеских БПЛА» (Topwar: 'S8 and other EW backpacks against enemy UAVs') — ProDron's 16 kg backpack jammer reportedly in use, effectiveness unproven",
+       "titleNl": "«S8 и другие ранцы РЭБ против вражеских БПЛА» (Topwar: 'S8 en andere EW-rugzakken tegen vijandelijke drones') — de 16 kg zware rugzakstoorzender van ProDron zou in gebruik zijn, effectiviteit onbewezen",
+       "category": "weapon",
+       "topics": [
+        "ew",
+        "drones"
+       ],
+       "stream": "single",
+       "origin": "ru",
+       "significance": 1,
+       "publishedAt": "2026-12-03T01:44:50.000Z",
+       "updatedAt": null,
+       "nlSummary": "Topwar (Vojennoje Obozrenije) bespreekt de S8, een rugzakstoorzender voor elektronische oorlogvoering van het bedrijf ProDron uit Krasnodar, een van zes modellen in de S-familie (S3–S8). Op basis van een interview in Izvestia van 1 december 2026 met ProDron-ingenieur Nikita Potesjkin meldt het artikel dat Russische mi…",
+       "enSummary": "Topwar (Voennoye Obozreniye) reviews the S8 backpack electronic-warfare jammer from the Krasnodar firm ProDron, one of six models in its S family (S3–S8). Citing a 1 December 2026 Izvestia interview with ProDron engineer Nikita Poteshkin, it says Russian servicemen already use the S8 in the combat zone and in border r…",
+       "sourceUrl": "https://topwar.ru/294476-s8-i-drugie-rancy-rjeb-protiv-vrazheskih-bpla.html",
+       "sourceCount": 1,
+       "signals": [
+        "deploy"
        ]
       }
      ]
@@ -5289,7 +5349,7 @@
     "umpk": {
      "name": "KAB / UMPK-glijbommen",
      "nameEn": "KAB / UMPK glide bombs",
-     "total": 20,
+     "total": 18,
      "signalCount": 6,
      "entries": [
       {
@@ -6617,7 +6677,7 @@
     "su35": {
      "name": "Su-35",
      "nameEn": "Su-35",
-     "total": 8,
+     "total": 7,
      "signalCount": 5,
      "entries": [
       {
@@ -6757,7 +6817,7 @@
     "su34": {
      "name": "Su-34",
      "nameEn": "Su-34",
-     "total": 17,
+     "total": 16,
      "signalCount": 6,
      "entries": [
       {

@@ -193,6 +193,14 @@
           "match": "\\bsokol\\b|сокол|\\bkokoshnik\\b|кокошник",
           "require": "перехват|interceptor|onderschep"
         },
+        "aeroscope120": {
+          "name": "Aeroscope-120",
+          "match": "aeroscope[- ]?120|аэроскоп[- ]?120"
+        },
+        "prodron-s8": {
+          "name": "ProDron S8 backpack jammer",
+          "match": "\\bprodron\\b|продрон|\\bS8\\b(?=[^.]{0,80}(РЭБ|jammer|stoorzender|ранц|backpack|rugzak))"
+        },
         "skythunder": {
           "name": "Skythunder (Valhalla Turrets)",
           "match": "\\bskythunder\\b|valhalla turrets"
