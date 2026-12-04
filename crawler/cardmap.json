@@ -705,7 +705,8 @@
         },
         "zircon": {
           "name": "3M22 Zircon",
-          "match": "zircon|zirkon|tsirkon|циркон|\\b3[mм]22\\b|ss-n-33"
+          "match": "zircon|zirkon|tsirkon|циркон|\\b3[mм]22\\b|ss-n-33",
+          "require": "missile|raket|ракет|hypersonic|hypersoon|гиперзвук|гіперзвук|\\b3[mм]22\\b|ss-n-33"
         },
         "kalibr": {
           "name": "3M14 Kalibr",
