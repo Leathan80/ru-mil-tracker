@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T06:15:27.855Z",
+ "updated": "2026-12-07T08:16:49.069Z",
  "analysisUpdated": "2026-12-07T07:30:00.000Z",
  "window": "60d",
  "stats": {
   "entriesConsidered": 817,
-  "cardsWithHits": 110,
-  "matches": 1079
+  "cardsWithHits": 111,
+  "matches": 1080
  },
  "signalLabels": {
   "loss": "Verlies / uitgeschakeld",
@@ -1681,6 +1681,37 @@
        "signals": [
         "loss",
         "deploy"
+       ]
+      }
+     ]
+    },
+    "ayaks-v300": {
+     "name": "Ayaks V300",
+     "nameEn": "Ayaks V300",
+     "total": 1,
+     "signalCount": 1,
+     "entries": [
+      {
+       "id": "e-20261207-04",
+       "title": "Ukrainian paratroopers down Russia's new Ayaks V300 VTOL reconnaissance drone with interceptor drones",
+       "titleNl": "Oekraïense luchtlandingstroepen schieten Russische nieuwe Ayaks V300 VTOL-verkenningsdrone neer met interceptordrones",
+       "category": "weapon",
+       "topics": [
+        "drones"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-12-06T15:34:00.000Z",
+       "updatedAt": null,
+       "nlSummary": "De Oekraïense 82e Zelfstandige Luchtaanvalsbrigade (Boekovyna) meldt dat dronepiloten van haar onbemande-systemeneenheid Sunstrike een Russische Ayaks V300-verkenningsdrone hebben neergeschoten tijdens een operatie met de codenaam Kyt ('Walvis') aan het front bij Oleksandrivka, en publiceerde een video van de ondersch…",
+       "enSummary": "Ukraine's 82nd Separate Air Assault Brigade (Bukovyna) says drone operators from its Sunstrike unmanned systems unit have shot down a Russian Ayaks V300 reconnaissance drone during an operation codenamed Kyt ('Whale') on the Oleksandrivka front, and released a video of the interception. According to the brigade, the u…",
+       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/06/8066320",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "deploy",
+        "counter"
        ]
       }
      ]
