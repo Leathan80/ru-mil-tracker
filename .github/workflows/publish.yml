@@ -1,0 +1,85 @@
+name: Publish analysis
+
+# Publiceert de dagelijkse analyse zodra die gepusht is. De analysetaak hoeft
+# zelf alleen nog analysis.json/history.json te committen en te pushen
+# (via scripts/merge-entries.mjs); al het mechanische werk daarna gebeurt hier:
+# valideren, cross-check, dossierpagina's, de afgeleide bestanden committen en
+# deployen naar Firebase Hosting.
+on:
+  push:
+    branches: [master]
+    paths:
+      - public/analysis.json
+      - public/history.json
+      - crawler/cardmap.json
+  workflow_dispatch:
+
+# Zelfde groep als de crawler (feed.yml): deploys lopen nooit tegelijk. Anders
+# kan een crawlerrun die de live analysis.json ophaalt vóór deze deploy klaar is,
+# daarna de oude analyse terugzetten.
+concurrency:
+  group: hosting-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # feed.json en pretag.json zijn van de crawler: de live versie is leidend,
+      # anders zou deze deploy een oudere repo-kopie online zetten.
+      - name: Sync crawler data from live site
+        run: |
+          curl -sf https://ru-mil-tracker.web.app/feed.json -o public/feed.json || true
+          curl -sf https://ru-mil-tracker.web.app/pretag.json -o public/pretag.json || true
+
+      # Fataal: countries/milestones voeden de trend- en cyclusanalyse.
+      - name: Validate analysis.json
+        run: node crawler/valideer.mjs
+
+      - name: Build cross-check for sibling sites
+        run: node crawler/crosscheck.js
+
+      - name: Build dossier pages
+        run: node crawler/dossiers.mjs
+
+      # Afgeleide bestanden terug in de repo, zodat een lokale checkout klopt met
+      # wat live staat. Een push met GITHUB_TOKEN start geen nieuwe workflows.
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/crosscheck.json public/cardnews public/d public/en/d public/sitemap-dossiers.xml analysis/dossier-archief.json
+          if git diff --cached --quiet; then
+            echo "Geen afgeleide wijzigingen."
+          else
+            git commit -m "Publish: cross-check, cardnews en dossiers bijgewerkt"
+            for i in 1 2 3; do
+              git pull --rebase --quiet && git push --quiet && break
+              sleep 5
+            done
+          fi
+
+      - name: Deploy to Firebase Hosting
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_RU_MIL_TRACKER }}
+          channelId: live
+          projectId: ru-mil-tracker
+
+      - name: Check that the live site has this analysis
+        run: |
+          lokaal=$(node -p "require('./public/analysis.json').updated")
+          live=$(curl -sf "https://ru-mil-tracker.web.app/analysis.json?check=$(date +%s)" | node -p "JSON.parse(require('fs').readFileSync(0,'utf8')).updated")
+          echo "lokaal: $lokaal  live: $live"
+          test "$lokaal" = "$live"

@@ -1,4 +1,5 @@
-# Veilige handmatige deploy voor RU Military Tracker.
+# Veilige handmatige deploy voor RU Military Tracker — noodroute. Normaal deployt
+# .github/workflows/publish.yml na een push van analysis.json/history.json.
 #
 # feed.json en pretag.json zijn EIGENDOM van de cloud-crawler (GitHub Actions, elke
 # ~4 uur). Een lokale `firebase deploy` uploadt de hele public/-map en zou een
@@ -37,4 +38,7 @@ Write-Host "Dossierpagina's bijwerken..."
 node crawler/dossiers.mjs
 
 Write-Host "Deployen naar Firebase Hosting..."
+# Node kreeg in dec. 2026 een TLS-fout naar googleapis via IPv6 (melding: "Assertion
+# failed: resolving hosting target..."); IPv4 eerst lost dat op.
+$env:NODE_OPTIONS = "--dns-result-order=ipv4first"
 firebase deploy --only hosting

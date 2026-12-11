@@ -2,7 +2,14 @@
 
 Deze procedure wordt gevolgd door de dagelijkse geplande Claude-taak
 (`ru-mil-tracker-daily-analysis`, ~07:00 lokaal). Werk vanuit
-`C:\Users\Weste\OneDrive\Documenten\Claude\ru-mil-tracker\`.
+`D:\Claude\ru-mil-tracker\` (sinds dec. 2026; de oude OneDrive-map bestaat niet meer).
+
+**Taakverdeling sinds 11 dec. 2026.** Claude doet alleen het oordeelswerk: kandidaten
+kiezen, bronnen lezen, entries schrijven en beoordelen. Het mechanische deel doen
+scripts: `scripts/merge-entries.mjs` voegt de entries samen (id's, datums,
+tijdlijn, opruimen, validatie) en de GitHub Action `.github/workflows/publish.yml`
+draait na de push cross-check en dossiers, commit de afgeleide bestanden en deployt.
+Geen lokale `deploy.ps1` meer, behalve als noodroute.
 
 ## Eigendomsregel
 
@@ -11,6 +18,10 @@ Deze procedure wordt gevolgd door de dagelijkse geplande Claude-taak
 (GitHub Actions) — nooit handmatig bewerken, alleen lezen.
 
 ## Stappen
+
+0. **Haal de repo bij**: `node scripts/repo.mjs sync` (zet lokaal gegenereerde
+   bestanden terug en doet `git pull --rebase`; de publish-Action commit afgeleide
+   bestanden terug naar `master`).
 
 1. **Sync crawler-data van de live site** (niet vertrouwen op lokale kopieën,
    die kunnen verouderd zijn):
@@ -113,7 +124,7 @@ Deze procedure wordt gevolgd door de dagelijkse geplande Claude-taak
        die de bewering doet, niet het medium dat haar doorgeeft.
      - `note`: één zin met wat er precies nieuw is.
    - `node crawler/valideer.mjs` controleert de vorm van `countries` en
-     `milestones`; `deploy.ps1` draait het mee en stopt bij fouten.
+     `milestones`; `scripts/merge-entries.mjs` en de publish-Action draaien het mee en stoppen bij fouten.
 
 4. **Single-source-stroom apart behandelen** (items met `stream: "single"` uit
    feed/pretag, bijv. Voyennaya Mysl, Krasnaya Zvezda, Defense Express,
@@ -218,36 +229,51 @@ Deze procedure wordt gevolgd door de dagelijkse geplande Claude-taak
    het `require`-veld bij systeemnamen die samenvallen met plaatsnamen
    (Voronezh, Murmansk, Borisoglebsk).
 
-6. **Tijdlijn bijwerken**: significance ≥ 2 → toevoegen aan
-   `public/history.json` (`events`, append-only, nieuwste eerst). Gebruik
-   `titleNl`/`titleEn` en `summaryNl`/`summaryEn` (kort, 1-2 zinnen — dit is
-   de tijdlijn-weergave, niet de volledige kaart-samenvatting).
+6. **Entries in de inbox zetten.** Schrijf de goedgekeurde entries als JSON-arrays naar
+   `analysis/inbox/*.json` (één of meer bestanden; naam vrij, bijv. per agent).
+   - Nieuwe entry: alle velden uit §3, **zonder** `id` en `firstSeen` (die zet het script).
+   - Update: `"changeFlag": "update"` + het `id` van de bestaande entry, met de volledige
+     bijgewerkte tekst en de **nieuwe** `sourceRefs` (de oude blijven vanzelf staan).
+   - Tijdlijn: elke entry met significance ≥ 2 krijgt een veld
+     `"history": { "nl": "…", "en": "…" }` — 1-2 zinnen, bij een update beginnend met
+     "Update: ". Het script zet daarmee de events in `history.json`; het veld zelf komt
+     niet in `analysis.json`.
 
-7. **Opschonen**: `analysis.json`-entries ouder dan ~30 dagen (single-stream:
-   ~90 dagen) verwijderen — ze blijven bestaan in `history.json`.
-
-8. **Deployen**:
+7. **Samenvoegen** (proefdraai, dan echt):
    ```powershell
-   powershell -ExecutionPolicy Bypass -File ./deploy.ps1   # pwsh (PS 7) is niet geïnstalleerd
-   git add public/analysis.json public/history.json public/crosscheck.json crawler/cardmap.json \n       public/d public/en/d public/sitemap-dossiers.xml analysis/dossier-archief.json
-   git commit -m "Daily analysis: <korte samenvatting>"
-   git push
+   node scripts/merge-entries.mjs            # toont wat er zou gebeuren
+   node scripts/merge-entries.mjs --write    # schrijft analysis.json + history.json
    ```
-   `deploy.ps1` draait `crawler/crosscheck.js` zelf opnieuw vóór de deploy, zodat
-   de leersites direct de nieuwste koppelingen zien.
+   Het script kent id's toe, zet `firstSeen`/`publishedAt`/`updatedAt`/`changeFlag`,
+   verwijdert oude `changeFlag`s, ruimt op (verified > 30 dagen, single > 90 dagen;
+   ze blijven in `history.json`), controleert vorm en stroomscheiding en draait
+   `crawler/valideer.mjs` **vóór** het iets wegschrijft. Bij een fout schrijft het niets
+   en noemt het per entry wat er mis is: herstel de inbox en draai opnieuw. De verwerkte
+   inbox gaat naar `analysis/inbox/verwerkt/<datum>/`.
+   Draai daarna `node crawler/crosscheck.js` voor stap 5b (alleen lokaal lezen; het
+   resultaat wordt níet gecommit — dat doet de Action).
 
-   **Commit bewust alleen de bestanden hierboven** — dat zijn de bestanden
-   die deze taak zelf voortbrengt. Een `git add -A` sleept ook werk mee dat
-   op dat moment toevallig openstaat in de map en van iemand anders is; dat
-   is een keer gebeurd, waarbij een half afgemaakte wijziging in een
-   "Daily analysis"-commit belandde en een afgeronde bewerking werd
-   teruggedraaid. Staat er iets klaar dat wél mee moet, voeg dat pad dan
-   expliciet toe.
+8. **Committen en pushen** — daarmee publiceer je:
+   ```powershell
+   node scripts/repo.mjs publish "Daily analysis <datum>: <korte samenvatting>"
+   ```
+   Dat commit alleen analysis.json, history.json, de inbox en een gewijzigde
+   cardmap.json, haalt master bij, pusht en wacht op de Action (exit 1 bij falen).``
+   De push start `.github/workflows/publish.yml`: valideren, `crosscheck.js`,
+   `dossiers.mjs`, afgeleide bestanden (crosscheck.json, cardnews, dossiers,
+   sitemap, dossier-archief) committen, deployen naar Firebase en controleren dat de
+   live `analysis.json` gelijk is aan de gepushte. Controleer na een paar minuten met
+   `gh run list -R Leathan80/ru-mil-tracker -w publish.yml -L 1` dat de run geslaagd is;
+   faalt hij, lees de log met `gh run view --log-failed` en meld het.
+   Pas `crawler/cardmap.json` aan? Commit die mee; ook die push start de Action.
 
-   `public/feed.json` en `public/pretag.json` blijven hier bewust buiten:
-   die zijn eigendom van de cloud-crawler, die ze zelf commit. `deploy.ps1`
-   haalt ze alleen lokaal op om ze mee te kunnen deployen, dus ze staan na
-   afloop gewijzigd in de werkkopie zonder dat ze gecommit horen te worden.
+   **Commit bewust alleen deze paden** — geen `git add -A`. Dat sleept werk mee dat op
+   dat moment openstaat in de map en van iemand anders is (is eerder gebeurd).
+   `public/feed.json`, `public/pretag.json` en lokaal gegenereerde crosscheck/cardnews
+   blijven ongecommit: die zijn van de crawler respectievelijk de Action.
+
+   **Noodroute** (alleen als de Action niet werkt): `powershell -ExecutionPolicy Bypass
+   -File ./deploy.ps1`, daarna de afgeleide bestanden zelf committen.
 
 9. **Rapporteer** aan het einde: aantal nieuwe entries, aantal updates, uitkomst
    van de Voyennaya Mysl-check, en — als stap 5b iets opleverde — de
