@@ -23,20 +23,28 @@ Geen lokale `deploy.ps1` meer, behalve als noodroute.
    bestanden terug en doet `git pull --rebase`; de publish-Action commit afgeleide
    bestanden terug naar `master`).
 
-1. **Sync crawler-data van de live site** (niet vertrouwen op lokale kopieën,
-   die kunnen verouderd zijn):
+1. **Maak de kandidatenlijst**:
    ```powershell
-   curl.exe -sf https://ru-mil-tracker.web.app/feed.json -o public/feed.json
-   curl.exe -sf https://ru-mil-tracker.web.app/pretag.json -o public/pretag.json
+   node scripts/haal-bronnen.mjs lijst
    ```
+   Dit haalt `feed.json` en `pretag.json` van de live site (niet vertrouwen op lokale
+   kopieën) en schrijft `analysis/werk/<datum>/lijst.md`: alle nog niet gebruikte items
+   vanaf 12 uur voor de vorige analyse, plus de entries van de laatste 7 dagen. Is er een
+   run uitgevallen of wil je verder terugkijken: `--sinds 2026-12-10T06:00`.
 
-2. **Lees de shortlist**: `public/pretag.json` → `candidates`, gesorteerd op
-   score. Neem de top ~40. Vergelijk met bestaande `public/analysis.json`
-   (`entries`) en `public/history.json` (`events`) om te bepalen wat nieuw is
-   en wat een update van een bestaande entry is. Clusters kandidaten die over
-   dezelfde ontwikkeling gaan (meerdere bronnen) samen tot één te schrijven
-   entry — dit is het moment om te bepalen welke ontwikkelingen daadwerkelijk
-   publicatiewaardig zijn, vóórdat het schrijfwerk wordt verdeeld.
+2. **Lees alleen `lijst.md`** en kies daaruit: wat is publicatiewaardig, welke
+   items horen bij dezelfde ontwikkeling (samen één entry), en wat is een update van een
+   bestaande entry. De score is een hulpmiddel; kijk ook in "Overig uit de feed".
+   Haal daarna de teksten van de gekozen items in één keer op:
+   ```powershell
+   node scripts/haal-bronnen.mjs haal <itemId> <itemId> ...
+   ```
+   Elk item wordt `analysis/werk/<datum>/<itemId>.txt`: regel 1 is een kant-en-klare
+   `sourceRef` (met het echte adres in plaats van de Google News-link), daarna de tekst.
+   Een los gevonden artikel kan mee als adres. Regels met `MIS` noemen de reden: staat
+   er "open in de Browser-tool", doe dat en geef het echte adres mee als
+   `<itemId>=<url>`; "geblokkeerd (EU-sancties)" overslaan en melden in het rapport.
+   **Lees de teksten niet zelf** vóór het verdelen; dat doen de agents.
 
 3. **Verdeel het researchen en schrijven over parallelle Agents.** Voor elke
    publicatiewaardige ontwikkeling uit stap 2 (niet elke kandidaat hoeft een
@@ -45,11 +53,10 @@ Geen lokale `deploy.ps1` meer, behalve als noodroute.
    groepjes van ~6-8 tegelijk als het er veel zijn. Elke agent-prompt moet
    zelfstandig leesbaar zijn en bevatten:
    - de bron-URL('s) en titel(s) uit pretag.json voor die ontwikkeling;
-   - de opdracht om de volledige artikeltekst op te halen (WebFetch; bij
-     Google News-links die naar consent.google.com redirecten, de
-     redirect-URL opnieuw fetchen — lukt dat niet, `curl.exe` met een
-     browser-user-agent proberen op het achterliggende medium);
-     de category/topics/significance/syndicate-regels uit §3/§5 hieronder;
+   - de paden van de klaargezette tekstbestanden (stap 2), met de opdracht die volledig
+     te lezen en regel 1 letterlijk als `sourceRef` over te nemen; alleen bij een
+     ontbrekende tekst zelf ophalen;
+   - de category/topics/significance/syndicate-regels uit §3/§5 hieronder;
    - de eis dat `nlSummary`/`enSummary` tot 3 alinea's zijn die de bron
      inhoudelijk weergeven (geen teaser), met staatsbron-caveat waar relevant;
    - de instructie om een compact resultaat terug te geven: voorgestelde
@@ -57,6 +64,11 @@ Geen lokale `deploy.ps1` meer, behalve als noodroute.
      `countries`, eventueel `milestones` (regels hieronder meegeven),
      `sourceRefs` (itemId/title/url/source/**date**), de afgeleide
      `publishedAt` (vroegste sourceRef-datum) en de twee samenvattingen.
+
+   Gebruik **nieuwe agents, geen forks**: een fork neemt je hele gesprek mee en maakt het
+   verdelen zinloos (13 dec. 2026: drie forks, samen bijna 900.000 tokens). Wacht op de
+   echte voltooiingsmelding en controleer of het uitvoerbestand bestaat voordat je een
+   resultaat gebruikt.
 
    Beoordeel elk agent-resultaat zelf voordat het de analysis.json in gaat:
    check of de samenvatting klopt met de bron, of category/significance/
