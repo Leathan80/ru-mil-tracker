@@ -545,6 +545,12 @@
           "match": "\\bpodlet\\b|\\bподлёт\\b|\\bподлет\\b",
           "require": "radar|early.warning|радиолокац|радар|low.altitude|laagvlieg|низковысот"
         },
+        "kholm": {
+          "name": "Cholm",
+          "nameEn": "Kholm",
+          "match": "\\b(kholm|cholm)\\b|[«„“\"]холм[»“”\"]|рлс холм",
+          "require": "\\bradar|радиолокац|радар|рлс"
+        },
         "kasta": {
           "name": "Kasta-2E2",
           "match": "\\b(kasta|каста)\\b"
