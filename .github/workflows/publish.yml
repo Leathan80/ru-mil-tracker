@@ -54,6 +54,10 @@ jobs:
 
       # Afgeleide bestanden terug in de repo, zodat een lokale checkout klopt met
       # wat live staat. Een push met GITHUB_TOKEN start geen nieuwe workflows.
+      # --autostash: feed.json/pretag.json zijn hierboven ververst en blijven
+      # bewust ongecommit; zonder die vlag weigert git de rebase.
+      # Fataal als de push niet lukt: feed.yml deployt de dossierpagina's uit de
+      # repo en zou anders bij de volgende crawl oude pagina's terugzetten.
       - name: Commit generated files
         run: |
           git config user.name "github-actions[bot]"
@@ -63,10 +67,20 @@ jobs:
             echo "Geen afgeleide wijzigingen."
           else
             git commit -m "Publish: cross-check, cardnews en dossiers bijgewerkt"
+            gepusht=nee
             for i in 1 2 3; do
-              git pull --rebase --quiet && git push --quiet && break
+              if git pull --rebase --autostash --quiet && git push --quiet; then
+                gepusht=ja
+                break
+              fi
+              echo "Poging $i mislukt."
+              git rebase --abort 2>/dev/null || true
               sleep 5
             done
+            if [ "$gepusht" != ja ]; then
+              echo "::error::Afgeleide bestanden niet gepusht na 3 pogingen."
+              exit 1
+            fi
           fi
 
       - name: Deploy to Firebase Hosting
@@ -77,9 +91,18 @@ jobs:
           channelId: live
           projectId: ru-mil-tracker
 
+      # Hosting toont een nieuwe versie soms pas enkele seconden na de deploy,
+      # dus maximaal circa 90 seconden herhalen voordat dit een fout is.
       - name: Check that the live site has this analysis
         run: |
           lokaal=$(node -p "require('./public/analysis.json').updated")
-          live=$(curl -sf "https://ru-mil-tracker.web.app/analysis.json?check=$(date +%s)" | node -p "JSON.parse(require('fs').readFileSync(0,'utf8')).updated")
-          echo "lokaal: $lokaal  live: $live"
-          test "$lokaal" = "$live"
+          einde=$((SECONDS + 90))
+          while true; do
+            live=$(curl -sf --max-time 10 "https://ru-mil-tracker.web.app/analysis.json?check=$(date +%s)" | node -p "JSON.parse(require('fs').readFileSync(0,'utf8')).updated" 2>/dev/null) || live="(niet leesbaar)"
+            echo "lokaal: $lokaal  live: $live"
+            if [ "$lokaal" = "$live" ]; then exit 0; fi
+            if [ "$SECONDS" -ge "$einde" ]; then break; fi
+            sleep 5
+          done
+          echo "::error::Live site toont na 90 seconden nog niet deze analyse."
+          exit 1
