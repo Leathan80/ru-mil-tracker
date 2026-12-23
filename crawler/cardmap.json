@@ -759,6 +759,11 @@
           "match": "\\bfilin\\b|филин",
           "require": "missile|raket|ракет|cruise|kruis|крылат|\\bhur\\b|molniya|молния"
         },
+        "kamerton": {
+          "name": "Kamerton",
+          "match": "\\bkamerton\\b|камертон",
+          "require": "missile|raket|ракет|hyperson|hypersoon|гиперзвук|novator|новатор"
+        },
         "lmur": {
           "name": "LMUR / Izdeliye 347",
           "match": "\\blmur\\b|(^|[^а-яё])лмур|izdeliye[- ]?(305|347)|изделие[- ]?(305|347)|\\bkh-39\\b|(^|[^а-яё])х-39\\b"
