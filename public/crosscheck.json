@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T06:18:05.918Z",
- "analysisUpdated": "2026-12-29T06:15:50.000Z",
+ "updated": "2026-12-30T06:14:52.840Z",
+ "analysisUpdated": "2026-12-30T06:13:36.000Z",
  "window": "60d",
  "stats": {
-  "entriesConsidered": 1032,
-  "cardsWithHits": 104,
-  "matches": 1071
+  "entriesConsidered": 1027,
+  "cardsWithHits": 106,
+  "matches": 1082
  },
  "signalLabels": {
   "loss": "Verlies / uitgeschakeld",
@@ -26,6 +26,78 @@
      "total": 100,
      "signalCount": 6,
      "entries": [
+      {
+       "id": "e-20261230-01",
+       "title": "Ukraine's drone forces commander Brovdi says Russia has locked in two more years of war, citing plans to mobilise about 1 million people in 2027, jet-powered Shaheds and the Rassvet satellite network",
+       "titleNl": "Oekraïense dronecommandant Brovdi zegt dat Rusland nog twee jaar oorlog heeft vastgelegd, met plannen om in 2027 circa 1 miljoen mensen te mobiliseren, straalaangedreven Shaheds en het Rassvet-satellietnetwerk",
+       "category": "org",
+       "topics": [
+        "mobilization",
+        "drones",
+        "doctrine"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-12-29T17:03:47.000Z",
+       "updatedAt": null,
+       "nlSummary": "Robert \"Madiar\" Brovdi, commandant van de Oekraïense Onbemande Systeemtroepen, zei op 29 december tegen journalisten in Kyiv dat het voortduren van de oorlog in de komende twee jaar \"al een uitgemaakte zaak\" is, een besluit dat volgens hem door Moskou is genomen. Volgens Brovdi komt er in 2027 geen vrede; Oekraïne kan…",
+       "enSummary": "Robert \"Madiar\" Brovdi, commander of Ukraine's Unmanned Systems Forces, told journalists in Kyiv on 29 December that continuation of the war for the next two years is \"already a foregone conclusion\", a decision he says Moscow has made. According to Brovdi there will be no peace in 2027; at best Ukraine can hold back t…",
+       "sourceUrl": "https://kyivindependent.com/putin-has-no-intention-of-ending-war-in-next-two-years-ukraines-drone-forces-commander-says/",
+       "sourceCount": 3,
+       "signals": [
+        "loss",
+        "scale"
+       ]
+      },
+      {
+       "id": "e-20261230-14",
+       "title": "Russia launched 169 drones at Ukraine overnight on 28-29 December and 130 more during the day, with hits recorded at 23 and 17 locations, according to Ukraine's Air Force",
+       "titleNl": "Rusland lanceerde in de nacht van 28 op 29 december 169 drones op Oekraïne en overdag nog eens 130, met inslagen op 23 en 17 locaties, volgens de Oekraïense luchtmacht",
+       "category": "ttp",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-29T05:48:00.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Oekraïense luchtmacht, zoals weergegeven door Ukrainska Pravda, lanceerden Russische troepen vanaf 18.00 uur op 28 december 169 drones op Oekraïne: Shahed-achtige aanvalsdrones (waarvan 129 met straalaandrijving), Gerbera-drones en Parodiya-lokdrones. Ze werden gelanceerd vanuit Orjol en Millerovo in Ruslan…",
+       "enSummary": "According to Ukraine's Air Force, as reported by Ukrainska Pravda, Russian forces launched 169 drones at Ukraine from 18:00 on 28 December: Shahed-type attack drones (129 of them jet-powered), Gerbera drones and Parodiya decoys. They were launched from Oryol and Millerovo in Russia and from Hvardiiske in occupied Crim…",
+       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/29/8069855",
+       "sourceCount": 2,
+       "signals": [
+        "loss"
+       ]
+      },
+      {
+       "id": "e-20261230-07",
+       "title": "Pentagon's Defense Innovation Unit opens a prize contest for interceptors against jet-powered Shahed/Geran-class drones, open to Ukrainian makers, with up to $300,000 per solution",
+       "titleNl": "Defense Innovation Unit van het Pentagon opent prijsvraag voor interceptors tegen straalaangedreven drones van de Shahed/Geran-klasse, open voor Oekraïense makers, met tot $300.000 per oplossing",
+       "category": "weapon",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-12-28T21:02:20.000Z",
+       "updatedAt": null,
+       "nlSummary": "De Defense Innovation Unit (DIU) van het Pentagon heeft een oproep geopend voor interceptors die straalaangedreven aanvalsdrones kunnen vernietigen, melden Defense News en Euromaidan Press. De uitvraag richt zich op Group 3-drones (56 tot 1.320 pond), een klasse waartoe ook de Shahed behoort die Rusland en Iran inzett…",
+       "enSummary": "The Pentagon's Defense Innovation Unit (DIU) has opened a call for interceptors capable of destroying jet-powered attack drones, according to Defense News and Euromaidan Press. The solicitation targets Group 3 drones (56 to 1,320 pounds), a class that includes the Shahed used by Russia and Iran, flying at 500 to more…",
+       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "variant",
+        "deploy",
+        "scale",
+        "counter"
+       ]
+      },
       {
        "id": "e-20261229-s03",
        "title": "«Ukrainian Chaklun and Kostyl Drones Strike russian Mesh Network Towers 100 km Behind Front Line» (Defense Express) — Ukraine targets the relay masts behind Russian drone control",
@@ -90,76 +162,6 @@
        "sourceCount": 3,
        "signals": [
         "perf"
-       ]
-      },
-      {
-       "id": "e-20261229-12",
-       "title": "Russia attacks Ukraine with 197 drones, 155 of them jet-powered, on the night of 27-28 December, setting fires in Kyiv and killing a railway worker in Zhytomyr Oblast",
-       "titleNl": "Rusland valt Oekraïne in de nacht van 27 op 28 december aan met 197 drones, waarvan 155 straalaangedreven; branden in Kyiv en een spoorwegmedewerker gedood in oblast Zjytomyr",
-       "category": "ttp",
-       "topics": [
-        "drones",
-        "air-defense",
-        "logistics"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 1,
-       "publishedAt": "2026-12-28T06:06:52.000Z",
-       "updatedAt": null,
-       "nlSummary": "In de nacht van 27 op 28 december viel Rusland Oekraïne aan met 197 aanvalsdrones van de typen Shahed en Gerbera en Parodija-lokdrones, waarvan 155 straalaangedreven, blijkt uit Oekraïense cijfers die Oekrajinska Pravda meldt. Volgens voorlopige gegevens had de luchtverdediging er om 08.00 uur 165 vernietigd of gestoo…",
-       "enSummary": "On the night of 27-28 December Russia attacked Ukraine with 197 Shahed and Gerbera attack drones and Parodiya decoys, 155 of them jet-powered, Ukrainian figures reported by Ukrainska Pravda show. According to preliminary data as of 08:00, air defence had destroyed or jammed 165, including 129 jet-powered drones. Hits…",
-       "sourceUrl": "https://kyivindependent.com/russian-drones-attack-kyiv-setting-fires-during-waves-of-air-raid-alerts/",
-       "sourceCount": 3,
-       "signals": [
-        "loss"
-       ]
-      },
-      {
-       "id": "e-20261228-10",
-       "title": "Truck-mounted 25-mm remote turret shown in Zaporizhzhia air defence, identified by Defence Blog as a new Sky Sentinel version",
-       "titleNl": "Op afstand bediende 25-mm koepel op vrachtwagen getoond bij luchtverdediging Zaporizja, volgens Defence Blog een nieuwe Sky Sentinel-versie",
-       "category": "weapon",
-       "topics": [
-        "air-defense",
-        "drones"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 1,
-       "publishedAt": "2026-12-27T15:12:04.000Z",
-       "updatedAt": "2026-12-29T06:15:50.000Z",
-       "nlSummary": "Het Oekraïense ministerie van Defensie heeft foto's vrijgegeven na een bezoek van minister van Defensie Jevheni Chmara en premier Serhi Koretsky aan de commandopost van de luchtverdedigingsgroep Zaporizja. Daarop staat een nieuwe luchtdoelmodule: een op afstand bediende koepel met een 25-mm snelvuurkanon in de laadbak…",
-       "enSummary": "Photos released by Ukraine's Defence Ministry after a visit by Defence Minister Yevhenii Khmara and Prime Minister Serhii Koretskyi to the command post of the Zaporizhzhia air defence group show a new anti-aircraft combat module: a remotely operated turret with a 25-mm automatic cannon mounted on the bed of a vehicle.…",
-       "sourceUrl": "https://defence-blog.com/photos-reveal-new-version-of-ukraines-ai-anti-drone-turret",
-       "sourceCount": 3,
-       "signals": [
-        "loss"
-       ]
-      },
-      {
-       "id": "e-20261228-s02",
-       "title": "«Попри 48 годин тиші росіяни за тиждень запустили по Україні тисячі дронів і 87 ракет» / «Сили оборони України за тиждень знешкодили 6495 ворожих ударних дронів» (ArmyInform) — Ukraine reports more than 1,750 long-range attack drones, almost 1,000 glide bombs and 87 missiles in the week of 20-26 December, with jet Shaheds over 60% of launches, plus 5,486 Molniya drones at the front",
-       "titleNl": "«Попри 48 годин тиші росіяни за тиждень запустили по Україні тисячі дронів і 87 ракет» / «Сили оборони України за тиждень знешкодили 6495 ворожих ударних дронів» (ArmyInform: 'Ondanks 48 uur stilte lanceerden de Russen deze week duizenden drones en 87 raketten op Oekraïne' / 'De Oekraïense strijdkrachten schakelden in een week 6495 vijandelijke aanvalsdrones uit') — Oekraïne meldt voor 20-26 december ruim 1750 langeafstandsdrones, bijna 1000 glijbommen en 87 raketten, met straal-Shaheds als ruim 60% van de lanceringen, plus 5486 Molnija-drones aan het front",
-       "category": "ttp",
-       "topics": [
-        "drones",
-        "missiles",
-        "glide-bombs",
-        "air-defense"
-       ],
-       "stream": "single",
-       "origin": "ua",
-       "significance": 1,
-       "publishedAt": "2026-12-27T09:45:20.000Z",
-       "updatedAt": null,
-       "nlSummary": "Ondanks het 48-uurs kerstbestand lanceerde Rusland deze week ruim 1750 aanvalsdrones, bijna 1000 geleide glijbommen en 87 raketten van verschillende typen op Oekraïne, van welke raketten ongeveer de helft ballistisch, zei president Volodymyr Zelensky volgens ArmyInform, het nieuwsplatform van het Oekraïense ministerie…",
-       "enSummary": "Despite the 48-hour Christmas truce, Russia launched more than 1,750 attack drones, almost 1,000 guided glide bombs and 87 missiles of various types at Ukraine this week, about half of the missiles ballistic, President Volodymyr Zelensky said, as reported by ArmyInform, the news outlet of Ukraine's Ministry of Defence…",
-       "sourceUrl": "https://armyinform.com.ua/2026/12/27/popry-48-godyn-tyshi-rosiyany-za-tyzhden-zapustyly-po-ukrayini-tysyachi-droniv-i-87-raket",
-       "sourceCount": 2,
-       "signals": [
-        "loss",
-        "scale"
        ]
       }
      ]
@@ -311,8 +313,8 @@
     "geran4": {
      "name": "Geran-4",
      "nameEn": "Geran-4",
-     "total": 19,
-     "signalCount": 5,
+     "total": 20,
+     "signalCount": 6,
      "entries": [
       {
        "id": "e-20261228-01",
@@ -335,6 +337,33 @@
        "signals": [
         "loss",
         "perf"
+       ]
+      },
+      {
+       "id": "e-20261227-05",
+       "title": "Geran-5 crash in Poland: Putin denies the drone was Russian, Tusk presents wreckage photos identifying a Geran-5K made weeks earlier; Polish generals clash over why it was not shot down",
+       "titleNl": "Geran-5-crash in Polen: Poetin ontkent dat de drone Russisch was, Tusk toont wrakfoto's die wijzen op een weken eerder gebouwde Geran-5K; Poolse generaals botsen over waarom hij niet werd neergehaald",
+       "category": "ttp",
+       "topics": [
+        "drones",
+        "ew",
+        "air-defense",
+        "command"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-12-26T19:27:00.000Z",
+       "updatedAt": "2026-12-30T06:13:36.000Z",
+       "nlSummary": "Een Russische drone kwam op 26 december om 19.24 uur lokale tijd het Poolse luchtruim binnen, tijdens een grote Russische aanval op Oekraïne, legde in ongeveer tweeënhalve minuut circa 20 km boven Polen af en ontplofte in een veld bij Miętkie-Kolonia, volgens minister van Binnenlandse Zaken Marcin Kierwiński zo'n 13 k…",
+       "enSummary": "A Russian drone entered Polish airspace at 19:24 local time on 26 December, during a large Russian attack on Ukraine, flew about 20 km over Poland in roughly two and a half minutes and exploded in a field near Miętkie-Kolonia, about 13 km south of Hrubieszów in the Lublin Voivodeship, according to Interior Minister Ma…",
+       "sourceUrl": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+       "sourceCount": 13,
+       "signals": [
+        "loss",
+        "deploy",
+        "perf",
+        "scale"
        ]
       },
       {
@@ -424,35 +453,41 @@
        "signals": [
         "loss"
        ]
-      },
-      {
-       "id": "e-20261216-s09",
-       "title": "«Куда заведёт «Сусанин». Что о нём известно» (Topwar: 'Where Susanin will lead. What is known about it') — Topwar reviews the claims about the navigation system in Geran drones and finds no data on its accuracy or on autonomous target selection",
-       "titleNl": "«Куда заведёт «Сусанин». Что о нём известно» (Topwar: 'Waar Susanin heen leidt. Wat erover bekend is') — Topwar zet de beweringen over het navigatiesysteem in Geran-drones op een rij en vindt geen gegevens over nauwkeurigheid of zelfstandige doelkeuze",
-       "category": "weapon",
-       "topics": [
-        "drones",
-        "ew"
-       ],
-       "stream": "single",
-       "origin": "ru",
-       "significance": 1,
-       "publishedAt": "2026-12-16T00:11:57.000Z",
-       "updatedAt": null,
-       "nlSummary": "Topwar zet op een rij wat er is gepubliceerd over Susanin, een navigatiesysteem in Russische Geran-drones dat beelden van het terrein vergelijkt. De meeste technische details komen van de Oekraïense militaire inlichtingendienst HUR. Die beschreef het systeem in oktober op de Geran-4 en noemde een soortgelijk systeem o…",
-       "enSummary": "Topwar reviews what has been published about Susanin, a navigation system in Russian Geran drones that compares images of the terrain. Most technical details come from Ukraine's military intelligence service HUR. In October it described the system on the Geran-4 and mentioned a similar one on the Geran-5. On 9 Novembe…",
-       "sourceUrl": "https://topwar.ru/295248-kuda-zavedet-susanin-chto-o-nem-izvestno.html",
-       "sourceCount": 1,
-       "signals": []
       }
      ]
     },
     "geran5": {
      "name": "Geran-5",
      "nameEn": "Geran-5",
-     "total": 29,
+     "total": 30,
      "signalCount": 5,
      "entries": [
+      {
+       "id": "e-20261230-07",
+       "title": "Pentagon's Defense Innovation Unit opens a prize contest for interceptors against jet-powered Shahed/Geran-class drones, open to Ukrainian makers, with up to $300,000 per solution",
+       "titleNl": "Defense Innovation Unit van het Pentagon opent prijsvraag voor interceptors tegen straalaangedreven drones van de Shahed/Geran-klasse, open voor Oekraïense makers, met tot $300.000 per oplossing",
+       "category": "weapon",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-12-28T21:02:20.000Z",
+       "updatedAt": null,
+       "nlSummary": "De Defense Innovation Unit (DIU) van het Pentagon heeft een oproep geopend voor interceptors die straalaangedreven aanvalsdrones kunnen vernietigen, melden Defense News en Euromaidan Press. De uitvraag richt zich op Group 3-drones (56 tot 1.320 pond), een klasse waartoe ook de Shahed behoort die Rusland en Iran inzett…",
+       "enSummary": "The Pentagon's Defense Innovation Unit (DIU) has opened a call for interceptors capable of destroying jet-powered attack drones, according to Defense News and Euromaidan Press. The solicitation targets Group 3 drones (56 to 1,320 pounds), a class that includes the Shahed used by Russia and Iran, flying at 500 to more…",
+       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "variant",
+        "deploy",
+        "scale",
+        "counter"
+       ]
+      },
       {
        "id": "e-20261228-01",
        "title": "Geran-type drone explodes in farmland in northern Moldova, 250 m from homes, as three drones cross Moldovan airspace during Russian attack on Ukraine",
@@ -478,8 +513,8 @@
       },
       {
        "id": "e-20261227-05",
-       "title": "Geran-5 crash in Poland: Warsaw promises a response, two Polish generals clash over why it was not shot down, Putin says it was not headed there",
-       "titleNl": "Geran-5-crash in Polen: Warschau belooft een reactie, twee Poolse generaals botsen over waarom hij niet werd neergehaald, Poetin zegt dat hij niet op Polen gericht was",
+       "title": "Geran-5 crash in Poland: Putin denies the drone was Russian, Tusk presents wreckage photos identifying a Geran-5K made weeks earlier; Polish generals clash over why it was not shot down",
+       "titleNl": "Geran-5-crash in Polen: Poetin ontkent dat de drone Russisch was, Tusk toont wrakfoto's die wijzen op een weken eerder gebouwde Geran-5K; Poolse generaals botsen over waarom hij niet werd neergehaald",
        "category": "ttp",
        "topics": [
         "drones",
@@ -491,15 +526,16 @@
        "origin": null,
        "significance": 2,
        "publishedAt": "2026-12-26T19:27:00.000Z",
-       "updatedAt": "2026-12-29T06:15:50.000Z",
-       "nlSummary": "Een Russische drone kwam op 26 december om 19.24 uur lokale tijd het Poolse luchtruim binnen, tijdens een grote Russische aanval op Oekraïne, en stortte neer bij Miętkie-Kolonia, ten zuiden van Hrubieszów in het woiwodschap Lublin. Hij legde in ongeveer tweeënhalve minuut circa 20 km boven Polen af. Er vielen geen gew…",
-       "enSummary": "A Russian drone entered Polish airspace at 19:24 local time on 26 December, during a large Russian attack on Ukraine, and crashed near Miętkie-Kolonia, south of Hrubieszów in the Lublin Voivodeship. It flew about 20 km over Poland in roughly two and a half minutes. No one was hurt; Euromaidan Press reports that the bl…",
+       "updatedAt": "2026-12-30T06:13:36.000Z",
+       "nlSummary": "Een Russische drone kwam op 26 december om 19.24 uur lokale tijd het Poolse luchtruim binnen, tijdens een grote Russische aanval op Oekraïne, legde in ongeveer tweeënhalve minuut circa 20 km boven Polen af en ontplofte in een veld bij Miętkie-Kolonia, volgens minister van Binnenlandse Zaken Marcin Kierwiński zo'n 13 k…",
+       "enSummary": "A Russian drone entered Polish airspace at 19:24 local time on 26 December, during a large Russian attack on Ukraine, flew about 20 km over Poland in roughly two and a half minutes and exploded in a field near Miętkie-Kolonia, about 13 km south of Hrubieszów in the Lublin Voivodeship, according to Interior Minister Ma…",
        "sourceUrl": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
-       "sourceCount": 11,
+       "sourceCount": 13,
        "signals": [
         "loss",
         "deploy",
-        "perf"
+        "perf",
+        "scale"
        ]
       },
       {
@@ -568,37 +604,13 @@
        "sourceUrl": "https://t.me/rybar/85477",
        "sourceCount": 1,
        "signals": []
-      },
-      {
-       "id": "e-20261217-s10",
-       "title": "«ВС РФ добивают «Вантовый» мост в Запорожье, на очереди мост Преображенского» (Topwar: 'Russian forces are finishing off the cable-stayed bridge in Zaporizhzhia, the Preobrazhenskyi Bridge is next') — Site says the bridge is closed to traffic and expects strikes on the last remaining crossing",
-       "titleNl": "«ВС РФ добивают «Вантовый» мост в Запорожье, на очереди мост Преображенского» (Topwar: 'Russische strijdkrachten maken de tuibrug in Zaporizhzhia af, de Preobrazhenskyi-brug is de volgende') — Site zegt dat de brug dicht is voor verkeer en verwacht aanvallen op de laatste overgebleven oversteek",
-       "category": "ttp",
-       "topics": [
-        "drones",
-        "logistics",
-        "air-defense"
-       ],
-       "stream": "single",
-       "origin": "ru",
-       "significance": 1,
-       "publishedAt": "2026-12-16T16:55:48.000Z",
-       "updatedAt": null,
-       "nlSummary": "Topwar meldt dat de tuibrug over de Dnipro in Zaporizhzhia op de ochtend van 16 december volledig is afgesloten voor auto's en later die dag opnieuw is geraakt. Volgens de site meldt het Russische ministerie van Defensie dat het doel is getroffen. Topwar zegt dat er kennelijk opnieuw Geran-drones met straalaandrijving…",
-       "enSummary": "Topwar reports that the cable-stayed bridge over the Dnipro in Zaporizhzhia was completely closed to vehicles on the morning of 16 December and was hit again later that day. According to the site, the Russian Ministry of Defence reports that the target was struck. Topwar says jet-powered Geran drones were apparently u…",
-       "sourceUrl": "https://topwar.ru/295356-vs-rf-dobivajut-vantovyj-most-v-zaporozhe-na-ocheredi-most-preobrazhenskogo.html",
-       "sourceCount": 1,
-       "signals": [
-        "loss",
-        "deploy"
-       ]
       }
      ]
     },
     "lancet": {
      "name": "Lancet-1 / Lancet-3",
      "nameEn": "Lancet-1 / Lancet-3",
-     "total": 8,
+     "total": 7,
      "signalCount": 6,
      "entries": [
       {
@@ -900,6 +912,28 @@
      "signalCount": 6,
      "entries": [
       {
+       "id": "e-20261230-14",
+       "title": "Russia launched 169 drones at Ukraine overnight on 28-29 December and 130 more during the day, with hits recorded at 23 and 17 locations, according to Ukraine's Air Force",
+       "titleNl": "Rusland lanceerde in de nacht van 28 op 29 december 169 drones op Oekraïne en overdag nog eens 130, met inslagen op 23 en 17 locaties, volgens de Oekraïense luchtmacht",
+       "category": "ttp",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-29T05:48:00.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Oekraïense luchtmacht, zoals weergegeven door Ukrainska Pravda, lanceerden Russische troepen vanaf 18.00 uur op 28 december 169 drones op Oekraïne: Shahed-achtige aanvalsdrones (waarvan 129 met straalaandrijving), Gerbera-drones en Parodiya-lokdrones. Ze werden gelanceerd vanuit Orjol en Millerovo in Ruslan…",
+       "enSummary": "According to Ukraine's Air Force, as reported by Ukrainska Pravda, Russian forces launched 169 drones at Ukraine from 18:00 on 28 December: Shahed-type attack drones (129 of them jet-powered), Gerbera drones and Parodiya decoys. They were launched from Oryol and Millerovo in Russia and from Hvardiiske in occupied Crim…",
+       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/29/8069855",
+       "sourceCount": 2,
+       "signals": [
+        "loss"
+       ]
+      },
+      {
        "id": "e-20261229-12",
        "title": "Russia attacks Ukraine with 197 drones, 155 of them jet-powered, on the night of 27-28 December, setting fires in Kyiv and killing a railway worker in Zhytomyr Oblast",
        "titleNl": "Rusland valt Oekraïne in de nacht van 27 op 28 december aan met 197 drones, waarvan 155 straalaangedreven; branden in Kyiv en een spoorwegmedewerker gedood in oblast Zjytomyr",
@@ -1011,32 +1045,6 @@
        "nlSummary": "In de nacht van 21 op 22 december viel Rusland Oekraïne aan met 154 Shahed-drones (waarvan 112 met straalmotor), Gerbera's en Parodiya-lokdrones, meldde de Oekraïense luchtmacht. Om 08.00 uur lokale tijd had de luchtverdediging 114 drones neergehaald of gestoord, onder wie 89 straalaangedreven exemplaren; op 19 locati…",
        "enSummary": "On the night of 21-22 December Russia attacked Ukraine with 154 Shahed (112 of them jet-powered), Gerbera and Parodiya decoy drones, the Ukrainian Air Force reported. As of 08:00 local time air defences had shot down or jammed 114 drones, including 89 jet-powered ones; hits were recorded at 19 locations and debris fel…",
        "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/22/8068833",
-       "sourceCount": 6,
-       "signals": [
-        "loss",
-        "deploy",
-        "scale"
-       ]
-      },
-      {
-       "id": "e-20261222-06",
-       "title": "Russia launches 126 drones overnight as strike wave on Zaporizhzhia continues; Zelensky pledges more air defence and warns of new missile strikes",
-       "titleNl": "Rusland lanceert 's nachts 126 drones terwijl de aanvalsgolf op Zaporizja aanhoudt; Zelensky belooft extra luchtverdediging en waarschuwt voor nieuwe raketaanvallen",
-       "category": "ttp",
-       "topics": [
-        "drones",
-        "air-defense",
-        "glide-bombs",
-        "missiles"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-12-21T05:41:00.000Z",
-       "updatedAt": null,
-       "nlSummary": "In de nacht van 20 op 21 december 2026 (vanaf 18.00 uur) lanceerde Rusland volgens de Oekraïense luchtmacht 126 aanvalsdrones van het type Shahed (waarvan 113 met straalmotor), Gerbera-drones en Parodija-lokdrones vanuit Orjol en Millerovo in Rusland en Hvardiiske op de bezette Krim. Tot 07.30 uur werden er volgens vo…",
-       "enSummary": "On the night of 20-21 December 2026 (from 18:00), Russia launched 126 Shahed-type attack drones (113 of them jet-powered), Gerbera drones and Parodiya decoys from Oryol and Millerovo in Russia and Hvardiiske in occupied Crimea, according to Ukraine's Air Force. By 07:30 air defences had, by preliminary count, shot dow…",
-       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/21/8068674",
        "sourceCount": 6,
        "signals": [
         "loss",
@@ -1053,6 +1061,28 @@
      "signalCount": 6,
      "entries": [
       {
+       "id": "e-20261230-14",
+       "title": "Russia launched 169 drones at Ukraine overnight on 28-29 December and 130 more during the day, with hits recorded at 23 and 17 locations, according to Ukraine's Air Force",
+       "titleNl": "Rusland lanceerde in de nacht van 28 op 29 december 169 drones op Oekraïne en overdag nog eens 130, met inslagen op 23 en 17 locaties, volgens de Oekraïense luchtmacht",
+       "category": "ttp",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-29T05:48:00.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Oekraïense luchtmacht, zoals weergegeven door Ukrainska Pravda, lanceerden Russische troepen vanaf 18.00 uur op 28 december 169 drones op Oekraïne: Shahed-achtige aanvalsdrones (waarvan 129 met straalaandrijving), Gerbera-drones en Parodiya-lokdrones. Ze werden gelanceerd vanuit Orjol en Millerovo in Ruslan…",
+       "enSummary": "According to Ukraine's Air Force, as reported by Ukrainska Pravda, Russian forces launched 169 drones at Ukraine from 18:00 on 28 December: Shahed-type attack drones (129 of them jet-powered), Gerbera drones and Parodiya decoys. They were launched from Oryol and Millerovo in Russia and from Hvardiiske in occupied Crim…",
+       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/29/8069855",
+       "sourceCount": 2,
+       "signals": [
+        "loss"
+       ]
+      },
+      {
        "id": "e-20261229-12",
        "title": "Russia attacks Ukraine with 197 drones, 155 of them jet-powered, on the night of 27-28 December, setting fires in Kyiv and killing a railway worker in Zhytomyr Oblast",
        "titleNl": "Rusland valt Oekraïne in de nacht van 27 op 28 december aan met 197 drones, waarvan 155 straalaangedreven; branden in Kyiv en een spoorwegmedewerker gedood in oblast Zjytomyr",
@@ -1170,41 +1200,37 @@
         "deploy",
         "scale"
        ]
-      },
-      {
-       "id": "e-20261222-06",
-       "title": "Russia launches 126 drones overnight as strike wave on Zaporizhzhia continues; Zelensky pledges more air defence and warns of new missile strikes",
-       "titleNl": "Rusland lanceert 's nachts 126 drones terwijl de aanvalsgolf op Zaporizja aanhoudt; Zelensky belooft extra luchtverdediging en waarschuwt voor nieuwe raketaanvallen",
-       "category": "ttp",
-       "topics": [
-        "drones",
-        "air-defense",
-        "glide-bombs",
-        "missiles"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-12-21T05:41:00.000Z",
-       "updatedAt": null,
-       "nlSummary": "In de nacht van 20 op 21 december 2026 (vanaf 18.00 uur) lanceerde Rusland volgens de Oekraïense luchtmacht 126 aanvalsdrones van het type Shahed (waarvan 113 met straalmotor), Gerbera-drones en Parodija-lokdrones vanuit Orjol en Millerovo in Rusland en Hvardiiske op de bezette Krim. Tot 07.30 uur werden er volgens vo…",
-       "enSummary": "On the night of 20-21 December 2026 (from 18:00), Russia launched 126 Shahed-type attack drones (113 of them jet-powered), Gerbera drones and Parodiya decoys from Oryol and Millerovo in Russia and Hvardiiske in occupied Crimea, according to Ukraine's Air Force. By 07:30 air defences had, by preliminary count, shot dow…",
-       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/21/8068674",
-       "sourceCount": 6,
-       "signals": [
-        "loss",
-        "deploy",
-        "scale"
-       ]
       }
      ]
     },
     "molniya2": {
      "name": "Molniya-2",
      "nameEn": "Molniya-2",
-     "total": 36,
+     "total": 37,
      "signalCount": 3,
      "entries": [
+      {
+       "id": "e-20261230-10",
+       "title": "Russian forces increasingly hunt Ukrainian ground robots with FPV drones as Ukraine reports over 203,000 UGV missions in 11 months and pushes for active protection",
+       "titleNl": "Russische troepen jagen steeds actiever met FPV-drones op Oekraïense grondrobots; Oekraïne meldt ruim 203.000 UGV-missies in 11 maanden en zet in op actieve bescherming",
+       "category": "ttp",
+       "topics": [
+        "drones"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-29T21:08:48.000Z",
+       "updatedAt": null,
+       "nlSummary": "Russische troepen jagen actiever dan voorheen op Oekraïense grondrobots (UGV's), vooral met FPV-drones, aldus het Oekraïense ministerie van Defensie (28 december, gemeld door Euromaidan Press). Volgens het ministerie voerden Oekraïense grondrobots, die bevoorrading verzorgen, gewonden evacueren en ook gevechtstaken ui…",
+       "enSummary": "Russian forces are hunting Ukrainian ground robots (UGVs) more actively than before, above all with FPV drones, according to Ukraine's Defence Ministry (28 December, reported by Euromaidan Press). The ministry says Ukrainian ground robots, which carry supplies, evacuate wounded and fight, ran more than 203,000 mission…",
+       "sourceUrl": "https://euromaidanpress.com/2026/12/29/ukrainian-ground-robots-ran-over-203000-missions-in-11-months-and-russian-drones-hunt-them-harder-than-ever-now-kyiv-wants-none-to-reach-front-without-shield",
+       "sourceCount": 1,
+       "signals": [
+        "scale",
+        "counter"
+       ]
+      },
       {
        "id": "e-20261228-s02",
        "title": "«Попри 48 годин тиші росіяни за тиждень запустили по Україні тисячі дронів і 87 ракет» / «Сили оборони України за тиждень знешкодили 6495 ворожих ударних дронів» (ArmyInform) — Ukraine reports more than 1,750 long-range attack drones, almost 1,000 glide bombs and 87 missiles in the week of 20-26 December, with jet Shaheds over 60% of launches, plus 5,486 Molniya drones at the front",
@@ -1314,28 +1340,6 @@
        "sourceUrl": "https://tass.com/science/2238173",
        "sourceCount": 2,
        "signals": []
-      },
-      {
-       "id": "e-20261217-s05",
-       "title": "«Два двигуни та широке крило: 21-ша бригада показала український ударний БПЛА «Блискавка»» (ArmyInform: 'Two engines and a wide wing: 21st Brigade shows Ukrainian Blyskavka strike UAV') — Ukrainian fixed-wing drone is mostly used 30 to 40 km from the line of contact, a company commander says",
-       "titleNl": "«Два двигуни та широке крило: 21-ша бригада показала український ударний БПЛА «Блискавка»» (ArmyInform: 'Twee motoren en een brede vleugel: 21e Brigade toont Oekraïense aanvalsdrone Blyskavka') — Oekraïense vastevleugeldrone wordt volgens een compagniescommandant vooral op 30 tot 40 km van de contactlijn ingezet",
-       "category": "weapon",
-       "topics": [
-        "drones"
-       ],
-       "stream": "single",
-       "origin": "ua",
-       "significance": 1,
-       "publishedAt": "2026-12-16T18:24:51.000Z",
-       "updatedAt": null,
-       "nlSummary": "De Oekraïense 21e Zelfstandige Gemechaniseerde Brigade heeft foto's gepubliceerd van haar gevechtsinzet met de Blyskavka ('Bliksem'), meldt ArmyInform. Dit is een Oekraïense aanvalsdrone, in Oekraïne ontwikkeld voor de eigen strijdkrachten. Het is een vastevleugeltoestel met twee elektromotoren en een grote spanwijdte…",
-       "enSummary": "Ukraine's 21st Separate Mechanised Brigade has published photos of its combat work with the Blyskavka ('Lightning'), ArmyInform reports. This is a Ukrainian strike drone, developed in Ukraine for its own defence forces. It is a fixed-wing aircraft type with two electric motors and a large wingspan. ArmyInform says the…",
-       "sourceUrl": "https://armyinform.com.ua/2026/12/16/dva-dvyguny-ta-shyroke-krylo-21-sha-brygada-pokazala-ukrayinskyj-udarnyj-bpla-blyskavka",
-       "sourceCount": 1,
-       "signals": [
-        "deploy",
-        "perf"
-       ]
       }
      ]
     },
@@ -1761,9 +1765,54 @@
      "signalCount": 4,
      "entries": [
       {
+       "id": "e-20261230-10",
+       "title": "Russian forces increasingly hunt Ukrainian ground robots with FPV drones as Ukraine reports over 203,000 UGV missions in 11 months and pushes for active protection",
+       "titleNl": "Russische troepen jagen steeds actiever met FPV-drones op Oekraïense grondrobots; Oekraïne meldt ruim 203.000 UGV-missies in 11 maanden en zet in op actieve bescherming",
+       "category": "ttp",
+       "topics": [
+        "drones"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-29T21:08:48.000Z",
+       "updatedAt": null,
+       "nlSummary": "Russische troepen jagen actiever dan voorheen op Oekraïense grondrobots (UGV's), vooral met FPV-drones, aldus het Oekraïense ministerie van Defensie (28 december, gemeld door Euromaidan Press). Volgens het ministerie voerden Oekraïense grondrobots, die bevoorrading verzorgen, gewonden evacueren en ook gevechtstaken ui…",
+       "enSummary": "Russian forces are hunting Ukrainian ground robots (UGVs) more actively than before, above all with FPV drones, according to Ukraine's Defence Ministry (28 December, reported by Euromaidan Press). The ministry says Ukrainian ground robots, which carry supplies, evacuate wounded and fight, ran more than 203,000 mission…",
+       "sourceUrl": "https://euromaidanpress.com/2026/12/29/ukrainian-ground-robots-ran-over-203000-missions-in-11-months-and-russian-drones-hunt-them-harder-than-ever-now-kyiv-wants-none-to-reach-front-without-shield",
+       "sourceCount": 1,
+       "signals": [
+        "scale",
+        "counter"
+       ]
+      },
+      {
+       "id": "e-20261230-13",
+       "title": "Kalashnikov says it has completed 2026 deliveries of SKAT 350 M and the new high-speed SKAT 220 reconnaissance drones",
+       "titleNl": "Kalasjnikov meldt dat leveringen van SKAT 350 M en de nieuwe, snellere SKAT 220-verkenningsdrones voor 2026 zijn afgerond",
+       "category": "weapon",
+       "topics": [
+        "drones"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-29T09:23:31.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de persdienst van het Russische defensieconcern Kalasjnikov, zoals gemeld door Militarnyi, zijn de leveringen van de verkenningsdrones SKAT 350 M en SKAT 220 onder de contracten voor 2026 afgerond. Het bedrijf stelt dat beide modellen actief door Russische troepen worden ingezet in de oorlog tegen Oekraïne, ma…",
+       "enSummary": "According to the press service of the Russian defence conglomerate Kalashnikov Group, reported by Militarnyi, deliveries of SKAT 350 M and SKAT 220 reconnaissance UAVs under the 2026 contracts have been completed. The company says both models are actively used by Russian forces in the war against Ukraine, but disclose…",
+       "sourceUrl": "https://militarnyi.com/en/news/kalashnikov-completes-delivery-of-skat-uavs-including-new-high-speed-skat-220-variant/",
+       "sourceCount": 1,
+       "signals": [
+        "deploy",
+        "perf",
+        "counter"
+       ]
+      },
+      {
        "id": "e-20261229-08",
-       "title": "NYT: two Ukrainian units fought alongside the rebels who took Aleppo and helped bring down Assad",
-       "titleNl": "NYT: twee Oekraïense eenheden vochten mee met de rebellen die Aleppo innamen en hielpen Assad ten val te brengen",
+       "title": "NYT: since 2023 Ukraine has sent special forces to Sudan, Mali, Syria and Libya to weaken Russia beyond the front, including two units that fought alongside the rebels who took Aleppo and helped bring down Assad",
+       "titleNl": "NYT: Oekraïne stuurt sinds 2023 speciale eenheden naar Soedan, Mali, Syrië en Libië om Rusland buiten het front te verzwakken, waaronder twee eenheden die meevochten met de rebellen die Aleppo innamen en Assad ten val hielpen brengen",
        "category": "org",
        "topics": [
         "drones",
@@ -1773,11 +1822,11 @@
        "origin": null,
        "significance": 2,
        "publishedAt": "2026-12-28T04:56:31.000Z",
-       "updatedAt": null,
-       "nlSummary": "The New York Times meldde op 27 december, zoals weergegeven door Euromaidan Press en de Kyiv Independent, dat twee Oekraïense militaire eenheden meededen aan het rebellenoffensief van eind 2024 dat Bashar al-Assad ten val bracht. Volgens een westerse militaire instructeur en een bron met banden met de Oekraïense milit…",
-       "enSummary": "The New York Times reported on 27 December, as relayed by Euromaidan Press and the Kyiv Independent, that two Ukrainian military units joined the late-2024 rebel offensive that toppled Bashar al-Assad. According to a Western military trainer and a source tied to Ukrainian military intelligence, the units were part of…",
+       "updatedAt": "2026-12-30T06:13:36.000Z",
+       "nlSummary": "The New York Times meldde op 27 december, zoals weergegeven door Euromaidan Press, de Kyiv Independent en Meduza, dat Oekraïne sinds 2023 teams van speciale eenheden naar Afrika en het Midden-Oosten stuurt om Rusland buiten het hoofdtoneel van de oorlog te verzwakken. De vroegste operaties werden aangestuurd door Kyry…",
+       "enSummary": "The New York Times reported on 27 December, as relayed by Euromaidan Press, the Kyiv Independent and Meduza, that Ukraine has been sending special forces teams to Africa and the Middle East since 2023 to weaken Russia outside the main theatre of war. The earliest operations were directed by Kyrylo Budanov, who headed…",
        "sourceUrl": "https://euromaidanpress.com/2026/12/28/russia-lost-syria-and-ukrainian-troops-had-a-hand-in-it-two-units-fought-alongside-the-rebels-who-took-aleppo-the-new-york-times-reports",
-       "sourceCount": 2,
+       "sourceCount": 3,
        "signals": []
       },
       {
@@ -1847,52 +1896,6 @@
         "loss",
         "deploy",
         "counter"
-       ]
-      },
-      {
-       "id": "e-20261225-s05",
-       "title": "«\"Перемирие\" по-украински: с начала суток ВСУ нарушили режим тишины 346 раз» (Topwar: '\"Truce\" Ukrainian-style: since the start of the day the Ukrainian army has broken the ceasefire 346 times') — Topwar breaks down the Russian MoD's violation count, citing 337 drones and 201 FPV attacks, and questions the US monitoring",
-       "titleNl": "«\"Перемирие\" по-украински: с начала суток ВСУ нарушили режим тишины 346 раз» (Topwar: '\"Bestand\" op z'n Oekraïens: sinds het begin van de dag heeft het Oekraïense leger het staakt-het-vuren 346 keer geschonden') — Topwar splitst de schendingentelling van het Russische MoD uit, met 337 drones en 201 FPV-aanvallen, en zet vraagtekens bij het Amerikaanse toezicht",
-       "category": "ttp",
-       "topics": [
-        "drones",
-        "artillery"
-       ],
-       "stream": "single",
-       "origin": "ru",
-       "significance": 1,
-       "publishedAt": "2026-12-24T10:14:30.000Z",
-       "updatedAt": null,
-       "nlSummary": "De Russische militaire nieuwssite Topwar meldt dat het Russische ministerie van Defensie tegen het middaguur van 24 december, een kwart van de looptijd van het eerste tweedaagse bestand, 346 Oekraïense schendingen van het staakt-het-vuren had geteld. Volgens het MoD houden de Russische troepen zich strikt aan het best…",
-       "enSummary": "Russian military news site Topwar reports that by midday on 24 December, a quarter of the way into the first two-day truce, the Russian Defence Ministry had counted 346 Ukrainian violations of the ceasefire. According to the MoD, Russian troops strictly observe the truce and remain on their positions, while Ukrainian…",
-       "sourceUrl": "https://topwar.ru/295791-peremirie-po-ukrainski-s-nachala-sutok-vsu-narushili-rezhim-tishiny-346-raza.html",
-       "sourceCount": 1,
-       "signals": [
-        "loss"
-       ]
-      },
-      {
-       "id": "e-20261225-11",
-       "title": "US firm Neros starts shipping its Bandit interceptor drone, designed mainly against Shahed-type drones, to Ukraine and US forces",
-       "titleNl": "Amerikaans bedrijf Neros begint met levering van zijn Bandit-interceptordrone, vooral bedoeld tegen Shahed-achtige drones, aan Oekraïne en Amerikaanse eenheden",
-       "category": "weapon",
-       "topics": [
-        "drones",
-        "air-defense"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 1,
-       "publishedAt": "2026-12-24T07:44:23.000Z",
-       "updatedAt": null,
-       "nlSummary": "Het Californische Neros Technologies heeft op X gemeld dat het is begonnen met de levering van Bandit, een drone die andere drones onderschept, met als eerste afnemers 'strijders in Oekraïne', het US Special Operations Command en het US Marine Corps, schrijft Defence Blog. Volgens het bedrijf ging het product in minde…",
-       "enSummary": "California-based Neros Technologies said on X that it has started shipping Bandit, a drone built to hunt other drones, naming 'warfighters in Ukraine', US Special Operations Command and the US Marine Corps as the first recipients, Defence Blog reports. The company said it took the product from a blank sheet to end use…",
-       "sourceUrl": "https://defence-blog.com/u-s-company-neros-sends-drone-hunting-bandit-to-ukraine",
-       "sourceCount": 1,
-       "signals": [
-        "variant",
-        "perf",
-        "scale"
        ]
       }
      ]
@@ -2082,9 +2085,74 @@
     "ew-spoof": {
      "name": "EW / spoofing tegen UAS",
      "nameEn": "EW / spoofing tegen UAS",
-     "total": 6,
+     "total": 9,
      "signalCount": 4,
      "entries": [
+      {
+       "id": "e-20261230-s01",
+       "title": "«Британские авиакомпании пожаловались на российский РЭБ» (WarGonzo: 'British airlines complained about Russian EW') — Russian milblogger relays the UK spoofing figures and frames them as proof that Russian counter-drone EW works",
+       "titleNl": "«Британские авиакомпании пожаловались на российский РЭБ» (WarGonzo: 'Britse luchtvaartmaatschappijen klaagden over Russische EW') — Russische milblogger geeft de Britse spoofingcijfers door en brengt ze als bewijs dat Russische anti-drone-EW werkt",
+       "category": "ttp",
+       "topics": [
+        "ew"
+       ],
+       "stream": "single",
+       "origin": "ru",
+       "significance": 1,
+       "publishedAt": "2026-12-29T12:20:14.000Z",
+       "updatedAt": null,
+       "nlSummary": "Het Russische milbloggerkanaal WarGonzo (Telegram) geeft het Britse mediabericht op basis van gegevens van SkAI Data Services door: 2.355 gevallen van GPS-spoofing op vluchten van de zes grootste Britse luchtvaartmaatschappijen in het afgelopen jaar, waarvan ongeveer 1.500 in Oost-Europa, vooral nabij de Russische gre…",
+       "enSummary": "The Russian milblogger channel WarGonzo (Telegram) relays the British media report based on SkAI Data Services data: 2,355 GPS spoofing incidents on flights of the six largest UK airlines over the past year, about 1,500 of them in Eastern Europe, mainly near Russia's borders and Kaliningrad. It repeats the examples of…",
+       "sourceUrl": "https://t.me/wargonzo/39360",
+       "sourceCount": 1,
+       "signals": [
+        "counter"
+       ]
+      },
+      {
+       "id": "e-20261230-13",
+       "title": "Kalashnikov says it has completed 2026 deliveries of SKAT 350 M and the new high-speed SKAT 220 reconnaissance drones",
+       "titleNl": "Kalasjnikov meldt dat leveringen van SKAT 350 M en de nieuwe, snellere SKAT 220-verkenningsdrones voor 2026 zijn afgerond",
+       "category": "weapon",
+       "topics": [
+        "drones"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-29T09:23:31.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de persdienst van het Russische defensieconcern Kalasjnikov, zoals gemeld door Militarnyi, zijn de leveringen van de verkenningsdrones SKAT 350 M en SKAT 220 onder de contracten voor 2026 afgerond. Het bedrijf stelt dat beide modellen actief door Russische troepen worden ingezet in de oorlog tegen Oekraïne, ma…",
+       "enSummary": "According to the press service of the Russian defence conglomerate Kalashnikov Group, reported by Militarnyi, deliveries of SKAT 350 M and SKAT 220 reconnaissance UAVs under the 2026 contracts have been completed. The company says both models are actively used by Russian forces in the war against Ukraine, but disclose…",
+       "sourceUrl": "https://militarnyi.com/en/news/kalashnikov-completes-delivery-of-skat-uavs-including-new-high-speed-skat-220-variant/",
+       "sourceCount": 1,
+       "signals": [
+        "deploy",
+        "perf",
+        "counter"
+       ]
+      },
+      {
+       "id": "e-20261230-02",
+       "title": "UK airlines logged 2,355 suspected Russian GPS spoofing incidents in a year, most near Russia's borders and Kaliningrad",
+       "titleNl": "Britse luchtvaartmaatschappijen registreerden in een jaar 2.355 vermoedelijk Russische GPS-spoofingincidenten, vooral nabij de Russische grenzen en Kaliningrad",
+       "category": "ttp",
+       "topics": [
+        "ew"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-12-29T07:33:32.000Z",
+       "updatedAt": null,
+       "nlSummary": "De zes grootste Britse luchtvaartmaatschappijen registreerden het afgelopen jaar 2.355 gevallen van GPS-spoofing, naar verluidt in verband met vermoedelijke Russische verstoring, meldt The Telegraph op basis van gegevens van luchtvaartanalysebedrijf SkAI Data Services (doorgegeven door Militarnyi). Getroffen waren vlu…",
+       "enSummary": "The six largest UK airlines recorded 2,355 GPS spoofing incidents over the past year, reportedly linked to suspected Russian interference, according to The Telegraph, citing data from aviation analytics company SkAI Data Services (as relayed by Militarnyi). Flights operated by British Airways, easyJet, Jet2, Virgin At…",
+       "sourceUrl": "https://militarnyi.com/en/news/russia-suspected-of-gps-spoofing-on-more-than-2300-british-flights-in-a-year-the-telegraph/",
+       "sourceCount": 1,
+       "signals": [
+        "perf"
+       ]
+      },
       {
        "id": "e-20261226-04",
        "title": "Up to 77% of aircraft over Lithuania and 73% over Estonia had GPS problems on 18–23 December, AeroWiki finds, with 410 airspace segments under severe interference for all six days",
@@ -2145,76 +2213,6 @@
        "sourceUrl": "https://t.me/rybar/85349",
        "sourceCount": 1,
        "signals": []
-      },
-      {
-       "id": "e-20261205-10",
-       "title": "Researchers: Russian guided bombs became significantly more accurate despite Ukrainian EW countermeasures",
-       "titleNl": "Onderzoekers: Russische geleide bommen zijn aanzienlijk nauwkeuriger geworden ondanks Oekraïense EW-tegenmaatregelen",
-       "category": "weapon",
-       "topics": [
-        "glide-bombs",
-        "ew",
-        "airforce"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 3,
-       "publishedAt": "2026-12-03T15:22:41.000Z",
-       "updatedAt": null,
-       "nlSummary": "Volgens Militarnyi, dat een analyse van Planet Labs-satellietbeelden door het Oekraïense Texty.org.ua aanhaalt, hebben Russische troepen de nauwkeurigheid van hun aanvallen met geleide bommen in 2026 aanzienlijk verbeterd. De onderzoekers schrijven dit toe aan gemoderniseerde satellietnavigatie en een grotere weerstan…",
-       "enSummary": "According to Militarnyi, which cites an analysis of Planet Labs satellite imagery by the Ukrainian outlet Texty.org.ua, Russian forces significantly improved the accuracy of their guided-bomb strikes in 2026. The researchers attribute this to modernised satellite navigation and greater resistance to electronic warfare…",
-       "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRG9HUzlRMFIxcGFJWmo2dHcxVW4zN3ZUbHE5bzhsTXFMcU1JUUhnYUVBNWRjQVg3WXd3cE1lVThSdU42ZExPVU1JNWZob0I2S1JtWFRMV1JKNDZuNlYxTFdlWmdkZm1NSEZ2Mk94SkJRWlE5UXVBUnJZNjJ3ajUteWY0N01tbHo4a0k1aUd0aUw?oc=5",
-       "sourceCount": 1,
-       "signals": [
-        "loss",
-        "variant",
-        "counter"
-       ]
-      },
-      {
-       "id": "e-20261203-10",
-       "title": "Two major November GPS-jamming waves hit northern Europe; Danish naval analyst points mostly to Russia, possible ship-based source",
-       "titleNl": "Twee grote golven GPS-storing in november in Noord-Europa; Deense marine-analist wijst vooral naar Rusland, mogelijk vanaf een schip",
-       "category": "ttp",
-       "topics": [
-        "ew",
-        "navy"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-12-02T08:27:12.000Z",
-       "updatedAt": null,
-       "nlSummary": "De storing van satellietnavigatie nam op 21–23 november sterk toe boven de regio Stockholm en luchthaven Arlanda, met ook veel storing boven Gotland, Tallinn en Helsinki, meldt Euromaidan Press op basis van Zweedse, Deense en Finse media. Het Zweedse Transportagentschap vond geen natuurlijke oorzaak zoals ruimteweer;…",
-       "enSummary": "Satellite-navigation interference rose sharply over the Stockholm area and Arlanda Airport on 21–23 November, with high interference also seen over Gotland, Tallinn and Helsinki, Euromaidan Press reports, compiling Swedish, Danish and Finnish media. Sweden's Transport Agency found no natural cause such as space weathe…",
-       "sourceUrl": "https://euromaidanpress.com/2026/12/02/gps-jamming-hits-northern-europe-in-two-big-november-waves-as-danish-naval-officer-points-mostly-to-russia-over-stockholm-analyst-says-a-ship-may-be-behind-that-wave",
-       "sourceCount": 1,
-       "signals": [
-        "deploy",
-        "scale"
-       ]
-      },
-      {
-       "id": "e-20261113-s01",
-       "title": "«Украинский военный из ТрО рассказал о «царь-РЭБ», отклонившей аж два «Орешника»» (Topwar: 'Ukrainian territorial defence soldier tells of a \"tsar-EW\" that deflected no fewer than two Oreshniks') — Ukrainian unit commander tells NYT its Lima Quant GPS-spoofing system diverted two Oreshnik missiles; Topwar mocks the claim",
-       "titleNl": "«Украинский военный из ТрО рассказал о «царь-РЭБ», отклонившей аж два «Орешника»» (Topwar: 'Oekraïense militair van de territoriale verdediging vertelt over een \"tsaar-EW\" die maar liefst twee Oresjniks afboog') — Oekraïense eenheidscommandant zegt tegen de NYT dat het GPS-spoofingsysteem Lima Quant twee Oresjnik-raketten afleidde; Topwar bespot de bewering",
-       "category": "weapon",
-       "topics": [
-        "ew",
-        "missiles"
-       ],
-       "stream": "single",
-       "origin": "ru",
-       "significance": 2,
-       "publishedAt": "2026-11-12T13:29:05.000Z",
-       "updatedAt": null,
-       "nlSummary": "Het Russische medium Topwar meldt, op basis van The New York Times, dat de commandant van de Oekraïense territoriale-verdedigingseenheid Night Watch, roepnaam \"Alchimik\", beweert dat zijn eenheid twee Russische Oresjnik-middellangeafstandsraketten heeft afgeleid die op 24 mei 2026 op de regio Kyiv werden afgevuurd. Vo…",
-       "enSummary": "Russian outlet Topwar, citing The New York Times, reports that the commander of the Ukrainian territorial defence unit Night Watch, callsign \"Alkhimik\", claims his unit diverted two Russian Oreshnik intermediate-range ballistic missiles fired at Kyiv region on 24 May 2026. According to his account, US intelligence war…",
-       "sourceUrl": "https://topwar.ru/293420-ukrainskij-voennyj-iz-tro-rasskazal-o-car-rjeb-otklonivshej-azh-dva-oreshnika.html",
-       "sourceCount": 1,
-       "signals": [
-        "deploy"
-       ]
       }
      ]
     },
@@ -2299,9 +2297,58 @@
     "hardkill": {
      "name": "Hard-kill counter-UAS",
      "nameEn": "Hard-kill counter-UAS",
-     "total": 65,
-     "signalCount": 4,
+     "total": 64,
+     "signalCount": 6,
      "entries": [
+      {
+       "id": "e-20261230-13",
+       "title": "Kalashnikov says it has completed 2026 deliveries of SKAT 350 M and the new high-speed SKAT 220 reconnaissance drones",
+       "titleNl": "Kalasjnikov meldt dat leveringen van SKAT 350 M en de nieuwe, snellere SKAT 220-verkenningsdrones voor 2026 zijn afgerond",
+       "category": "weapon",
+       "topics": [
+        "drones"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-29T09:23:31.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de persdienst van het Russische defensieconcern Kalasjnikov, zoals gemeld door Militarnyi, zijn de leveringen van de verkenningsdrones SKAT 350 M en SKAT 220 onder de contracten voor 2026 afgerond. Het bedrijf stelt dat beide modellen actief door Russische troepen worden ingezet in de oorlog tegen Oekraïne, ma…",
+       "enSummary": "According to the press service of the Russian defence conglomerate Kalashnikov Group, reported by Militarnyi, deliveries of SKAT 350 M and SKAT 220 reconnaissance UAVs under the 2026 contracts have been completed. The company says both models are actively used by Russian forces in the war against Ukraine, but disclose…",
+       "sourceUrl": "https://militarnyi.com/en/news/kalashnikov-completes-delivery-of-skat-uavs-including-new-high-speed-skat-220-variant/",
+       "sourceCount": 1,
+       "signals": [
+        "deploy",
+        "perf",
+        "counter"
+       ]
+      },
+      {
+       "id": "e-20261230-07",
+       "title": "Pentagon's Defense Innovation Unit opens a prize contest for interceptors against jet-powered Shahed/Geran-class drones, open to Ukrainian makers, with up to $300,000 per solution",
+       "titleNl": "Defense Innovation Unit van het Pentagon opent prijsvraag voor interceptors tegen straalaangedreven drones van de Shahed/Geran-klasse, open voor Oekraïense makers, met tot $300.000 per oplossing",
+       "category": "weapon",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-12-28T21:02:20.000Z",
+       "updatedAt": null,
+       "nlSummary": "De Defense Innovation Unit (DIU) van het Pentagon heeft een oproep geopend voor interceptors die straalaangedreven aanvalsdrones kunnen vernietigen, melden Defense News en Euromaidan Press. De uitvraag richt zich op Group 3-drones (56 tot 1.320 pond), een klasse waartoe ook de Shahed behoort die Rusland en Iran inzett…",
+       "enSummary": "The Pentagon's Defense Innovation Unit (DIU) has opened a call for interceptors capable of destroying jet-powered attack drones, according to Defense News and Euromaidan Press. The solicitation targets Group 3 drones (56 to 1,320 pounds), a class that includes the Shahed used by Russia and Iran, flying at 500 to more…",
+       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "variant",
+        "deploy",
+        "scale",
+        "counter"
+       ]
+      },
       {
        "id": "e-20261225-11",
        "title": "US firm Neros starts shipping its Bandit interceptor drone, designed mainly against Shahed-type drones, to Ukraine and US forces",
@@ -2392,45 +2439,40 @@
        "signals": [
         "loss"
        ]
-      },
+      }
+     ]
+    },
+    "alexa-spatium": {
+     "name": "Alexa Spatium",
+     "nameEn": "Alexa Spatium",
+     "total": 1,
+     "signalCount": 1,
+     "entries": [
       {
-       "id": "e-20261223-07",
-       "title": "Ukraine contracted more than 2.3 times as many drones in 2026 as a year earlier, with interceptor-drone orders up fivefold, the defence ministry says",
-       "titleNl": "Oekraïne contracteerde in 2026 ruim 2,3 keer zoveel drones als een jaar eerder, met vijf keer zoveel interceptordrones, zegt het ministerie van Defensie",
-       "category": "org",
-       "topics": [
-        "drones"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-12-22T11:22:22.000Z",
-       "updatedAt": null,
-       "nlSummary": "Het Oekraïense Defence Procurement Agency heeft in 2026 ruim 2,3 keer zoveel onbemande luchtvaartuigen gecontracteerd als een jaar eerder, maakte het Oekraïense ministerie van Defensie op 22 december bekend, zo meldt de Kyiv Independent. Volgens het ministerie stegen de volumes \"aanzienlijk\" in alle categorieën: drie…",
-       "enSummary": "Ukraine's Defence Procurement Agency contracted more than 2.3 times as many unmanned aerial vehicles in 2026 as in the previous year, the Ukrainian defence ministry announced on 22 December, as reported by the Kyiv Independent. According to the ministry, volumes rose \"substantially\" across categories: three times as m…",
-       "sourceUrl": "https://kyivindependent.com/ukraine-more-than-doubles-drone-procurement-over-2026/",
-       "sourceCount": 1,
-       "signals": []
-      },
-      {
-       "id": "e-20261221-s10",
-       "title": "«„Supercam коштує близько 306 тисяч доларів, а STING — приблизно 2 тисячі“: гвардієць „Паровоз“ про особливості роботи з зенітними БПЛА» (ArmyInform: '“A Supercam costs around 306,000 dollars, a STING roughly 2,000”: guardsman “Parovoz” on working with anti-aircraft drones') — a Ukrainian interceptor pilot describes the cost gap and his training.",
-       "titleNl": "«„Supercam коштує близько 306 тисяч доларів, а STING — приблизно 2 тисячі“: гвардієць „Паровоз“ про особливості роботи з зенітними БПЛА» (ArmyInform: '“Een Supercam kost circa 306.000 dollar, een STING ongeveer 2.000”: gardist “Parovoz” over het werken met luchtafweerdrones') — een Oekraïense piloot van onderscheppingsdrones beschrijft het prijsverschil en zijn opleiding.",
-       "category": "ttp",
+       "id": "e-20261230-07",
+       "title": "Pentagon's Defense Innovation Unit opens a prize contest for interceptors against jet-powered Shahed/Geran-class drones, open to Ukrainian makers, with up to $300,000 per solution",
+       "titleNl": "Defense Innovation Unit van het Pentagon opent prijsvraag voor interceptors tegen straalaangedreven drones van de Shahed/Geran-klasse, open voor Oekraïense makers, met tot $300.000 per oplossing",
+       "category": "weapon",
        "topics": [
         "drones",
         "air-defense"
        ],
-       "stream": "single",
-       "origin": "ua",
-       "significance": 1,
-       "publishedAt": "2026-12-20T10:11:42.000Z",
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-12-28T21:02:20.000Z",
        "updatedAt": null,
-       "nlSummary": "Een bediener van onderscheppingsdrones bij het 2e Sjostka-regiment van de Oekraïense Nationale Garde, roepnaam Parovoz, wijst op het kostenvoordeel van drones tegen drones. Hij schat de prijs van een Russische Supercam-verkenningsdrone op circa 306.000 dollar en die van de Oekraïense STING-interceptor op circa 2.000 d…",
-       "enSummary": "An interceptor drone operator of the 2nd Shostka Regiment of Ukraine's National Guard, call sign Parovoz, points to the cost advantage of using drones against drones. He puts the price of a Russian Supercam reconnaissance drone at about 306,000 dollars and that of the Ukrainian STING interceptor at about 2,000 dollars…",
-       "sourceUrl": "https://armyinform.com.ua/2026/12/20/supercam-koshtuye-blyzko-306-tysyach-dolariv-a-sting-pryblyzno-2-tysyachi-gvardiyecz-parovoz-pro-osoblyvosti-roboty-z-zenitnymy-bpla",
-       "sourceCount": 1,
-       "signals": []
+       "nlSummary": "De Defense Innovation Unit (DIU) van het Pentagon heeft een oproep geopend voor interceptors die straalaangedreven aanvalsdrones kunnen vernietigen, melden Defense News en Euromaidan Press. De uitvraag richt zich op Group 3-drones (56 tot 1.320 pond), een klasse waartoe ook de Shahed behoort die Rusland en Iran inzett…",
+       "enSummary": "The Pentagon's Defense Innovation Unit (DIU) has opened a call for interceptors capable of destroying jet-powered attack drones, according to Defense News and Euromaidan Press. The solicitation targets Group 3 drones (56 to 1,320 pounds), a class that includes the Shahed used by Russia and Iran, flying at 500 to more…",
+       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "variant",
+        "deploy",
+        "scale",
+        "counter"
+       ]
       }
      ]
     },
@@ -2515,8 +2557,32 @@
      "name": "Starlink / Starshield",
      "nameEn": "Starlink / Starshield",
      "total": 42,
-     "signalCount": 5,
+     "signalCount": 6,
      "entries": [
+      {
+       "id": "e-20261230-01",
+       "title": "Ukraine's drone forces commander Brovdi says Russia has locked in two more years of war, citing plans to mobilise about 1 million people in 2027, jet-powered Shaheds and the Rassvet satellite network",
+       "titleNl": "Oekraïense dronecommandant Brovdi zegt dat Rusland nog twee jaar oorlog heeft vastgelegd, met plannen om in 2027 circa 1 miljoen mensen te mobiliseren, straalaangedreven Shaheds en het Rassvet-satellietnetwerk",
+       "category": "org",
+       "topics": [
+        "mobilization",
+        "drones",
+        "doctrine"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-12-29T17:03:47.000Z",
+       "updatedAt": null,
+       "nlSummary": "Robert \"Madiar\" Brovdi, commandant van de Oekraïense Onbemande Systeemtroepen, zei op 29 december tegen journalisten in Kyiv dat het voortduren van de oorlog in de komende twee jaar \"al een uitgemaakte zaak\" is, een besluit dat volgens hem door Moskou is genomen. Volgens Brovdi komt er in 2027 geen vrede; Oekraïne kan…",
+       "enSummary": "Robert \"Madiar\" Brovdi, commander of Ukraine's Unmanned Systems Forces, told journalists in Kyiv on 29 December that continuation of the war for the next two years is \"already a foregone conclusion\", a decision he says Moscow has made. According to Brovdi there will be no peace in 2027; at best Ukraine can hold back t…",
+       "sourceUrl": "https://kyivindependent.com/putin-has-no-intention-of-ending-war-in-next-two-years-ukraines-drone-forces-commander-says/",
+       "sourceCount": 3,
+       "signals": [
+        "loss",
+        "scale"
+       ]
+      },
       {
        "id": "e-20261229-10",
        "title": "Ukraine codifies EDRONE's Baton Superstar drone with Starlink link and 80 km flight range",
@@ -2625,26 +2691,6 @@
         "loss",
         "scale"
        ]
-      },
-      {
-       "id": "e-20261227-s07",
-       "title": "«У бойових підрозділах не фіксують проблем із роботою Starlink» (ArmyInform: 'Combat units record no problems with Starlink') — Ukrainian MoD outlet says satellite links in combat units work unchanged despite online reports of new Starlink speed limits",
-       "titleNl": "«У бойових підрозділах не фіксують проблем із роботою Starlink» (ArmyInform: 'Gevechtseenheden registreren geen problemen met Starlink') — medium van het Oekraïense ministerie van Defensie zegt dat satellietverbindingen bij gevechtseenheden ongewijzigd werken, ondanks online berichten over nieuwe snelheidslimieten",
-       "category": "ttp",
-       "topics": [
-        "drones",
-        "command"
-       ],
-       "stream": "single",
-       "origin": "ua",
-       "significance": 1,
-       "publishedAt": "2026-12-26T19:20:00.000Z",
-       "updatedAt": null,
-       "nlSummary": "ArmyInform, het nieuwsmedium van het Oekraïense ministerie van Defensie, meldt dat gevechtseenheden ondanks online circulerende berichten over snelheidsbeperkingen van Starlink momenteel geen problemen met hun terminals registreren: de satellietcommunicatie bij gevechtseenheden zou ongewijzigd werken. Het artikel noem…",
-       "enSummary": "ArmyInform, the news outlet of Ukraine's Ministry of Defence, reports that despite information circulating online about Starlink internet speed restrictions, combat units are currently recording no problems with their terminals: satellite communications in combat units are said to be working unchanged. The article doe…",
-       "sourceUrl": "https://armyinform.com.ua/2026/12/26/u-bojovyh-pidrozdilah-ne-fiksuyut-problem-iz-robotoyu-starlink",
-       "sourceCount": 1,
-       "signals": []
       }
      ]
     },
@@ -2971,8 +3017,8 @@
     "hx2": {
      "name": "Helsing HX-2",
      "nameEn": "Helsing HX-2",
-     "total": 4,
-     "signalCount": 3,
+     "total": 3,
+     "signalCount": 2,
      "entries": [
       {
        "id": "e-20261216-16",
@@ -3038,31 +3084,6 @@
        "sourceUrl": "https://t.me/rybar/84935",
        "sourceCount": 1,
        "signals": []
-      },
-      {
-       "id": "e-20261031-s03",
-       "title": "«\"Герани\" меняются и противодействие не успевает» (Rybar: '\"Gerans\" are changing and countermeasures can't keep up')",
-       "titleNl": "Rybar: '\"Geranen\" veranderen en de tegenmaatregelen kunnen het niet bijbenen'",
-       "category": "ttp",
-       "topics": [
-        "drones",
-        "missiles",
-        "defense-industry"
-       ],
-       "stream": "single",
-       "origin": "ru",
-       "significance": 1,
-       "publishedAt": "2026-10-30T13:44:00.000Z",
-       "updatedAt": "2026-10-31T06:33:40.285Z",
-       "nlSummary": "Het Russische milbloggerkanaal Rybar stelt dat Russische drones zich sneller ontwikkelen dan de middelen om ze te bestrijden. Het verwijst naar een uitspraak van Zelensky's adviseur 'Flash' (Serhii Beskrestnov) over hoe straalaangedreven Geranen voortdurend worden aangepast en verbeterd, en zegt dat hij op dit punt mo…",
-       "enSummary": "The Russian milblogger channel Rybar argues that Russian drones are evolving faster than the means to counter them. It cites a statement by Zelensky's adviser \"Flash\" (Serhii Beskrestnov) on how jet-powered Gerans are constantly being modified and improved, and says that on this point he is hard to argue with. As an e…",
-       "sourceUrl": "https://t.me/rybar/84284",
-       "sourceCount": 1,
-       "signals": [
-        "variant",
-        "scale",
-        "counter"
-       ]
       }
      ]
     },
@@ -3988,9 +4009,32 @@
     "su30sm2": {
      "name": "Su-30SM / SM2",
      "nameEn": "Su-30SM / SM2",
-     "total": 9,
+     "total": 10,
      "signalCount": 6,
      "entries": [
+      {
+       "id": "e-20261230-12",
+       "title": "Russia's Aerospace Forces receive their fourth and final Su-35S batch of 2026, with the number of aircraft again kept secret",
+       "titleNl": "Russische lucht- en ruimtemacht ontvangt vierde en laatste Su-35S-partij van 2026; aantal toestellen opnieuw geheim",
+       "category": "weapon",
+       "topics": [
+        "airforce"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-29T09:05:22.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens Rostec en dochterbedrijf United Aircraft Corporation (UAC) heeft de Russische lucht- en ruimtemacht op 29 december de vierde en laatste partij Su-35S-multirolejagers van 2026 ontvangen. De toestellen zouden alle fabriekstests hebben doorlopen en zijn geaccepteerd door piloten van het ministerie van Defensie. N…",
+       "enSummary": "According to Rostec and its subsidiary United Aircraft Corporation (UAC), the Russian Aerospace Forces received their fourth and final batch of Su-35S multirole fighters for 2026 on 29 December. The aircraft are said to have completed factory tests and been accepted by Ministry of Defence pilots. As with earlier deliv…",
+       "sourceUrl": "https://defence-blog.com/russia-gets-new-su-35s-jets-but-keeps-the-number-secret",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "deploy",
+        "scale"
+       ]
+      },
       {
        "id": "e-20261223-11",
        "title": "Ethiopia appears to have received Su-35 fighters from Russia, according to flight-tracking data",
@@ -4099,28 +4143,6 @@
        "sourceCount": 1,
        "signals": [
         "deploy"
-       ]
-      },
-      {
-       "id": "e-20261211-s08",
-       "title": "«Россия над Мешхедом» (Rybar: 'Russia over Mashhad') — Unverified image of a possible Su-30SM2 over Mashhad; Rybar says it may be AI-generated but could mean the reported 12-aircraft deal for Iran has been accelerated",
-       "titleNl": "«Россия над Мешхедом» (Rybar: 'Rusland boven Mashhad') — Onbevestigde opname van mogelijk een Su-30SM2 boven Mashhad; Rybar acht AI-generatie mogelijk, maar ziet ook een eventueel versnelde levering van de gemelde 12 toestellen aan Iran",
-       "category": "weapon",
-       "topics": [
-        "airforce"
-       ],
-       "stream": "single",
-       "origin": "ru",
-       "significance": 1,
-       "publishedAt": "2026-12-10T12:00:18.000Z",
-       "updatedAt": null,
-       "nlSummary": "Het milbloggerkanaal Rybar bespreekt beelden die rondgaan op Iraanse Telegramkanalen en zouden laten zien dat een tweezitsjachtvliegtuig dat op de Russische Su-30SM2 lijkt boven Mashhad in het noordoosten van Iran vloog; de verspreiders noemen het het eerste visuele bewijs van leveringen aan de Iraanse luchtmacht. Ryb…",
-       "enSummary": "Milblogger channel Rybar discusses images circulating on Iranian Telegram channels that allegedly show a two-seat fighter resembling the Russian Su-30SM2 over Mashhad in north-eastern Iran; those spreading them call it the first visual proof of deliveries to the Iranian air force. Rybar is sceptical: the watermarked p…",
-       "sourceUrl": "https://t.me/rybar/85259",
-       "sourceCount": 1,
-       "signals": [
-        "deploy",
-        "scale"
        ]
       }
      ]
@@ -4601,6 +4623,40 @@
       }
      ]
     },
+    "a50": {
+     "name": "A-50 (Mainstay)",
+     "nameEn": "A-50 (Mainstay)",
+     "total": 1,
+     "signalCount": 1,
+     "entries": [
+      {
+       "id": "e-20261230-08",
+       "title": "Analysis: Russia is down to six active A-50U radar planes, now its key defence against Ukrainian deep-strike missiles and drones",
+       "titleNl": "Analyse: Rusland heeft nog zes actieve A-50U-radarvliegtuigen, inmiddels zijn belangrijkste verdediging tegen Oekraïense deep strikes",
+       "category": "weapon",
+       "topics": [
+        "airforce",
+        "air-defense",
+        "missiles"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-12-29T21:34:20.000Z",
+       "updatedAt": null,
+       "nlSummary": "In een analysestuk betoogt Euromaidan Press, grotendeels steunend op een vlootoverzicht van december 2026 door de luchtvaartanalysegroep AviVector, dat de zes resterende actieve Berjev A-50U-radarvliegtuigen (AEW) van Rusland inmiddels cruciaal zijn om Oekraïense langeafstandsaanvallen af te slaan. Rusland begon de gr…",
+       "enSummary": "In an analysis piece, Euromaidan Press, drawing heavily on a December 2026 fleet tally by the aviation analysis group AviVector, argues that Russia's six remaining active Beriev A-50U airborne early warning aircraft are now central to blunting Ukrainian long-range strikes. Russia entered the full-scale war with seven…",
+       "sourceUrl": "https://euromaidanpress.com/2026/12/29/six-a-50us",
+       "sourceCount": 1,
+       "signals": [
+        "loss",
+        "variant",
+        "deploy",
+        "scale"
+       ]
+      }
+     ]
+    },
     "oreshnik": {
      "name": "Oreshnik",
      "nameEn": "Oreshnik",
@@ -4749,7 +4805,7 @@
     "umpk": {
      "name": "KAB / UMPK-glijbommen",
      "nameEn": "KAB / UMPK glide bombs",
-     "total": 32,
+     "total": 31,
      "signalCount": 5,
      "entries": [
       {
@@ -4898,8 +4954,8 @@
     "bm21": {
      "name": "BM-21 Grad",
      "nameEn": "BM-21 Grad",
-     "total": 5,
-     "signalCount": 5,
+     "total": 4,
+     "signalCount": 4,
      "entries": [
       {
        "id": "e-20261223-s10",
@@ -4994,29 +5050,6 @@
        "signals": [
         "deploy",
         "scale"
-       ]
-      },
-      {
-       "id": "e-20261031-s17",
-       "title": "«Не дали розрядити пакет: FPV-дрон Signum випалив заряджений «Град» окупантів» (ArmyInform: 'Not allowed to empty the pack: Signum FPV drone burns out a loaded Russian Grad')",
-       "titleNl": "ArmyInform: 'Pakket niet leeggeschoten: FPV-drone van Signum schakelt geladen Russische Grad uit'",
-       "category": "weapon",
-       "topics": [
-        "artillery",
-        "drones"
-       ],
-       "stream": "single",
-       "origin": "ua",
-       "significance": 1,
-       "publishedAt": "2026-10-30T14:52:04.000Z",
-       "updatedAt": "2026-10-31T06:33:40.285Z",
-       "nlSummary": "Het Signum-bataljon van de Oekraïense 59e Aanvalsbrigade Onbemande Systemen heeft beelden vrijgegeven waarop volgens de eenheid een Oekraïense FPV-drone een Russische BM-21 Grad-meervoudige raketwerper raakt. De Russen hadden de werper in een vuurpositie gebracht met raketten in de lanceerbuizen en vuurden slechts twe…",
-       "enSummary": "The Signum battalion of Ukraine's 59th Assault Brigade of Unmanned Systems has released video in which, according to the unit, a Ukrainian FPV drone struck a Russian BM-21 Grad multiple rocket launcher. The Russians had moved the launcher into a firing position with rockets loaded in the tubes and fired only two rocke…",
-       "sourceUrl": "https://armyinform.com.ua/2026/10/30/ne-daly-rozryadyty-paket-fpv-dron-signum-vypalyv-zaryadzhenyj-grad-okupantiv",
-       "sourceCount": 1,
-       "signals": [
-        "loss",
-        "deploy"
        ]
       }
      ]
@@ -6041,9 +6074,32 @@
     "su35": {
      "name": "Su-35",
      "nameEn": "Su-35",
-     "total": 10,
+     "total": 11,
      "signalCount": 6,
      "entries": [
+      {
+       "id": "e-20261230-12",
+       "title": "Russia's Aerospace Forces receive their fourth and final Su-35S batch of 2026, with the number of aircraft again kept secret",
+       "titleNl": "Russische lucht- en ruimtemacht ontvangt vierde en laatste Su-35S-partij van 2026; aantal toestellen opnieuw geheim",
+       "category": "weapon",
+       "topics": [
+        "airforce"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-29T09:05:22.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens Rostec en dochterbedrijf United Aircraft Corporation (UAC) heeft de Russische lucht- en ruimtemacht op 29 december de vierde en laatste partij Su-35S-multirolejagers van 2026 ontvangen. De toestellen zouden alle fabriekstests hebben doorlopen en zijn geaccepteerd door piloten van het ministerie van Defensie. N…",
+       "enSummary": "According to Rostec and its subsidiary United Aircraft Corporation (UAC), the Russian Aerospace Forces received their fourth and final batch of Su-35S multirole fighters for 2026 on 29 December. The aircraft are said to have completed factory tests and been accepted by Ministry of Defence pilots. As with earlier deliv…",
+       "sourceUrl": "https://defence-blog.com/russia-gets-new-su-35s-jets-but-keeps-the-number-secret",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "deploy",
+        "scale"
+       ]
+      },
       {
        "id": "e-20261227-04",
        "title": "Zelensky: Ukraine strikes the Elektrodetal plant in Karachev (Bryansk) with four types of its own missiles, including Sapsan and FP-7 ballistic missiles, the first target in Russia hit with exclusively Ukrainian ballistic capabilities",
@@ -6155,40 +6211,38 @@
        "signals": [
         "loss"
        ]
-      },
-      {
-       "id": "e-20261216-21",
-       "title": "Russia's aerospace forces receive fourth announced batch of Su-34 fighter-bombers this year, number of aircraft not disclosed",
-       "titleNl": "Russische luchtstrijdkrachten krijgen vierde aangekondigde partij Su-34's van dit jaar, aantal toestellen blijft onbekend",
-       "category": "weapon",
-       "topics": [
-        "airforce",
-        "glide-bombs"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 1,
-       "publishedAt": "2026-12-15T10:11:33.000Z",
-       "updatedAt": null,
-       "nlSummary": "De Russische vliegtuigbouwer United Aircraft Corporation (UAC) heeft opnieuw een partij Su-34-jachtbommenwerpers overgedragen aan de Russische Lucht- en Ruimtestrijdkrachten, meldt Defence Blog op basis van een verklaring van het bedrijf. Het is de vierde levering die het overkoepelende staatsconcern Rostec dit jaar a…",
-       "enSummary": "Russia's United Aircraft Corporation (UAC) has handed over another batch of Su-34 fighter-bombers to the Russian Aerospace Forces, Defence Blog reports on the basis of a company statement. It is the fourth delivery announced this year by the parent company, state conglomerate Rostec, after batches in July, early Octob…",
-       "sourceUrl": "https://defence-blog.com/russia-gets-fourth-batch-of-su-34-fighter-bombers-this-year",
-       "sourceCount": 1,
-       "signals": [
-        "loss",
-        "deploy",
-        "perf",
-        "scale"
-       ]
       }
      ]
     },
     "su34": {
      "name": "Su-34",
      "nameEn": "Su-34",
-     "total": 15,
+     "total": 16,
      "signalCount": 4,
      "entries": [
+      {
+       "id": "e-20261230-12",
+       "title": "Russia's Aerospace Forces receive their fourth and final Su-35S batch of 2026, with the number of aircraft again kept secret",
+       "titleNl": "Russische lucht- en ruimtemacht ontvangt vierde en laatste Su-35S-partij van 2026; aantal toestellen opnieuw geheim",
+       "category": "weapon",
+       "topics": [
+        "airforce"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-29T09:05:22.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens Rostec en dochterbedrijf United Aircraft Corporation (UAC) heeft de Russische lucht- en ruimtemacht op 29 december de vierde en laatste partij Su-35S-multirolejagers van 2026 ontvangen. De toestellen zouden alle fabriekstests hebben doorlopen en zijn geaccepteerd door piloten van het ministerie van Defensie. N…",
+       "enSummary": "According to Rostec and its subsidiary United Aircraft Corporation (UAC), the Russian Aerospace Forces received their fourth and final batch of Su-35S multirole fighters for 2026 on 29 December. The aircraft are said to have completed factory tests and been accepted by Ministry of Defence pilots. As with earlier deliv…",
+       "sourceUrl": "https://defence-blog.com/russia-gets-new-su-35s-jets-but-keeps-the-number-secret",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "deploy",
+        "scale"
+       ]
+      },
       {
        "id": "e-20261227-04",
        "title": "Zelensky: Ukraine strikes the Elektrodetal plant in Karachev (Bryansk) with four types of its own missiles, including Sapsan and FP-7 ballistic missiles, the first target in Russia hit with exclusively Ukrainian ballistic capabilities",
@@ -6299,28 +6353,6 @@
        "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/18/8068419",
        "sourceCount": 1,
        "signals": []
-      },
-      {
-       "id": "e-20261219-02",
-       "title": "Ukraine says it struck Seshcha military airfield in Bryansk Oblast; drone explodes near Lipetsk-2 air base on 17 December",
-       "titleNl": "Oekraïne zegt militair vliegveld Sesjtsja in de oblast Brjansk te hebben getroffen; op 17 december ontplofte een drone bij vliegbasis Lipetsk-2",
-       "category": "ttp",
-       "topics": [
-        "airforce",
-        "drones"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-12-17T21:11:00.000Z",
-       "updatedAt": null,
-       "nlSummary": "De Oekraïense Generale Staf meldde op 18 december dat Oekraïense troepen het militaire vliegveld Sesjtsja in de Russische oblast Brjansk hebben getroffen, volgens ISW op ongeveer 149 km van de grens. Op de basis is het 566e militaire transportregiment gestationeerd met Il-76- en An-124-toestellen, die volgens de Gener…",
-       "enSummary": "Ukraine's General Staff said on 18 December that its forces had struck Seshcha military airfield in Russia's Bryansk Oblast, which ISW places roughly 149 km from the border. The base houses the 566th Military Transport Aviation Regiment with Il-76 and An-124 aircraft, which the General Staff says carry troops, ammunit…",
-       "sourceUrl": "https://kyivindependent.com/ukraine-strikes-russian-military-airfield-in-bryansk-oblast-troop-concentrations-in-occupied-territories-general-staff-says/",
-       "sourceCount": 3,
-       "signals": [
-        "loss"
-       ]
       }
      ]
     },
@@ -6617,9 +6649,32 @@
     "su57": {
      "name": "Su-57",
      "nameEn": "Su-57",
-     "total": 4,
-     "signalCount": 4,
+     "total": 5,
+     "signalCount": 5,
      "entries": [
+      {
+       "id": "e-20261230-12",
+       "title": "Russia's Aerospace Forces receive their fourth and final Su-35S batch of 2026, with the number of aircraft again kept secret",
+       "titleNl": "Russische lucht- en ruimtemacht ontvangt vierde en laatste Su-35S-partij van 2026; aantal toestellen opnieuw geheim",
+       "category": "weapon",
+       "topics": [
+        "airforce"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-29T09:05:22.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens Rostec en dochterbedrijf United Aircraft Corporation (UAC) heeft de Russische lucht- en ruimtemacht op 29 december de vierde en laatste partij Su-35S-multirolejagers van 2026 ontvangen. De toestellen zouden alle fabriekstests hebben doorlopen en zijn geaccepteerd door piloten van het ministerie van Defensie. N…",
+       "enSummary": "According to Rostec and its subsidiary United Aircraft Corporation (UAC), the Russian Aerospace Forces received their fourth and final batch of Su-35S multirole fighters for 2026 on 29 December. The aircraft are said to have completed factory tests and been accepted by Ministry of Defence pilots. As with earlier deliv…",
+       "sourceUrl": "https://defence-blog.com/russia-gets-new-su-35s-jets-but-keeps-the-number-secret",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "deploy",
+        "scale"
+       ]
+      },
       {
        "id": "e-20261218-s16",
        "title": "«Удар по аэродрому Кировограда: противник вновь не смог перехватить ракеты Х-69» (Topwar: 'Strike on Kirovohrad airfield: enemy again unable to intercept Kh-69 missiles') — Site reports at least two Kh-69s and seven or eight jet-powered Gerans against targets in the Kropyvnytskyi region",
@@ -6897,8 +6952,8 @@
       },
       {
        "id": "e-20261224-04",
-       "title": "Putin admits to Stubb that the missile Finland shot down was Russian, blames a technical malfunction and, according to Stubb, apologises; NATO to send an AWACS to Northern Europe",
-       "titleNl": "Poetin erkent tegenover Stubb dat de door Finland neergeschoten raket Russisch was, wijt dit aan een technische storing en biedt volgens Stubb excuses aan; NAVO stuurt een AWACS naar Noord-Europa",
+       "title": "Putin admits to Stubb that the missile Finland shot down was Russian and apologises; Finnish and Russian border guards meet, while Tusk warns of Moscow treating Finland and Poland differently",
+       "titleNl": "Poetin erkent tegenover Stubb dat de door Finland neergeschoten raket Russisch was en biedt excuses aan; Finse en Russische grenswachten overleggen, terwijl Tusk waarschuwt dat Moskou Finland en Polen verschillend behandelt",
        "category": "ttp",
        "topics": [
         "missiles",
@@ -6909,11 +6964,11 @@
        "origin": null,
        "significance": 3,
        "publishedAt": "2026-12-23T16:05:02.000Z",
-       "updatedAt": "2026-12-29T06:15:50.000Z",
-       "nlSummary": "Op 28 december belde Vladimir Poetin president Stubb, volgens diens kantoor op initiatief van Poetin, en erkende hij dat de raket Russisch was en door een technische storing het Finse luchtruim was binnengekomen. Stubb zei daarnaast dat Poetin Finland zijn excuses had aangeboden (zoals gemeld door Ilta-Sanomat). Stubb…",
-       "enSummary": "On 28 December Vladimir Putin phoned President Stubb, on Putin's initiative according to Stubb's office, and acknowledged that the missile was Russian and had entered Finnish airspace because of a technical malfunction. Stubb separately said Putin had apologised to Finland (as reported by Ilta-Sanomat). Stubb demanded…",
+       "updatedAt": "2026-12-30T06:13:36.000Z",
+       "nlSummary": "Op 28 december belde Vladimir Poetin president Stubb, volgens diens kantoor op initiatief van Poetin, en erkende hij dat de raket een Russische, vanuit de lucht gelanceerde Kh-101 was die door een technische storing het Finse luchtruim was binnengekomen; \"We begrijpen onze verantwoordelijkheid\", zei hij volgens Euroma…",
+       "enSummary": "On 28 December Vladimir Putin phoned President Stubb, on Putin's initiative according to Stubb's office, and acknowledged that the missile was a Russian air-launched Kh-101 that had entered Finnish airspace because of a technical malfunction; \"We understand our responsibility,\" he told journalists, according to Euroma…",
        "sourceUrl": "https://defence-blog.com/finnish-hornet-shoots-down-drone-that-crossed-from-russia",
-       "sourceCount": 20,
+       "sourceCount": 23,
        "signals": [
         "loss"
        ]
@@ -7244,9 +7299,31 @@
     "kn23": {
      "name": "KN-23 (Hwasong-11A)",
      "nameEn": "KN-23 (Hwasong-11A)",
-     "total": 11,
+     "total": 12,
      "signalCount": 6,
      "entries": [
+      {
+       "id": "e-20261230-16",
+       "title": "Reuters: arming Russia has made North Korea richer than ever, while South Korean intelligence says its hackers stole a record $6.95 billion in crypto in 2026",
+       "titleNl": "Reuters: wapensteun aan Rusland heeft Noord-Korea rijker gemaakt dan ooit, terwijl de Zuid-Koreaanse inlichtingendienst zegt dat Noord-Koreaanse hackers in 2026 een recordbedrag van 6,95 miljard dollar aan crypto stalen",
+       "category": "org",
+       "topics": [
+        "north-korea"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-29T19:21:19.000Z",
+       "updatedAt": null,
+       "nlSummary": "Noord-Koreaanse hackers stalen in 2026 virtuele bezittingen ter waarde van 9,3 biljoen won (6,95 miljard dollar) van buitenlandse bedrijven, het hoogste bedrag ooit, volgens een rapport van de Zuid-Koreaanse inlichtingendienst NIS van 29 december, zoals gemeld door Reuters en samengevat door Euromaidan Press. Het tota…",
+       "enSummary": "North Korean hackers stole virtual assets worth 9.3 trillion won ($6.95 billion) from foreign companies in 2026, the highest figure on record, according to a report by South Korea's National Intelligence Service (NIS) of 29 December, as reported by Reuters and summarised by Euromaidan Press. The total includes the Oct…",
+       "sourceUrl": "https://euromaidanpress.com/2026/12/29/reuters-arming-russia-has-made-north-korea-richer-than-ever-and-hacking-adds-billions-more-its-hackers-stole-record-6-95-billion-in-crypto-in-2026",
+       "sourceCount": 1,
+       "signals": [
+        "deploy",
+        "counter"
+       ]
+      },
       {
        "id": "e-20261227-02",
        "title": "Russia resumes strikes within an hour of the Christmas truce ending: 11 ballistic missiles, one North Korean, and 73 drones overnight mainly on Kyiv, 187 drones by day, hits on energy, water and three railway substations, at least four killed",
@@ -7363,29 +7440,6 @@
        "signals": [
         "loss",
         "perf"
-       ]
-      },
-      {
-       "id": "e-20261219-15",
-       "title": "War on the Rocks analysis: North Korea is building its drone tactics on experience gained with Russia",
-       "titleNl": "Analyse in War on the Rocks: Noord-Korea bouwt zijn dronetactiek op ervaring die het met Rusland opdeed",
-       "category": "ttp",
-       "topics": [
-        "drones",
-        "north-korea",
-        "doctrine"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-12-18T08:30:12.000Z",
-       "updatedAt": null,
-       "nlSummary": "Noord-Korea zou zonder het militaire partnerschap met Rusland niet zo snel zijn overgestapt op goedkope aanvalsdrones die verloren mogen gaan. Dat is het oordeel van Choong-Koo Lee, onderzoeker bij het Korea Institute for Defense Analyses, die op persoonlijke titel schrijft in War on the Rocks. Voor die samenwerking h…",
-       "enSummary": "North Korea would not have moved so quickly towards cheap, expendable attack drones without its military partnership with Russia. That is the judgement of Choong-Koo Lee, a researcher at the Korea Institute for Defense Analyses, writing in a personal capacity in War on the Rocks. Before the partnership, he argues, Pyo…",
-       "sourceUrl": "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war",
-       "sourceCount": 1,
-       "signals": [
-        "counter"
        ]
       }
      ]
@@ -7816,8 +7870,8 @@
       },
       {
        "id": "e-20261224-04",
-       "title": "Putin admits to Stubb that the missile Finland shot down was Russian, blames a technical malfunction and, according to Stubb, apologises; NATO to send an AWACS to Northern Europe",
-       "titleNl": "Poetin erkent tegenover Stubb dat de door Finland neergeschoten raket Russisch was, wijt dit aan een technische storing en biedt volgens Stubb excuses aan; NAVO stuurt een AWACS naar Noord-Europa",
+       "title": "Putin admits to Stubb that the missile Finland shot down was Russian and apologises; Finnish and Russian border guards meet, while Tusk warns of Moscow treating Finland and Poland differently",
+       "titleNl": "Poetin erkent tegenover Stubb dat de door Finland neergeschoten raket Russisch was en biedt excuses aan; Finse en Russische grenswachten overleggen, terwijl Tusk waarschuwt dat Moskou Finland en Polen verschillend behandelt",
        "category": "ttp",
        "topics": [
         "missiles",
@@ -7828,11 +7882,11 @@
        "origin": null,
        "significance": 3,
        "publishedAt": "2026-12-23T16:05:02.000Z",
-       "updatedAt": "2026-12-29T06:15:50.000Z",
-       "nlSummary": "Op 28 december belde Vladimir Poetin president Stubb, volgens diens kantoor op initiatief van Poetin, en erkende hij dat de raket Russisch was en door een technische storing het Finse luchtruim was binnengekomen. Stubb zei daarnaast dat Poetin Finland zijn excuses had aangeboden (zoals gemeld door Ilta-Sanomat). Stubb…",
-       "enSummary": "On 28 December Vladimir Putin phoned President Stubb, on Putin's initiative according to Stubb's office, and acknowledged that the missile was Russian and had entered Finnish airspace because of a technical malfunction. Stubb separately said Putin had apologised to Finland (as reported by Ilta-Sanomat). Stubb demanded…",
+       "updatedAt": "2026-12-30T06:13:36.000Z",
+       "nlSummary": "Op 28 december belde Vladimir Poetin president Stubb, volgens diens kantoor op initiatief van Poetin, en erkende hij dat de raket een Russische, vanuit de lucht gelanceerde Kh-101 was die door een technische storing het Finse luchtruim was binnengekomen; \"We begrijpen onze verantwoordelijkheid\", zei hij volgens Euroma…",
+       "enSummary": "On 28 December Vladimir Putin phoned President Stubb, on Putin's initiative according to Stubb's office, and acknowledged that the missile was a Russian air-launched Kh-101 that had entered Finnish airspace because of a technical malfunction; \"We understand our responsibility,\" he told journalists, according to Euroma…",
        "sourceUrl": "https://defence-blog.com/finnish-hornet-shoots-down-drone-that-crossed-from-russia",
-       "sourceCount": 20,
+       "sourceCount": 23,
        "signals": [
         "loss"
        ]
@@ -7864,7 +7918,7 @@
     "iskander": {
      "name": "Iskander-M (9K720)",
      "nameEn": "Iskander-M (9K720)",
-     "total": 47,
+     "total": 44,
      "signalCount": 6,
      "entries": [
       {
@@ -8587,7 +8641,7 @@
     "dant": {
      "name": "Dan-T / S8000 Banderol",
      "nameEn": "Dan-T / S8000 Banderol",
-     "total": 27,
+     "total": 26,
      "signalCount": 6,
      "entries": [
       {
@@ -8736,7 +8790,7 @@
     "filin": {
      "name": "Filin",
      "nameEn": "Filin",
-     "total": 7,
+     "total": 6,
      "signalCount": 6,
      "entries": [
       {
@@ -9197,9 +9251,99 @@
     "jamming": {
      "name": "Jamming",
      "nameEn": "Jamming",
-     "total": 61,
-     "signalCount": 4,
+     "total": 64,
+     "signalCount": 5,
      "entries": [
+      {
+       "id": "e-20261230-s01",
+       "title": "«Британские авиакомпании пожаловались на российский РЭБ» (WarGonzo: 'British airlines complained about Russian EW') — Russian milblogger relays the UK spoofing figures and frames them as proof that Russian counter-drone EW works",
+       "titleNl": "«Британские авиакомпании пожаловались на российский РЭБ» (WarGonzo: 'Britse luchtvaartmaatschappijen klaagden over Russische EW') — Russische milblogger geeft de Britse spoofingcijfers door en brengt ze als bewijs dat Russische anti-drone-EW werkt",
+       "category": "ttp",
+       "topics": [
+        "ew"
+       ],
+       "stream": "single",
+       "origin": "ru",
+       "significance": 1,
+       "publishedAt": "2026-12-29T12:20:14.000Z",
+       "updatedAt": null,
+       "nlSummary": "Het Russische milbloggerkanaal WarGonzo (Telegram) geeft het Britse mediabericht op basis van gegevens van SkAI Data Services door: 2.355 gevallen van GPS-spoofing op vluchten van de zes grootste Britse luchtvaartmaatschappijen in het afgelopen jaar, waarvan ongeveer 1.500 in Oost-Europa, vooral nabij de Russische gre…",
+       "enSummary": "The Russian milblogger channel WarGonzo (Telegram) relays the British media report based on SkAI Data Services data: 2,355 GPS spoofing incidents on flights of the six largest UK airlines over the past year, about 1,500 of them in Eastern Europe, mainly near Russia's borders and Kaliningrad. It repeats the examples of…",
+       "sourceUrl": "https://t.me/wargonzo/39360",
+       "sourceCount": 1,
+       "signals": [
+        "counter"
+       ]
+      },
+      {
+       "id": "e-20261230-02",
+       "title": "UK airlines logged 2,355 suspected Russian GPS spoofing incidents in a year, most near Russia's borders and Kaliningrad",
+       "titleNl": "Britse luchtvaartmaatschappijen registreerden in een jaar 2.355 vermoedelijk Russische GPS-spoofingincidenten, vooral nabij de Russische grenzen en Kaliningrad",
+       "category": "ttp",
+       "topics": [
+        "ew"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-12-29T07:33:32.000Z",
+       "updatedAt": null,
+       "nlSummary": "De zes grootste Britse luchtvaartmaatschappijen registreerden het afgelopen jaar 2.355 gevallen van GPS-spoofing, naar verluidt in verband met vermoedelijke Russische verstoring, meldt The Telegraph op basis van gegevens van luchtvaartanalysebedrijf SkAI Data Services (doorgegeven door Militarnyi). Getroffen waren vlu…",
+       "enSummary": "The six largest UK airlines recorded 2,355 GPS spoofing incidents over the past year, reportedly linked to suspected Russian interference, according to The Telegraph, citing data from aviation analytics company SkAI Data Services (as relayed by Militarnyi). Flights operated by British Airways, easyJet, Jet2, Virgin At…",
+       "sourceUrl": "https://militarnyi.com/en/news/russia-suspected-of-gps-spoofing-on-more-than-2300-british-flights-in-a-year-the-telegraph/",
+       "sourceCount": 1,
+       "signals": [
+        "perf"
+       ]
+      },
+      {
+       "id": "e-20261230-14",
+       "title": "Russia launched 169 drones at Ukraine overnight on 28-29 December and 130 more during the day, with hits recorded at 23 and 17 locations, according to Ukraine's Air Force",
+       "titleNl": "Rusland lanceerde in de nacht van 28 op 29 december 169 drones op Oekraïne en overdag nog eens 130, met inslagen op 23 en 17 locaties, volgens de Oekraïense luchtmacht",
+       "category": "ttp",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 1,
+       "publishedAt": "2026-12-29T05:48:00.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de Oekraïense luchtmacht, zoals weergegeven door Ukrainska Pravda, lanceerden Russische troepen vanaf 18.00 uur op 28 december 169 drones op Oekraïne: Shahed-achtige aanvalsdrones (waarvan 129 met straalaandrijving), Gerbera-drones en Parodiya-lokdrones. Ze werden gelanceerd vanuit Orjol en Millerovo in Ruslan…",
+       "enSummary": "According to Ukraine's Air Force, as reported by Ukrainska Pravda, Russian forces launched 169 drones at Ukraine from 18:00 on 28 December: Shahed-type attack drones (129 of them jet-powered), Gerbera drones and Parodiya decoys. They were launched from Oryol and Millerovo in Russia and from Hvardiiske in occupied Crim…",
+       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/29/8069855",
+       "sourceCount": 2,
+       "signals": [
+        "loss"
+       ]
+      },
+      {
+       "id": "e-20261230-07",
+       "title": "Pentagon's Defense Innovation Unit opens a prize contest for interceptors against jet-powered Shahed/Geran-class drones, open to Ukrainian makers, with up to $300,000 per solution",
+       "titleNl": "Defense Innovation Unit van het Pentagon opent prijsvraag voor interceptors tegen straalaangedreven drones van de Shahed/Geran-klasse, open voor Oekraïense makers, met tot $300.000 per oplossing",
+       "category": "weapon",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-12-28T21:02:20.000Z",
+       "updatedAt": null,
+       "nlSummary": "De Defense Innovation Unit (DIU) van het Pentagon heeft een oproep geopend voor interceptors die straalaangedreven aanvalsdrones kunnen vernietigen, melden Defense News en Euromaidan Press. De uitvraag richt zich op Group 3-drones (56 tot 1.320 pond), een klasse waartoe ook de Shahed behoort die Rusland en Iran inzett…",
+       "enSummary": "The Pentagon's Defense Innovation Unit (DIU) has opened a call for interceptors capable of destroying jet-powered attack drones, according to Defense News and Euromaidan Press. The solicitation targets Group 3 drones (56 to 1,320 pounds), a class that includes the Shahed used by Russia and Iran, flying at 500 to more…",
+       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "variant",
+        "deploy",
+        "scale",
+        "counter"
+       ]
+      },
       {
        "id": "e-20261229-01",
        "title": "Russian analysis of debris: telemetry from Ukraine's FP-1 drones maps Russian jamming for later strike routes",
@@ -9242,11 +9386,19 @@
        "signals": [
         "loss"
        ]
-      },
+      }
+     ]
+    },
+    "gnss": {
+     "name": "GNSS-denial & spoofing",
+     "nameEn": "GNSS denial & spoofing",
+     "total": 20,
+     "signalCount": 4,
+     "entries": [
       {
-       "id": "e-20261228-s01",
-       "title": "«Это не США, а российский РЭБ: в Киеве признали помехи в работе Starlink» (Topwar: 'Not the US but Russian EW: Kyiv admits Starlink interference') — Russian outlet presents Zelensky adviser Beskrestnov as denying any new US restrictions and blaming new Russian EW systems for satellite-link disruptions",
-       "titleNl": "«Это не США, а российский РЭБ: в Киеве признали помехи в работе Starlink» (Topwar: 'Niet de VS maar Russische EW: Kyiv erkent storingen bij Starlink') — Russisch medium stelt dat Zelensky-adviseur Beskrestnov nieuwe Amerikaanse beperkingen ontkent en nieuwe Russische EW-systemen de schuld geeft van storingen in satellietverbindingen",
+       "id": "e-20261230-s01",
+       "title": "«Британские авиакомпании пожаловались на российский РЭБ» (WarGonzo: 'British airlines complained about Russian EW') — Russian milblogger relays the UK spoofing figures and frames them as proof that Russian counter-drone EW works",
+       "titleNl": "«Британские авиакомпании пожаловались на российский РЭБ» (WarGonzo: 'Britse luchtvaartmaatschappijen klaagden over Russische EW') — Russische milblogger geeft de Britse spoofingcijfers door en brengt ze als bewijs dat Russische anti-drone-EW werkt",
        "category": "ttp",
        "topics": [
         "ew"
@@ -9254,63 +9406,65 @@
        "stream": "single",
        "origin": "ru",
        "significance": 1,
-       "publishedAt": "2026-12-27T14:10:25.000Z",
+       "publishedAt": "2026-12-29T12:20:14.000Z",
        "updatedAt": null,
-       "nlSummary": "Topwar meldt dat Serhii \"Flash\" Beskrestnov, militair expert en adviseur van Zelensky, berichten in westerse media heeft weerlegd dat de Amerikanen nieuwe beperkingen aan Starlink hebben opgelegd die de uitvoering van gevechtstaken sterk raken. Volgens Topwar noemde Beskrestnov dit geruchten en zijn er geen nieuwe bep…",
-       "enSummary": "Topwar reports that Serhii \"Flash\" Beskrestnov, military expert and adviser to Zelensky, has refuted Western media reports that the Americans imposed new restrictions on Starlink that are seriously affecting combat tasks. According to Topwar, Beskrestnov called these rumours and said there are no new restrictions on e…",
-       "sourceUrl": "https://topwar.ru/295958-jeto-ne-ssha-a-rossijskij-rjeb-v-kieve-priznali-pomehi-v-rabote-starlink.html",
+       "nlSummary": "Het Russische milbloggerkanaal WarGonzo (Telegram) geeft het Britse mediabericht op basis van gegevens van SkAI Data Services door: 2.355 gevallen van GPS-spoofing op vluchten van de zes grootste Britse luchtvaartmaatschappijen in het afgelopen jaar, waarvan ongeveer 1.500 in Oost-Europa, vooral nabij de Russische gre…",
+       "enSummary": "The Russian milblogger channel WarGonzo (Telegram) relays the British media report based on SkAI Data Services data: 2,355 GPS spoofing incidents on flights of the six largest UK airlines over the past year, about 1,500 of them in Eastern Europe, mainly near Russia's borders and Kaliningrad. It repeats the examples of…",
+       "sourceUrl": "https://t.me/wargonzo/39360",
        "sourceCount": 1,
        "signals": [
         "counter"
        ]
       },
       {
-       "id": "e-20261228-03",
-       "title": "New Starshield disruptions at the front: Ukrainian corps reports new Russian jammers on the Huliaipole axis, and adviser Beskrestnov describes two families of Russian anti-Starlink systems",
-       "titleNl": "Nieuwe Starshield-storingen aan het front: Oekraïens korps meldt nieuwe Russische stoorzenders bij Huliaipole, en adviseur Beskrestnov beschrijft twee families Russische anti-Starlink-systemen",
-       "category": "ttp",
+       "id": "e-20261230-13",
+       "title": "Kalashnikov says it has completed 2026 deliveries of SKAT 350 M and the new high-speed SKAT 220 reconnaissance drones",
+       "titleNl": "Kalasjnikov meldt dat leveringen van SKAT 350 M en de nieuwe, snellere SKAT 220-verkenningsdrones voor 2026 zijn afgerond",
+       "category": "weapon",
        "topics": [
-        "ew",
         "drones"
        ],
        "stream": "verified",
        "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-12-27T12:23:59.000Z",
-       "updatedAt": "2026-12-29T06:15:50.000Z",
-       "nlSummary": "Op 26 december schreef vrijwilliger Serhii Sternenko dat Starshield, de militaire versie van SpaceX' Starlink, aan het front weer slechter werkt, op een nieuwe manier: terminals zouden tijdens beweging uitvallen zodra hun hellingshoek verandert. Die avond meldde ArmyInform, het persbureau van het Oekraïense ministerie…",
-       "enSummary": "On 26 December volunteer Serhii Sternenko wrote that Starshield, the military version of SpaceX's Starlink, was again working worse at the front in a new way: terminals reportedly stop working on the move when their tilt angle changes. That evening the Ukrainian MoD's news agency ArmyInform (state source) reported no…",
-       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/27/8069637",
-       "sourceCount": 9,
+       "significance": 1,
+       "publishedAt": "2026-12-29T09:23:31.000Z",
+       "updatedAt": null,
+       "nlSummary": "Volgens de persdienst van het Russische defensieconcern Kalasjnikov, zoals gemeld door Militarnyi, zijn de leveringen van de verkenningsdrones SKAT 350 M en SKAT 220 onder de contracten voor 2026 afgerond. Het bedrijf stelt dat beide modellen actief door Russische troepen worden ingezet in de oorlog tegen Oekraïne, ma…",
+       "enSummary": "According to the press service of the Russian defence conglomerate Kalashnikov Group, reported by Militarnyi, deliveries of SKAT 350 M and SKAT 220 reconnaissance UAVs under the 2026 contracts have been completed. The company says both models are actively used by Russian forces in the war against Ukraine, but disclose…",
+       "sourceUrl": "https://militarnyi.com/en/news/kalashnikov-completes-delivery-of-skat-uavs-including-new-high-speed-skat-220-variant/",
+       "sourceCount": 1,
        "signals": [
-        "loss",
-        "scale"
+        "deploy",
+        "perf",
+        "counter"
        ]
       },
       {
-       "id": "e-20261228-08",
-       "title": "Russian Emergencies Ministry Il-76 tracked flying home from Mali via Benghazi, the latest flight in an airlift to the Africa Corps that has run through eastern Libya since September",
-       "titleNl": "Il-76 van het Russische ministerie voor Noodsituaties gevolgd op terugweg uit Mali via Benghazi, de nieuwste vlucht in een luchtbrug naar het Afrikakorps die sinds september via Oost-Libië loopt",
+       "id": "e-20261230-02",
+       "title": "UK airlines logged 2,355 suspected Russian GPS spoofing incidents in a year, most near Russia's borders and Kaliningrad",
+       "titleNl": "Britse luchtvaartmaatschappijen registreerden in een jaar 2.355 vermoedelijk Russische GPS-spoofingincidenten, vooral nabij de Russische grenzen en Kaliningrad",
        "category": "ttp",
        "topics": [
-        "logistics"
+        "ew"
        ],
        "stream": "verified",
        "origin": null,
-       "significance": 1,
-       "publishedAt": "2026-12-27T09:25:40.000Z",
+       "significance": 2,
+       "publishedAt": "2026-12-29T07:33:32.000Z",
        "updatedAt": null,
-       "nlSummary": "Een zwaar vrachtvliegtuig van het type Il-76TD van het Russische ministerie voor Noodsituaties (MTsjS), registratie RA-76429 en roepnaam SUM9622, vloog op zondag 27 december van Bamako in Mali naar Benghazi in Oost-Libië voor een technische tussenstop en zette daarna koers naar Moskou, meldt Defence Blog op basis van…",
-       "enSummary": "An Il-76TD heavy cargo aircraft of Russia's Emergencies Ministry (MChS), registration RA-76429 and call sign SUM9622, flew on Sunday 27 December from Bamako, Mali, to Benghazi in eastern Libya for a technical stop and then headed for Moscow, Defence Blog reports, citing an open-source group that monitors military flig…",
-       "sourceUrl": "https://defence-blog.com/russias-mali-airlift-il-76-tracked-flying-home-via-libya",
+       "nlSummary": "De zes grootste Britse luchtvaartmaatschappijen registreerden het afgelopen jaar 2.355 gevallen van GPS-spoofing, naar verluidt in verband met vermoedelijke Russische verstoring, meldt The Telegraph op basis van gegevens van luchtvaartanalysebedrijf SkAI Data Services (doorgegeven door Militarnyi). Getroffen waren vlu…",
+       "enSummary": "The six largest UK airlines recorded 2,355 GPS spoofing incidents over the past year, reportedly linked to suspected Russian interference, according to The Telegraph, citing data from aviation analytics company SkAI Data Services (as relayed by Militarnyi). Flights operated by British Airways, easyJet, Jet2, Virgin At…",
+       "sourceUrl": "https://militarnyi.com/en/news/russia-suspected-of-gps-spoofing-on-more-than-2300-british-flights-in-a-year-the-telegraph/",
        "sourceCount": 1,
-       "signals": []
+       "signals": [
+        "perf"
+       ]
       },
       {
-       "id": "e-20261228-04",
-       "title": "Russia launches 229 drones overnight on 27 December, 144 of them jet-powered, and 161 more during the day; strikes kill people in Kremenchuk and Kyiv as Ukraine braces for a larger attack before the New Year truce",
-       "titleNl": "Rusland lanceert in de nacht van 27 december 229 drones, waarvan 144 straalaangedreven, en overdag nog eens 161; aanvallen eisen doden in Kremenchuk en Kyiv terwijl Oekraïne zich opmaakt voor een grotere aanval vóór het nieuwjaarsbestand",
-       "category": "ttp",
+       "id": "e-20261230-07",
+       "title": "Pentagon's Defense Innovation Unit opens a prize contest for interceptors against jet-powered Shahed/Geran-class drones, open to Ukrainian makers, with up to $300,000 per solution",
+       "titleNl": "Defense Innovation Unit van het Pentagon opent prijsvraag voor interceptors tegen straalaangedreven drones van de Shahed/Geran-klasse, open voor Oekraïense makers, met tot $300.000 per oplossing",
+       "category": "weapon",
        "topics": [
         "drones",
         "air-defense"
@@ -9318,25 +9472,20 @@
        "stream": "verified",
        "origin": null,
        "significance": 2,
-       "publishedAt": "2026-12-27T06:28:00.000Z",
+       "publishedAt": "2026-12-28T21:02:20.000Z",
        "updatedAt": null,
-       "nlSummary": "Van 18.00 uur op 26 december tot de ochtend van 27 december lanceerde Rusland 229 aanvalsdrones en lokdrones op Oekraïne, waarvan 144 straalaangedreven Shaheds, meldde de Oekraïense luchtmacht. Ze werden gelanceerd vanuit Orjol, Brjansk, Millerovo en Primorsko-Achtarsk in Rusland en vanuit bezet Donetsk en Hvardiiske…",
-       "enSummary": "From 18:00 on 26 December to the morning of 27 December, Russia launched 229 attack drones and decoys at Ukraine, 144 of them jet-powered Shaheds, Ukraine's Air Force reported. They were launched from Oryol, Bryansk, Millerovo and Primorsko-Akhtarsk in Russia and from occupied Donetsk and Hvardiiske in Crimea. By 08:0…",
-       "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/27/8069577",
-       "sourceCount": 7,
+       "nlSummary": "De Defense Innovation Unit (DIU) van het Pentagon heeft een oproep geopend voor interceptors die straalaangedreven aanvalsdrones kunnen vernietigen, melden Defense News en Euromaidan Press. De uitvraag richt zich op Group 3-drones (56 tot 1.320 pond), een klasse waartoe ook de Shahed behoort die Rusland en Iran inzett…",
+       "enSummary": "The Pentagon's Defense Innovation Unit (DIU) has opened a call for interceptors capable of destroying jet-powered attack drones, according to Defense News and Euromaidan Press. The solicitation targets Group 3 drones (56 to 1,320 pounds), a class that includes the Shahed used by Russia and Iran, flying at 500 to more…",
+       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
+       "sourceCount": 2,
        "signals": [
         "loss",
-        "scale"
+        "variant",
+        "deploy",
+        "scale",
+        "counter"
        ]
-      }
-     ]
-    },
-    "gnss": {
-     "name": "GNSS-denial & spoofing",
-     "nameEn": "GNSS denial & spoofing",
-     "total": 16,
-     "signalCount": 2,
-     "entries": [
+      },
       {
        "id": "e-20261226-04",
        "title": "Up to 77% of aircraft over Lithuania and 73% over Estonia had GPS problems on 18–23 December, AeroWiki finds, with 410 airspace segments under severe interference for all six days",
@@ -9375,91 +9524,6 @@
        "sourceUrl": "https://www.pravda.com.ua/eng/news/2026/12/18/8068419",
        "sourceCount": 1,
        "signals": []
-      },
-      {
-       "id": "e-20261218-18",
-       "title": "US company KrateoSky says it will build Ukraine's Vampire K2 heavy bomber drone for the Pentagon, with deliveries from February 2027",
-       "titleNl": "Amerikaans bedrijf KrateoSky zegt de zware Oekraïense bommenwerperdrone Vampire K2 voor het Pentagon te gaan bouwen, met leveringen vanaf februari 2027",
-       "category": "weapon",
-       "topics": [
-        "drones"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-12-17T16:44:44.000Z",
-       "updatedAt": null,
-       "nlSummary": "De Amerikaanse start-up KrateoSky zegt een Pentagon-contract te krijgen voor de bouw van de Vampire K2, een zware bommenwerperdrone die door het Oekraïense bedrijf SkyFall is ontwikkeld. De leveringen moeten in februari 2027 beginnen. KrateoSky is voor dit model de exclusieve Amerikaanse partner van SkyFall en zegt in…",
-       "enSummary": "The American start-up KrateoSky says it is set to receive a Pentagon contract to build the Vampire K2, a heavy bomber drone developed by the Ukrainian company SkyFall. Deliveries should begin in February 2027. KrateoSky is SkyFall's exclusive US partner for this model and says it has set up production in Michigan. Rus…",
-       "sourceUrl": "https://defence-blog.com/u-s-startup-to-build-ukraines-vampire-drone-for-pentagon",
-       "sourceCount": 1,
-       "signals": []
-      },
-      {
-       "id": "e-20261216-15",
-       "title": "Poland buys jam-resistant M-code GPS receivers for precision weapons as satellite navigation interference in the Baltic region persists",
-       "titleNl": "Polen koopt storingsbestendige M-code-GPS-ontvangers voor precisiewapens nu satellietnavigatie in het Oostzeegebied verstoord blijft",
-       "category": "weapon",
-       "topics": [
-        "ew",
-        "missiles"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-12-15T11:47:14.000Z",
-       "updatedAt": null,
-       "nlSummary": "Polen koopt militaire GPS-ontvangers voor precisiewapens die beter bestand zijn tegen storing. Het Amerikaanse leger gaf BAE Systems daarvoor een opdracht van 21,1 miljoen dollar via het programma voor buitenlandse wapenverkoop (Foreign Military Sales). Alleen BAE werd om een offerte gevraagd. Het werk gebeurt in Ceda…",
-       "enSummary": "Poland is buying military GPS receivers for precision weapons that are better able to withstand jamming. The US Army awarded BAE Systems a $21.1 million contract for them through the Foreign Military Sales programme. BAE was the only company asked to bid. The work will be done in Cedar Rapids, Iowa, and should be fini…",
-       "sourceUrl": "https://defence-blog.com/poland-turns-to-m-code-gps-as-russian-jamming-hits-the-baltic-region",
-       "sourceCount": 1,
-       "signals": [
-        "counter"
-       ]
-      },
-      {
-       "id": "e-20261215-s04",
-       "title": "«Сусанин вновь помогает Отечеству» (Rybar: 'Susanin helps the Fatherland once again') — Channel relays a Le Monde report on camera navigation in Geran drones over Kyiv and expects it to spread to smaller drones",
-       "titleNl": "«Сусанин вновь помогает Отечеству» (Rybar: 'Susanin helpt het vaderland opnieuw') — Kanaal haalt een bericht van Le Monde aan over cameranavigatie in Geran-drones boven Kyiv en verwacht die ook in kleinere drones",
-       "category": "weapon",
-       "topics": [
-        "drones",
-        "ew"
-       ],
-       "stream": "single",
-       "origin": "ru",
-       "significance": 1,
-       "publishedAt": "2026-12-14T14:38:01.000Z",
-       "updatedAt": null,
-       "nlSummary": "Rybar bespreekt een bericht in de Franse krant Le Monde dat Russische troepen op drones Susanin zijn gaan gebruiken, een autonoom navigatiesysteem met AI-algoritmen. De drone vergelijkt camerabeelden met kaarten die vooraf aan boord zijn geladen en kan zo zijn positie bepalen, ook als satellietnavigatie wordt misleid…",
-       "enSummary": "Rybar discusses a report in the French newspaper Le Monde that Russian forces have begun using Susanin, an autonomous navigation system with AI algorithms, on drones. The drone compares camera images with maps loaded on board, so it can work out its position even when satellite navigation is being spoofed. According t…",
-       "sourceUrl": "https://t.me/rybar/85349",
-       "sourceCount": 1,
-       "signals": []
-      },
-      {
-       "id": "e-20261213-02",
-       "title": "Ukraine's sanctions envoy: Russia's Geran-5 K5-K contains finished assemblies made in China to order for Alabuga, alongside US, Japanese, German and Taiwanese electronics",
-       "titleNl": "Oekraïense sanctiegezant: Russische Geran-5 K5-K bevat kant-en-klare onderdelen die in China op bestelling voor Alaboega zijn gemaakt, naast Amerikaanse, Japanse, Duitse en Taiwanese elektronica",
-       "category": "weapon",
-       "topics": [
-        "missiles",
-        "drones",
-        "logistics"
-       ],
-       "stream": "verified",
-       "origin": null,
-       "significance": 2,
-       "publishedAt": "2026-12-12T10:32:59.000Z",
-       "updatedAt": null,
-       "nlSummary": "China levert meer dan losse onderdelen voor de Geran-5 K5-K. Dat blijkt volgens Militarnyi uit een analyse van het wapen door Vladyslav Vlasiuk, de sanctiegezant van de Oekraïense president. De stroomverdeeleenheid zou volledig in China worden gemaakt en als eindproduct op bestelling aan de Russische fabrikant Alaboeg…",
-       "enSummary": "China supplies more than loose parts for the Geran-5 K5-K, according to an analysis of the weapon published by Vladyslav Vlasiuk, the Ukrainian president's sanctions commissioner, and reported by Militarnyi. The power distribution unit is said to be made entirely in China and delivered as a finished product to the Rus…",
-       "sourceUrl": "https://militarnyi.com/en/news/geran-5-k5-k-ready-made-components-manufactured-in-china/",
-       "sourceCount": 1,
-       "signals": [
-        "loss",
-        "deploy"
-       ]
       }
      ]
     },
@@ -9611,9 +9675,35 @@
     "ir": {
      "name": "IR-dreiging & DIRCM",
      "nameEn": "IR threat & DIRCM",
-     "total": 14,
+     "total": 15,
      "signalCount": 6,
      "entries": [
+      {
+       "id": "e-20261230-07",
+       "title": "Pentagon's Defense Innovation Unit opens a prize contest for interceptors against jet-powered Shahed/Geran-class drones, open to Ukrainian makers, with up to $300,000 per solution",
+       "titleNl": "Defense Innovation Unit van het Pentagon opent prijsvraag voor interceptors tegen straalaangedreven drones van de Shahed/Geran-klasse, open voor Oekraïense makers, met tot $300.000 per oplossing",
+       "category": "weapon",
+       "topics": [
+        "drones",
+        "air-defense"
+       ],
+       "stream": "verified",
+       "origin": null,
+       "significance": 2,
+       "publishedAt": "2026-12-28T21:02:20.000Z",
+       "updatedAt": null,
+       "nlSummary": "De Defense Innovation Unit (DIU) van het Pentagon heeft een oproep geopend voor interceptors die straalaangedreven aanvalsdrones kunnen vernietigen, melden Defense News en Euromaidan Press. De uitvraag richt zich op Group 3-drones (56 tot 1.320 pond), een klasse waartoe ook de Shahed behoort die Rusland en Iran inzett…",
+       "enSummary": "The Pentagon's Defense Innovation Unit (DIU) has opened a call for interceptors capable of destroying jet-powered attack drones, according to Defense News and Euromaidan Press. The solicitation targets Group 3 drones (56 to 1,320 pounds), a class that includes the Shahed used by Russia and Iran, flying at 500 to more…",
+       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
+       "sourceCount": 2,
+       "signals": [
+        "loss",
+        "variant",
+        "deploy",
+        "scale",
+        "counter"
+       ]
+      },
       {
        "id": "e-20261224-s13",
        "title": "«Дрони-перехоплювачі та ПЗРК: екіпажі 208-ї бригади захищають небо на Миколаївщині» (ArmyInform: 'Interceptor drones and MANPADS: crews of the 208th brigade defend the sky over Mykolaiv region') — a Ukrainian operator reportedly downed a Russian jet-powered strike drone with a MANPADS on 22 December",
@@ -9725,31 +9815,6 @@
        "sourceCount": 1,
        "signals": [
         "loss",
-        "perf"
-       ]
-      },
-      {
-       "id": "e-20261209-s13",
-       "title": "«„Бандероль“ і реактивна „Герань-4“: зенітники „Спартану“ збили дві швидкісні цілі на Харківщині» (ArmyInform: ''Banderol' and a jet-powered 'Geran-4': Spartan air-defenders shot down two high-speed targets in Kharkiv region') — National Guard MANPADS crews down an S8000 Banderol cruise missile and a jet Geran-4",
-       "titleNl": "«„Бандероль“ і реактивна „Герань-4“: зенітники „Спартану“ збили дві швидкісні цілі на Харківщині» (ArmyInform: ''Banderol' en een 'Geran-4' met straalmotor: luchtdoelschutters van 'Spartan' schoten twee snelle doelen neer in de regio Charkiv') — MANPADS-teams van de Nationale Garde halen een S8000 Banderol-kruisraket en een Geran-4 met straalmotor neer",
-       "category": "weapon",
-       "topics": [
-        "air-defense",
-        "drones",
-        "missiles"
-       ],
-       "stream": "single",
-       "origin": "ua",
-       "significance": 1,
-       "publishedAt": "2026-12-08T16:26:41.000Z",
-       "updatedAt": null,
-       "nlSummary": "Het luchtdoelraket- en artilleriebataljon van de 3e Brigade voor Operationele Inzet 'Spartan' van de Nationale Garde heeft een Russische aanvalsdrone Geran-4 met straalmotor en een S8000-kruisraket 'Banderol' neergeschoten die op de oblast Charkiv waren gericht, aldus de brigade, die video publiceerde. Volgens het art…",
-       "enSummary": "The anti-aircraft missile and artillery battalion of the National Guard's 3rd Operational Brigade 'Spartan' shot down a Russian jet-powered Geran-4 strike drone and an S8000 'Banderol' cruise missile aimed at Kharkiv oblast, the brigade said, releasing video. According to the article the Geran-4 can reach up to 350 km…",
-       "sourceUrl": "https://armyinform.com.ua/2026/12/08/banderol-i-reaktyvna-geran-4-zenitnyky-spartanu-zbyly-dvi-shvydkisni-czili-na-harkivshhyni",
-       "sourceCount": 1,
-       "signals": [
-        "loss",
-        "deploy",
         "perf"
        ]
       }
